@@ -3,15 +3,15 @@
     {
       "id": "usdidr",
       "label": "USD/IDR",
-      "value": 18295.0,
-      "change": 3.314885927264513,
+      "value": 18375.0,
+      "change": 3.7666591371131695,
       "decimals": 0
     },
     {
       "id": "idrkrw",
       "label": "1,000 IDR→KRW",
-      "value": 72.91063265449918,
-      "change": -3.9022980586776703,
+      "value": 72.54312818877551,
+      "change": -4.3866764452508775,
       "decimals": 2
     },
     {
@@ -29,6 +29,6 @@
       "decimals": 2
     }
   ],
-  "last_updated": "2026-11-29 13:07:38",
+  "last_updated": "2026-11-29 21:17:45",
   "error": null
 }
