@@ -3,6 +3,78 @@
     {
       "category": "car",
       "category_label": "자동차",
+      "title": "TVS 모터, 인도네시아 공장 생산 능력 50만 대로 두 배 확대",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTjZqRWY0T2ZhRFd0V0FtMVlMTnB4ZjZDWmwybm5yMTU1RFFCZk1fSER4MDNjUVJod3JPNUM5aWRqRURYSWtzcHh3YjVzT2pkaF9NSWk3Z0NxOEJWX05vendmTWoyMTRPNEl6aTVCem1VOWFldnR4czBDOFl6c09QQU1pMlVMc2RzRDVtajhZU1RrMXFvajBTVG1sbDllS3dGNzlPaWhsWjNLNVBWaXlEaEV3?oc=5"
+        },
+        {
+          "name": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSURhZWZXUmVEejFhSjJ1YW90M3NmNE5oSlN4cDdXUHkzcjJmV2d4SmlIMUtFb2tJOTNjNV92ZHJfaUZtS1o5QS1Fd1NDZW5ta0J1VDBYd0M1SGQ5eUhicTFaRG9RRzNzREJOUVBVWmlzbEdoMWxtdnZ5Qy1keW44Ym9iOTcyeTdfWm5uM2NTclBxYTFnZ21BV1F4aU5LYUhLOWpLZEtvN3o3VjRJSk4wZ2k1eW5iOTdZMEVjamFYRjTSAcYBQVVfeXFMUHhHVVJwd3dCTWdUczZ6Qk5ZMERxQ3BLR0FiOWJTTWxZc1BCWi1XdE1rVVZBY0I5TEFpZDhJSWdRSDBfal9OTm5CcEF1WkV5azR0ODBVckJxYVVtOWs0TzdreUREeTExNnBjWE5HZjVZMDRtQWtCSkFqNjdzMzQ1WTFwai1fWFBqQnk4MW44QUFnUUc2TE81c3czNE5TR1BJQ1I1cDZ4eTdnbHdTd0ZuMktPdEJVWXozb29veHlTWE9QZzlvNlVB?oc=5"
+        }
+      ],
+      "published_at": "2026-12-04 08:41",
+      "sort_key": 1796373714.0,
+      "id": "7368730711801975566"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "프라보워 대통령, 글로벌 투자자들에게 국산차 프로젝트 제안... 2028년까지 전기 세단 생산 목표",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "prabowosubianto.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQk9JRHA3dE8zZ3BYU0MwVlpDZ0V3WTVvS1dLbVljak9JSkJDUDRZclpGdmQ4LW1iLXVFVzRKSUYyTGJlYTdkZWlfRWltYTlxZ3VaMVRleUp1U1lmTWFvNU5VOURvWnc0a1ZrUHA1TmRMSmE4MkgwcTd4QVdDbkE3WF9fMHoyOTJRQ1d1Q1ZCdVU1OVVZRWRtaGVIcl80a0hYUmxmc1k3TXZMNU5rX2JBdUZjcU03eWJQY0tKMnJhaUpsLW9PVVE?oc=5"
+        }
+      ],
+      "published_at": "2026-12-03 22:35",
+      "sort_key": 1796337348.0,
+      "id": "1879137920624914214"
+    },
+    {
+      "category": "pol",
+      "category_label": "정치·사회",
+      "title": "인도네시아, 2천억 달러가 넘는 희토류 매장지 발견 - 대통령",
+      "summary": "자카르타: (베르나마-스푸트니크/리아노보스티) 인도네시아에서 2천억 달러가 넘는 가치의 새로운 희토류 매장지가 발견되었다고 프라보워 수비안토 인도네시아 대통령이 3일(목) 밝혔다고 스푸트니크/리아노보스티가 보도했다.",
+      "type": "news",
+      "sources": [
+        {
+          "name": "The Star",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/03/indonesia-discovers-rare-earth-reserves-worth-over-us200bil---president"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/asia/news/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-4339461"
+        }
+      ],
+      "published_at": "2026-12-03 14:35",
+      "sort_key": 1796308500.0,
+      "id": "325774114044201307"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "인도네시아의 프라보워 대통령, 시장 불안 속에서 투자자들 앞에서 경제 정책 옹호",
+      "summary": "시장 불안 속에서 인도네시아의 프라보원이 투자자들 앞에서 경제 정책을 옹호한 내용에 대해 Devdiscourse에서 자세히 알아보세요.",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/international/4015849-indonesias-prabowo-defends-economic-policies-before-investors-amid-market-unease"
+        }
+      ],
+      "published_at": "2026-12-03 10:26",
+      "sort_key": 1796293561.0,
+      "id": "4937807553232868352"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
       "title": "2030년까지 연료 수입을 중단하려는 프라보워 대통령의 노력에 핵심적인 역할을 하는 전기차",
       "summary": "",
       "type": "news",
@@ -14,32 +86,12 @@
       ],
       "published_at": "2026-12-03 08:15",
       "sort_key": 1796285700.0,
-      "id": "3235117034402102489"
-    },
-    {
-      "category": "pol",
-      "category_label": "정치·사회",
-      "title": "인도네시아 대통령, 2천억 달러가 넘는 희토류 매장지 발견 발표",
-      "summary": "인도네시아 누사두아: 프라보워 수비안토 대통령은 지난 14일 인도네시아가 최근 2천억 달러가 넘는 가치의 새로운 희토류 매장지를 발견했다고 밝혔다.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Star",
-          "url": "https://www.thestar.com.my/business/business-news/2026/12/03/indonesia-discovers-rare-earth-reserves-worth-over-us200bil-president-says"
-        },
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/world/asia/news/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-4339461"
-        }
-      ],
-      "published_at": "2026-12-03 06:50",
-      "sort_key": 1796280600.0,
-      "id": "3010848663515705179"
+      "id": "1263188627891146921"
     },
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "2025년까지 인도네시아의 오토바이 대수는 1억 4,559만 대에 달할 것으로 예상되며, 그중 대부분이 동자바에 있을 것으로 전망됩니다.",
+      "title": "2025년까지 인도네시아의 오토바이 대수는 1억 4,559만 대에 달할 것으로 예상되며, 그중 동자바가 가장 많을 것으로 전망됩니다.",
       "summary": "",
       "type": "news",
       "sources": [
@@ -50,13 +102,13 @@
       ],
       "published_at": "2026-12-03 03:30",
       "sort_key": 1796268600.0,
-      "id": "1779284265311045599"
+      "id": "2790943732753347187"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "Eni, 인도네시아 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
-      "summary": "이탈리아 에너지 대기업 에니(Eni, NYSE: E)가 인도네시아 연안에서 대규모 천연가스전을 발견했다고 발표하며, 동남아시아에서 확대되고 있는 가스 및 LNG 포트폴리오를 강화했다.",
+      "summary": "이탈리아 에너지 대기업 에니(NYSE: E)가 인도네시아 연안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아 가스 및 LNG 포트폴리오를 더욱 강화했다.",
       "type": "news",
       "sources": [
         {
@@ -66,23 +118,7 @@
       ],
       "published_at": "2026-12-02 14:59",
       "sort_key": 1796223540.0,
-      "id": "1352773378422479038"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "인도네시아: 가톨릭 오토바이 단체가 가뭄 피해 마을에 24,000리터의 물을 배달하다",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Radio Veritas Asia",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkd0cW1ob2Y2N1NtQWZMYnlsS0xtUVFVd0ZCRkVoY053c09HQWZST3RZbi1PTXdqcU1fT1lHOVZTTW4tVDROcHkxSlB6aDRUTXFVaXdsblhab2tuZXRLbEQzTjdMU3JNNlFuM1dtbDZLajV5bV9DeG02eW12VXRfWHBGZ3hvMDNsUF9HaVF0eC04U2UzMWFkWHVYX3FFeDEtcmlobklxcUJsSDBPb1hyaHZXVEJ2blByakE?oc=5"
-        }
-      ],
-      "published_at": "2026-12-02 10:56",
-      "sort_key": 1796209009.0,
-      "id": "7536048140045480094"
+      "id": "111518044608969688"
     },
     {
       "category": "eco",
@@ -98,23 +134,7 @@
       ],
       "published_at": "2026-12-02 07:24",
       "sort_key": 1796196240.0,
-      "id": "7149012483175941065"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "인도네시아, 글로벌 자동차 공급망에서 더 큰 역할 추구 - 오스트랄라시아 차량 관리 협회(AfMA)",
-      "summary": "인도네시아, 글로벌 자동차 공급망에서 더 큰 역할 추구 호주-뉴질랜드 차량 관리 협회 - AfMA",
-      "type": "news",
-      "sources": [
-        {
-          "name": "AfMA",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUzJ2UllVMlFPSlNiNUlMUklEdk1LXzhKdDd0VGRJZFRnMXdFejFjU25lTktnblN4c1RHcEdCTEVrQjQ3Ym5sNVlrRWlFVnNZaExJbEtsaUtWZy03NkV2cDBOaGVyT2J0N3ZZYW9BVS1jNU4wMldhdUxsOFJ6bENpbEpfR0o2NHRoWFE?oc=5"
-        }
-      ],
-      "published_at": "2026-12-02 05:31",
-      "sort_key": 1796189488.0,
-      "id": "7258954360767615768"
+      "id": "1744539676251599837"
     },
     {
       "category": "eco",
@@ -130,7 +150,7 @@
       ],
       "published_at": "2026-11-30 07:08",
       "sort_key": 1796022480.0,
-      "id": "1922151497530882681"
+      "id": "8774790161924915553"
     },
     {
       "category": "pol",
@@ -150,13 +170,13 @@
       ],
       "published_at": "2026-11-30 05:40",
       "sort_key": 1796017200.0,
-      "id": "8385557517933337096"
+      "id": "8529828981571141350"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
       "title": "'정말 행복해요': 인도네시아 프라보워 대통령을 매료시킨 5살 전통 무술 스타를 만나보세요",
-      "summary": "어린 펜칵 실랏 스타 우장 자프란(Ujang Zhafran)의 아버지가 아들의 재능과 그의 성장에 영향을 미치는 의학적 질환에 대한 이야기를 전합니다. 이는 이 어린 소년이 인도네시아 프라보워 수비안토(Prabowo Subianto) 대통령과 함께 전국 교사의 날 기념식에 참석한 모습이 담긴 동영상이 화제가 된 후입니다.",
+      "summary": "어린 펜칵 실랏 스타 우장 자프란(Ujang Zhafran)의 아버지가 아들의 재능과 그의 성장에 영향을 미치는 의학적 질환에 대한 이야기를 전합니다. 이는 이 어린아이가 인도네시아 프라보워 수비안토(Prabowo Subianto) 대통령과 함께 전국 교사의 날 기념식에 참석한 모습이 담긴 동영상이 화제가 된 후입니다.",
       "type": "news",
       "sources": [
         {
@@ -166,13 +186,13 @@
       ],
       "published_at": "2026-11-29 02:00",
       "sort_key": 1795917600.0,
-      "id": "3029666511612058384"
+      "id": "61682807217860333"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "인도네시아, 투명성, 감독 및 법 집행 강화로 자본시장 개혁 추진",
-      "summary": "인도네시아 자카르타, 2026년 11월 27일 /PRNewswire/ -- 2026년 초, 인도네시아 금융감독원(OJK)은 자율규제기구(SRO)와 함께 청렴성, 투명성, 규율, 투자자 보호에 중점을 둔 인도네시아 자본시장 개혁을 위한 실행 계획을 발표했다.",
+      "title": "인도네시아, 투명성, 감독 및 법 집행 강화를 통한 자본시장 개혁 강화",
+      "summary": "인도네시아 자카르타, 2026년 11월 27일 /PRNewswire/ -- 2026년 초, 인도네시아 금융감독원(OJK)은 자율규제기구(SRO)와 함께 청렴성, 투명성, 규율 및 투자자 보호에 중점을 둔 인도네시아 자본시장 개혁을 위한 실행 계획을 발표했다.",
       "type": "news",
       "sources": [
         {
@@ -182,7 +202,7 @@
       ],
       "published_at": "2026-11-26 23:49",
       "sort_key": 1795736974.0,
-      "id": "8817330996592875902"
+      "id": "2237318337999185980"
     },
     {
       "category": "liv",
@@ -198,12 +218,12 @@
       ],
       "published_at": "2026-11-26 08:20",
       "sort_key": 1795681200.0,
-      "id": "3149954076469866676"
+      "id": "6489598954930746256"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되고 광부 13명이 사망함",
+      "title": "인도네시아 광산 사고: 범람한 강물로 100m 깊이의 갱도가 침수되어 광부 13명 사망",
       "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광에서 발생한 홍수로 인한 사망자 수가 13명으로 증가했으며, 12명 이상이 여전히 실종 상태이다...",
       "type": "news",
       "sources": [
@@ -214,7 +234,7 @@
       ],
       "published_at": "2026-11-26 03:03",
       "sort_key": 1795662180.0,
-      "id": "4954515278069073018"
+      "id": "610349552947675387"
     },
     {
       "category": "eco",
@@ -230,12 +250,12 @@
       ],
       "published_at": "2026-11-25 07:35",
       "sort_key": 1795592100.0,
-      "id": "3312318029662385680"
+      "id": "5706837287781042430"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상",
+      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상의 영예를 안았습니다.",
       "summary": "코팅강을 사용한 태국과 인도네시아의 혁신적인 디자인을 선보이는 Steel Architectural Awards ASEAN 2026 수상작을 만나보세요.",
       "type": "news",
       "sources": [
@@ -246,29 +266,13 @@
       ],
       "published_at": "2026-11-24 06:45",
       "sort_key": 1795502700.0,
-      "id": "4312488549545217215"
-    },
-    {
-      "category": "pol",
-      "category_label": "정치·사회",
-      "title": "인도네시아, 전 경찰청장을 대통령 약화 음모를 위한 반역죄로 기소했다고 관계자가 밝혔다",
-      "summary": "데브디스-코스(Devdiscourse)에서 '인도네시아, 전 경찰서장을 대통령 약화 목적으로 한 반역죄로 기소'에 대한 자세한 내용을 읽어보세요.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Devdiscourse",
-          "url": "https://www.devdiscourse.com/article/international/4011097-indonesia-charges-ex-police-chief-with-treason-aimed-at-undermining-president-official-says"
-        }
-      ],
-      "published_at": "2026-11-24 04:19",
-      "sort_key": 1795493998.0,
-      "id": "7586538653065912008"
+      "id": "6138700102720731046"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "자히드 부총리: 말레이시아와 인도네시아, 농촌 기업 육성 및 시장 접근성 향상을 위한 '자매 마을' 프로그램 추진 계획",
-      "summary": "발리, 11월 24일 — 말레이시아와 인도네시아는 농촌 기업가 정신을 강화하고, 시장 접근성을 확대하며, 비즈니스 협력을 촉진하기 위해 자매 마을 프로그램을 개발하고자 한다...",
+      "title": "자히드 부총리: 말레이시아와 인도네시아, 농촌 기업 활성화 및 시장 접근성 향상을 위한 '자매 마을' 프로그램 추진 계획",
+      "summary": "발리, 11월 24일 — 말레이시아와 인도네시아는 농촌 기업가 정신을 강화하고 시장 접근성을 확대하며 비즈니스 협력을 촉진하기 위해 자매 마을 프로그램을 개발하고자 한다...",
       "type": "news",
       "sources": [
         {
@@ -278,29 +282,13 @@
       ],
       "published_at": "2026-11-24 01:30",
       "sort_key": 1795483800.0,
-      "id": "4327607476993601591"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "인도네시아 중앙은행, MSCI가 프라보워와 논의한 결과 루피아에 긍정적이라고 밝혀",
-      "summary": "인도네시아 중앙은행이 MSCI가 프라보워와 루피아 지원에 대해 논의하고 있다고 밝힌 내용에 대해 Devdiscourse에서 자세히 알아보세요.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Devdiscourse",
-          "url": "https://www.devdiscourse.com/article/international/4010667-indonesia-central-bank-says-msci-talks-with-prabowo-support-rupiah"
-        }
-      ],
-      "published_at": "2026-11-23 07:54",
-      "sort_key": 1795420493.0,
-      "id": "2872876382219396508"
+      "id": "737845896922092686"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "인도네시아의 51Talk 학생이 COP31에서 기후 변화에 대해 연설하다",
-      "summary": "아타르(Athar)는 튀르키예 안탈야에서 열린 UN 기후변화 회의에서 기후변화에 대한 자신의 견해를 밝히며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
+      "summary": "아타르(Athar)는 튀르키예 안탈리아에서 열린 유엔 기후변화 회의에서 기후변화에 대한 자신의 견해를 밝히며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
       "type": "news",
       "sources": [
         {
@@ -310,12 +298,12 @@
       ],
       "published_at": "2026-11-23 01:26",
       "sort_key": 1795397216.0,
-      "id": "6265298703349817819"
+      "id": "2450575767244978979"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "EU와 인도네시아, 10년간의 협상 끝에 획기적인 자유무역협정 체결",
+      "title": "EU와 인도네시아, 10년에 걸친 협상 끝에 획기적인 자유무역협정 체결",
       "summary": "유럽연합(EU)과 인도네시아가 브뤼셀에서 획기적인 포괄적 경제 동반자 협정(CEPA)과 투자 보호 협정(IPA)에 공식 서명함으로써 거의 10년에 걸친...",
       "type": "news",
       "sources": [
@@ -342,12 +330,12 @@
       ],
       "published_at": "2026-11-21 17:57",
       "sort_key": 1795283820.0,
-      "id": "4549571636326928654"
+      "id": "1343902758838959310"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 대통령: 호르무즈 사태로 기후 행동의 경제적 측면이 변화했다",
+      "title": "인도네시아 대통령: 호르무즈 사태가 기후 행동의 경제학을 바꿨다",
       "summary": "COP 기후 정상회의는 결코 야심이 부족하지 않았습니다. 하지만 실행은 미흡했습니다. 선진국에서 재정적 압박이 가중됨에 따라 많은 국가가",
       "type": "news",
       "sources": [
@@ -358,7 +346,7 @@
       ],
       "published_at": "2026-11-14 15:41",
       "sort_key": 1794670872.0,
-      "id": "5962895954364906463"
+      "id": "5832474523613479957"
     },
     {
       "category": "liv",
@@ -374,13 +362,13 @@
       ],
       "published_at": "2026-11-14 03:05",
       "sort_key": 1794625518.0,
-      "id": "7971679813731165431"
+      "id": "5051817573056003457"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "메타와 구글, 출판사에 보상금 지급을 원하지 않아: 인도네시아의 AI 저작권 계획이 빅테크 기업들을 긴장시키는 이유",
-      "summary": "인도네시아는 저작권법 개정을 검토하고 있으며, 이에 따라 Meta, Google, TikTok과 같은 빅테크 기업들이 출판사의 콘텐츠를 사용하는 대가로 보상을 해야 할 가능성이 있습니다. , 기술 및 과학, Times Now",
+      "title": "Meta, Google, 출판사에 보상금 지급을 원하지 않아: 인도네시아의 AI 저작권 계획이 빅테크 기업을 긴장시키는 이유",
+      "summary": "인도네시아는 저작권법 개정을 검토하고 있으며, 이에 따라 Meta, Google, TikTok과 같은 빅테크 기업들이 출판사의 콘텐츠를 사용하는 대가로 보상을 해야 할 가능성이 있습니다. , 기술 및 과학, 타임스 나우",
       "type": "news",
       "sources": [
         {
@@ -390,13 +378,13 @@
       ],
       "published_at": "2026-11-11 13:53",
       "sort_key": 1794405216.0,
-      "id": "2327913493987665525"
+      "id": "6156351645561692810"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "빅테크 기업들이 인도네시아의 인공지능(AI) 저작권법 개정안에 반발하고 나섰다.",
-      "summary": "수요일, 디지털 플랫폼인 Meta와 TikTok이 Google과 함께 인도네시아 저작권법 개정안의 재검토를 촉구했습니다. 이 개정안은 디지털 플랫폼에 다음과 같은 비용을 지불하도록 요구하는 내용입니다...",
+      "title": "빅테크 기업들이 인도네시아의 AI 저작권법 개정안에 포함된 주요 변경 사항에 반발하고 나섰습니다.",
+      "summary": "수요일, 디지털 플랫폼인 Meta와 TikTok이 Google과 함께 인도네시아 저작권법 개정안의 재검토를 촉구했습니다. 이 개정안은 디지털 플랫폼이...을 지불하도록 요구하는 내용입니다.",
       "type": "news",
       "sources": [
         {
@@ -406,7 +394,7 @@
       ],
       "published_at": "2026-11-11 13:20",
       "sort_key": 1794403244.0,
-      "id": "6620689062076401379"
+      "id": "6723372593201301034"
     }
   ],
   "categories": [
@@ -418,7 +406,7 @@
     {
       "id": "pol",
       "label": "정치·사회",
-      "count": 4
+      "count": 3
     },
     {
       "id": "tek",
@@ -467,15 +455,27 @@
       "count": 2
     },
     {
-      "name": "Devdiscourse",
-      "count": 2
+      "name": "scanx.trade",
+      "count": 1
     },
     {
-      "name": "InvestorTrust",
+      "name": "CNBC TV18",
+      "count": 1
+    },
+    {
+      "name": "prabowosubianto.com",
       "count": 1
     },
     {
       "name": "The Daily Star",
+      "count": 1
+    },
+    {
+      "name": "Devdiscourse",
+      "count": 1
+    },
+    {
+      "name": "InvestorTrust",
       "count": 1
     },
     {
@@ -484,14 +484,6 @@
     },
     {
       "name": "OilPrice",
-      "count": 1
-    },
-    {
-      "name": "Radio Veritas Asia",
-      "count": 1
-    },
-    {
-      "name": "AfMA",
       "count": 1
     },
     {
@@ -523,6 +515,6 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-03 18:50:34",
+  "last_updated": "2026-12-04 09:51:25",
   "errors": {}
 }
