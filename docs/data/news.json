@@ -3,7 +3,7 @@
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "TVS Motor to invest over $50 million to double Indonesia capacity to 5 lakh units",
+      "title": "TVS 모터, 인도네시아 생산량을 50만 대까지 두 배로 늘리기 위해 5천만 달러 이상 투자",
       "summary": "",
       "type": "news",
       "sources": [
@@ -18,12 +18,12 @@
       ],
       "published_at": "2026-12-06 13:43",
       "sort_key": 1796564610.0,
-      "id": "8862190221024892509"
+      "id": "719564611392440907"
     },
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "XPENG-backed ARIDGE makes flying car debut in Bali",
+      "title": "XPENG이 후원하는 ARIDGE, 발리에서 비행 자동차 최초 공개",
       "summary": "",
       "type": "news",
       "sources": [
@@ -38,13 +38,49 @@
       ],
       "published_at": "2026-12-06 12:59",
       "sort_key": 1796561943.0,
-      "id": "742374744284745401"
+      "id": "1985688705985840681"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "인도네시아 동자바주에서 시장 건물이 붕괴되어 2명이 사망하고 여러 명이 부상을 입었습니다.",
+      "summary": "당국에 따르면 인도네시아 동자바주에 있는 시장 건물의 일부가 일요일 이른 아침에 붕괴되어 2명이 사망했다고 합니다.",
+      "type": "news",
+      "sources": [
+        {
+          "name": "The Star",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/two-people-die-and-several-injured-after-a-market-building-collapses-in-indonesias-east-java"
+        },
+        {
+          "name": "News18",
+          "url": "https://www.news18.com/agency-feeds/2-die-after-a-market-building-collapses-in-indonesias-east-java-10454928.html"
+        },
+        {
+          "name": "Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/market-building-collapses-in-indonesias-east-java-leaving-3-dead-and-others-feared-trapped/"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/market-building-collapses-in-indonesia-east-java-leaving-several-dead-december-6-2026/article71783131.ece"
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/world/market-building-collapses-in-indonesias-east-java-3-dead-several-feared-trapped/"
+        },
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/market-building-collapses-in-indonesias-east-java-leaving-3-dead"
+        }
+      ],
+      "published_at": "2026-12-06 10:25",
+      "sort_key": 1796552700.0,
+      "id": "9022358550864199748"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "Indonesia discovers rare earth reserves worth over US$200bil - president",
-      "summary": "JAKARTA: (Bernama-Sputik/RIA Novosti) New rare earth metal reserves valued at over US$200 billion have been discovered in Indonesia, Indonesian President Prabowo Subianto said on Thursday (Dec 3), reported Sputnik/RIA Novosti.",
+      "title": "인도네시아, 2천억 달러가 넘는 희토류 매장지 발견 - 대통령",
+      "summary": "자카르타: (베르나마-스푸트니크/리아 노보스티) 인도네시아에서 2,000억 달러가 넘는 가치의 새로운 희토류 매장지가 발견되었다고 프라보워 수비안토 인도네시아 대통령이 3일(목) 밝혔다고 스푸트니크/리아 노보스티가 보도했다.",
       "type": "news",
       "sources": [
         {
@@ -58,29 +94,13 @@
       ],
       "published_at": "2026-12-03 14:35",
       "sort_key": 1796308500.0,
-      "id": "7510533086035845539"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "Indonesia's Prabowo defends economic policies before investors amid market unease",
-      "summary": "Read more about Indonesia's Prabowo defends economic policies before investors amid market unease on Devdiscourse",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Devdiscourse",
-          "url": "https://www.devdiscourse.com/article/international/4015849-indonesias-prabowo-defends-economic-policies-before-investors-amid-market-unease"
-        }
-      ],
-      "published_at": "2026-12-03 10:26",
-      "sort_key": 1796293561.0,
-      "id": "7340483011374193355"
+      "id": "5245477109113450657"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "Eni Finds More Gas Near Indonesia’s Existing LNG Infrastructure",
-      "summary": "Italian energy giant Eni (NYSE: E) has announced a significant natural gas discovery offshore Indonesia, strengthening its growing Southeast Asian gas and LNG portfolio.",
+      "title": "Eni, 인도네시아 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
+      "summary": "이탈리아 에너지 대기업 에니(Eni, NYSE: E)가 인도네시아 연안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아에서 확대 중인 가스 및 LNG 포트폴리오를 더욱 강화했다.",
       "type": "news",
       "sources": [
         {
@@ -90,45 +110,13 @@
       ],
       "published_at": "2026-12-02 14:59",
       "sort_key": 1796223540.0,
-      "id": "3531842014731096118"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "Indonesia rupiah hits record low as energy costs spike",
-      "summary": "Indonesia’s rupiah hits record low as energy costs and fiscal concerns weigh on the currency. Read more at straitstimes.com.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Straits Times",
-          "url": "https://www.straitstimes.com/business/indonesias-rupiah-hits-record-low-as-energy-costs-spike"
-        }
-      ],
-      "published_at": "2026-12-02 07:24",
-      "sort_key": 1796196240.0,
-      "id": "3935935344897706627"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "KT&G Makes Direct Entry into Indonesia's Heated Tobacco Market",
-      "summary": "/PRNewswire/ -- KT&G (CEO, Kyung-man Bang) launched its heated tobacco device, FLEX, and four varieties of its heated tobacco sticks, FAIIM, in Indonesia on...",
-      "type": "news",
-      "sources": [
-        {
-          "name": "PR Newswire UK",
-          "url": "https://www.prnewswire.co.uk/news-releases/ktg-makes-direct-entry-into-indonesias-heated-tobacco-market-302952372.html"
-        }
-      ],
-      "published_at": "2026-11-30 07:08",
-      "sort_key": 1796022480.0,
-      "id": "1869027952539388306"
+      "id": "6457768850453758204"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "Indonesia's President exposes plot to destabilise the government",
-      "summary": "A new update has just dropped, and it comes directly from Indonesia's President Prabowo Subianto. According to him, there had been a plot to destabilise the government, remove him from office, and...",
+      "title": "인도네시아 대통령, 정부를 불안정하게 만들려는 음모 폭로",
+      "summary": "방금 새로운 소식이 전해졌으며, 이 소식은 인도네시아의 프라보워 수비안토 대통령이 직접 전한 것입니다. 그에 따르면, 정부를 불안정하게 만들고 그를 직위에서 끌어내리려는 음모가 있었으며...",
       "type": "news",
       "sources": [
         {
@@ -142,13 +130,13 @@
       ],
       "published_at": "2026-11-30 05:40",
       "sort_key": 1796017200.0,
-      "id": "8675302456471884331"
+      "id": "7040049078312424300"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "‘So happy’: Meet the 5-year-old traditional martial art star who charmed Indonesia's President Prabowo",
-      "summary": "The father of young pencak silat star Ujang Zhafran shares the story of his son’s talent and the medical condition affecting his growth, after a video went viral of the little boy sitting with Indonesian President Prabowo Subianto at the National Teachers’ Day celebration.",
+      "title": "'정말 행복해요': 인도네시아 프라보워 대통령을 매료시킨 5살 전통 무술 스타를 만나보세요",
+      "summary": "어린 펜칵 실랏 스타 우장 자프란(Ujang Zhafran)의 아버지가 아들의 재능과 그의 성장에 영향을 미치는 의학적 질환에 대한 이야기를 전합니다. 이는 이 작은 소년이 인도네시아 프라보워 수비안토(Prabowo Subianto) 대통령과 함께 전국 교사의 날 기념식에 참석한 모습이 담긴 동영상이 화제가 된 후입니다.",
       "type": "news",
       "sources": [
         {
@@ -158,29 +146,13 @@
       ],
       "published_at": "2026-11-29 02:00",
       "sort_key": 1795917600.0,
-      "id": "7703842960323273583"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "Indonesia Strengthens Capital Market Reform Through Enhanced Transparency, Supervision, and Law Enforcement",
-      "summary": "JAKARTA, Indonesia, Nov. 27, 2026 /PRNewswire/ -- In early 2026, the Indonesia Financial Services Authority (OJK), together with the Self-Regulatory Organizations (SROs), launched action plans to reform Indonesia's capital market, focusing on integrity, transparency, discipline, and investor protection.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "url": "https://www.manilatimes.net/2026/11/27/tmt-newswire/pr-newswire/indonesia-strengthens-capital-market-reform-through-enhanced-transparency-supervision-and-law-enforcement/2478816"
-        }
-      ],
-      "published_at": "2026-11-26 23:49",
-      "sort_key": 1795736974.0,
-      "id": "2141876990273096512"
+      "id": "1982150939740781497"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "Indonesia disaster: 13 dead, 13 still trapped after rain floods illegal gold mine",
-      "summary": "At least 13 people were confirmed dead and 13 still remain trapped underground after an illegal gold mine in Indonesia got flooded.",
+      "title": "인도네시아 재난: 폭우로 불법 금광이 침수되어 13명이 사망하고 13명이 여전히 매몰된 상태",
+      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며 13명이 여전히 지하에 갇혀 있습니다.",
       "type": "news",
       "sources": [
         {
@@ -190,13 +162,13 @@
       ],
       "published_at": "2026-11-26 08:20",
       "sort_key": 1795681200.0,
-      "id": "6208895829259042991"
+      "id": "7318179160052241958"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "Indonesia mining disaster: 100m-deep shaft flooded by overflowing river, 13 miners dead",
-      "summary": "JAKARTA, Nov 26 — The death toll from flooding in an illegal gold mine on Indonesia’s Java island, following heavy rain, rose to 13 with more than a dozen others still missing,...",
+      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되고 광부 13명이 사망함",
+      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광이 침수되면서 사망자가 13명으로 늘어났으며, 12명 이상이 여전히 실종된 상태이다...",
       "type": "news",
       "sources": [
         {
@@ -206,29 +178,13 @@
       ],
       "published_at": "2026-11-26 03:03",
       "sort_key": 1795662180.0,
-      "id": "840760180462878375"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "Indonesia central bank keeps benchmark rate at 6% in 2027",
-      "summary": "Indonesia central bank expects benchmark rate to stay at 6% in 2027 as it supports the rupiah and growth. Read more at straitstimes.com.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Straits Times",
-          "url": "https://www.straitstimes.com/business/indonesia-central-bank-expects-to-keep-benchmark-rate-at-6-in-2027-governor-says"
-        }
-      ],
-      "published_at": "2026-11-25 07:35",
-      "sort_key": 1795592100.0,
-      "id": "4569520170403352287"
+      "id": "5116631591443968422"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "Four Projects in Thailand and Indonesia Recognized at the Steel Architectural Awards ASEAN 2026",
-      "summary": "Discover the Steel Architectural Awards ASEAN 2026 winners, showcasing innovative designs in Thailand and Indonesia using coated steel.",
+      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상의 영예를 안았습니다.",
+      "summary": "코팅강을 사용한 태국과 인도네시아의 혁신적인 디자인을 선보이는 Steel Architectural Awards ASEAN 2026 수상작을 만나보세요.",
       "type": "news",
       "sources": [
         {
@@ -238,29 +194,13 @@
       ],
       "published_at": "2026-11-24 06:45",
       "sort_key": 1795502700.0,
-      "id": "7110505788223262525"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "DPM Zahid: Malaysia, Indonesia eye ‘Sister Village’ programme to boost rural businesses, market access",
-      "summary": "BALI, Nov 24 — Malaysia and Indonesia are looking to develop a Sister Village programme to strengthen rural entrepreneurship, expand market access and foster business cooperation...",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/24/dpm-zahid-malaysia-indonesia-eye-sister-village-programme-to-boost-rural-businesses-market-access/244504"
-        }
-      ],
-      "published_at": "2026-11-24 01:30",
-      "sort_key": 1795483800.0,
-      "id": "5291814864078006718"
+      "id": "5531996096366798340"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "51Talk Student from Indonesia Takes the Stage at COP31 to Speak on Climate Change",
-      "summary": "Athar shares his perspective on climate change at the UN Climate Change Conference in Antalya, Türkiye, joining young participants from six countries on the global stage.",
+      "title": "인도네시아의 51Talk 학생이 COP31에서 기후 변화에 대해 연설하다",
+      "summary": "아타르(Athar)는 터키 안탈야에서 열린 UN 기후변화 회의에서 기후변화에 대한 자신의 견해를 밝히며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
       "type": "news",
       "sources": [
         {
@@ -270,13 +210,13 @@
       ],
       "published_at": "2026-11-23 01:26",
       "sort_key": 1795397216.0,
-      "id": "2987960187911078924"
+      "id": "6401280748155973659"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "EU and Indonesia sign landmark free trade deal after 10-year talks",
-      "summary": "The European Union and Indonesia officially signed their landmark Comprehensive Economic Partnership Agreement and Investment Protection Agreement in Brussels, concluding nearly a decade of...",
+      "title": "EU와 인도네시아, 10년간의 협상 끝에 획기적인 자유무역협정 체결",
+      "summary": "유럽연합(EU)과 인도네시아가 브뤼셀에서 획기적인 포괄적 경제 동반자 협정(CEPA)과 투자 보호 협정(IPA)에 공식 서명함으로써 거의 10년에 걸친...",
       "type": "news",
       "sources": [
         {
@@ -302,13 +242,13 @@
       ],
       "published_at": "2026-11-21 17:57",
       "sort_key": 1795283820.0,
-      "id": "8214779836569505236"
+      "id": "2994209363314148484"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "Indonesia President: Hormuz Changed the Economics of Climate Action",
-      "summary": "The COP climate summits have never been short on ambition. But follow-through has fallen short. As fiscal pressures mount in developed countries, many are",
+      "title": "인도네시아 대통령: 호르무즈 사태가 기후 행동의 경제학을 바꿨다",
+      "summary": "COP 기후 정상회의는 결코 야심이 부족하지 않았습니다. 하지만 실행은 미흡했습니다. 선진국에서 재정적 압박이 가중됨에 따라 많은 국가들이",
       "type": "news",
       "sources": [
         {
@@ -318,13 +258,13 @@
       ],
       "published_at": "2026-11-14 15:41",
       "sort_key": 1794670872.0,
-      "id": "8495535801617393836"
+      "id": "1636171179326127714"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "Researchers investigate health impact of burning plastic waste in Indonesia",
-      "summary": "For decades, locals in East Java in Indonesia have been burning plastic waste but may not have been aware of the health consequences.",
+      "title": "연구자들이 인도네시아에서 플라스틱 폐기물 소각이 건강에 미치는 영향을 조사합니다",
+      "summary": "수십 년 동안 인도네시아 동자바의 주민들은 플라스틱 폐기물을 소각해 왔지만 건강에 미치는 영향에 대해 잘 모르고 있었을 수 있습니다.",
       "type": "news",
       "sources": [
         {
@@ -334,13 +274,13 @@
       ],
       "published_at": "2026-11-14 03:05",
       "sort_key": 1794625518.0,
-      "id": "6063109411970407487"
+      "id": "2261103397740716994"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "Meta, Google Don't Want To Pay Publishers: How Indonesia's AI Copyright Plan Is Putting Big Tech On Edge",
-      "summary": "Indonesia is considering amendments to its copyright law, potentially requiring tech giants like Meta, Google, and TikTok to compensate publishers for using their content. , Technology & Science, Times Now",
+      "title": "Meta, Google, 출판사에 보상금 지급을 원하지 않아: 인도네시아의 AI 저작권 계획이 빅테크 기업들을 긴장시키는 이유",
+      "summary": "인도네시아는 저작권법 개정을 검토하고 있으며, 이에 따라 Meta, Google, TikTok과 같은 빅테크 기업들이 출판사의 콘텐츠를 사용하는 대가로 보상을 해야 할 가능성이 있습니다. , 기술 및 과학, Times Now",
       "type": "news",
       "sources": [
         {
@@ -350,13 +290,13 @@
       ],
       "published_at": "2026-11-11 13:53",
       "sort_key": 1794405216.0,
-      "id": "1890831407790606789"
+      "id": "454727004766264060"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "Tech giants push back against major changes to Indonesia’s proposed AI copyright law",
-      "summary": "On Wednesday, digital platforms Meta, and TikTok joined Google in pushing for a reconsideration of the updates to Indonesia’s copyright law that would require digital platforms to pay...",
+      "title": "빅테크 기업들이 인도네시아의 AI 저작권법 개정안에 대한 주요 변경 사항에 반발하다",
+      "summary": "수요일, 디지털 플랫폼인 Meta와 TikTok이 Google과 함께 인도네시아 저작권법 개정안에 대한 재고를 촉구했습니다. 이 개정안은 디지털 플랫폼이 다음과 같은 비용을 지불하도록 요구하는 내용입니다...",
       "type": "news",
       "sources": [
         {
@@ -366,14 +306,14 @@
       ],
       "published_at": "2026-11-11 13:20",
       "sort_key": 1794403244.0,
-      "id": "591430194645096790"
+      "id": "7492481823033751775"
     }
   ],
   "categories": [
     {
       "id": "eco",
       "label": "경제·증시",
-      "count": 6
+      "count": 1
     },
     {
       "id": "pol",
@@ -404,26 +344,18 @@
   "sources": [
     {
       "name": "The Star",
-      "count": 3
-    },
-    {
-      "name": "The Straits Times",
-      "count": 3
+      "count": 4
     },
     {
       "name": "The News International",
       "count": 3
     },
     {
+      "name": "The Straits Times",
+      "count": 2
+    },
+    {
       "name": "CNA",
-      "count": 2
-    },
-    {
-      "name": "The Manila Times",
-      "count": 2
-    },
-    {
-      "name": "Malay Mail",
       "count": 2
     },
     {
@@ -443,11 +375,23 @@
       "count": 1
     },
     {
-      "name": "The Daily Star",
+      "name": "News18",
       "count": 1
     },
     {
-      "name": "Devdiscourse",
+      "name": "Daily Excelsior",
+      "count": 1
+    },
+    {
+      "name": "The Hindu",
+      "count": 1
+    },
+    {
+      "name": "The Tribune",
+      "count": 1
+    },
+    {
+      "name": "The Daily Star",
       "count": 1
     },
     {
@@ -455,15 +399,19 @@
       "count": 1
     },
     {
-      "name": "PR Newswire UK",
-      "count": 1
-    },
-    {
       "name": "Times of India",
       "count": 1
     },
     {
+      "name": "Malay Mail",
+      "count": 1
+    },
+    {
       "name": "ArchDaily",
+      "count": 1
+    },
+    {
+      "name": "The Manila Times",
       "count": 1
     },
     {
@@ -483,6 +431,6 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-06 16:35:39",
+  "last_updated": "2026-12-06 22:54:50",
   "errors": {}
 }
