@@ -1,10 +1,106 @@
 {
   "items": [
     {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "Indonesia to Inaugurate Third EV Battery Plant as Downstream Push Gains Momentum",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Jakarta Globe",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVFhuNEhIYW9rWHJCbFIyUURDc0tEYmI2ZkZ2QXRNSVFZWGowTFZXTTZ5Y0dZN1lKSXJVWVM5YUZKbzlibUVyeHRxdHR3MjBNUngwcTB0ZVlfd25Yd3doVUhrV2o1UU1uT2J6YUI0R2ZwdHB3ZTc3NUlQSWJKeTlVVlpTWHltT1ROMG9vNWpneVBMYkZQMW9Xc1g5ZDVFT1UwUEVnN3ZEc20tWF92SEV0RG5URQ?oc=5"
+        }
+      ],
+      "published_at": "2026-12-08 13:35",
+      "sort_key": 1796736900.0,
+      "id": "6786632793886446307"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "On Wednesday, Prabowo Scheduled to Inaugurate Electric Vehicle Battery Factory in Karawang",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObmpWbXF5VURnUHpiTy1yNkphdEg1MVplQ2lzclo5OTZhV2hvNzk1QWdPc3ZwWWxZS2U0WkFUMTdoMmpIWEs0ZUtTdlQ3LWtiSDJQLXFZWURsdWNuazVsaUk4MDRQMHZIcHhGWkdkM2NjMTJVMVM3S1RmVHBHcFY0aHl4WEtXT1FPSzZRZ1d4Yy1VYWt5MXF5V1ZhWHo0OHFJSFFLY0Y1enBYRk9GYkEtYWpWMWhLWmFfcjNxX3YtUEI4RzVRUEFj?oc=5"
+        }
+      ],
+      "published_at": "2026-12-08 09:03",
+      "sort_key": 1796720614.0,
+      "id": "3023172922845052004"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "TVS Motor to double Indonesia plant production to 500K units",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Zigwheels",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRkJnaXRaMXJoaFQ4ZGtoeC0tTUE0OXZiLUstUC1heHZJR2M3SGRKRG1iUm90TDBNQ2tXRGJ6Nk03V2UwOGwzaVJNODNhX3ItY1I4dmpUSFNYZ2hoRkpMRWhKR1ZqM19ieTZpMi16QlllUm5fM09MUnZld0hmSWhwZ05VLTFiY2NCSGJDZ2FFX3FZRXRZYXJySWRNX2Nnb1NRVXJENDg1Q0JCWTTSAasBQVVfeXFMT0ZCZ2l0WjFyaGhUOGRraHgtLU1BNDl2Yi1LLVAtYXh2SUdjN0hkSkRtYlJvdEwwTUNrV0RiejZNN1dlMDhsM2lSTTgzYV9yLWNSOHZqVEhTWGdoaEZKTEVoSkdWajNfYnk2aTItekJZZVJuXzNPTFJ2ZXdIZklocGdOVS0xYmNjQkhiQ2dhRV9xWUV0WWFycklkTV9jZ29TUVVyRDQ4NUNCQlk0?oc=5"
+        }
+      ],
+      "published_at": "2026-12-08 04:38",
+      "sort_key": 1796704729.0,
+      "id": "2773658509584225077"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "China’s EV Maker Xpeng Signals Openness to Indonesian Factory",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Jakarta Globe",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZk9JbXpjdVZvbTZTanFRUHRiTVdqUnN2SDdfRW15d19mUkZlRHozcktiV2huZXB0a0NKc0o0dWR5ZHRPR1RPbEwxcHBvMU90bVExelo1aTlLWmlrUExFejYxSHpYRWtnZjJSRmd6c2xtQ3JINHlvM2lSVjQtT1FLeDVPRVlWYUM3YXR0bmN1QVpOSEctSnZSYg?oc=5"
+        }
+      ],
+      "published_at": "2026-12-08 04:12",
+      "sort_key": 1796703120.0,
+      "id": "4664838393790016698"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "TVS Motor Bets $50 Million on Indonesia’s Export Future",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Serrari Group",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDNMTVN5STZlYjRFdnhkRWxfanJBLU9oQ3FTb005YjVxTHpGX3plbnVMd194ZkNBcGdZTWU1V0QzWXhfTklXMDFHYXcza2xyd2xuWGRLNjJveHg1XzJYQkYyelQ2b3NIaEw3TlJsQ2ZBZ2JENHU3SWpCTGJPX0JBM3QyTDdDUQ?oc=5"
+        }
+      ],
+      "published_at": "2026-12-07 11:26",
+      "sort_key": 1796642808.0,
+      "id": "1444635779755004970"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "Indonesia Had 4,700 EV Charging Stations in 2025; Here Is Their Distribution",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Databoks",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWUwySHEwLVlKTGtYdE1nZVRQdk5oeGxuc05RSXR4VTFCY3lVX2lwMEpxSVNGVVdYemlHcjFiZTdKOWNjMVV5aEp1TVN6ejV0MDlpZVViM2VzODNIdFhqcGhYMWhETkxkTUdyd2haZzdtR2pya2loWGdIM3NxaHJuOWNHeXdTaXY1QUlZbHpRbzlFTjVMT2dtQklKaDlJODNxOXkzY3d5TWp6QjJ5VXU1ODZUS3NSR1dHNlgyUktzOHVWNzJoTWNudDN2ckV5Nzdub0s2UTI2ZDdteWtLMnAzOUJiSG9rekFpaFh6YmZzSy0?oc=5"
+        }
+      ],
+      "published_at": "2026-12-07 11:19",
+      "sort_key": 1796642354.0,
+      "id": "8969876263070211641"
+    },
+    {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "인도네시아 시장 건물 붕괴로 2명 사망",
-      "summary": "인도네시아 동자바주에 있는 시장 건물의 일부가 붕괴되어 콘크리트와 잔해가 바닥으로 떨어지면서 2명이 사망했습니다.",
+      "title": "Two die in market building collapse in Indonesia",
+      "summary": "Two people have died after a section of a market building in Indonesia's East Java province collapsed, sending concrete and debris crashing to the ground.",
       "type": "news",
       "sources": [
         {
@@ -34,13 +130,13 @@
       ],
       "published_at": "2026-12-06 22:13",
       "sort_key": 1796595216.0,
-      "id": "7541237851817542874"
+      "id": "3064233902017421611"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "인도네시아 대통령, 2천억 달러가 넘는 희토류 매장지 발견 발표",
-      "summary": "프라보워 수비안토 대통령은 지난 목요일, 인도네시아가 최근 2천억 달러가 넘는 가치의 새로운 희토류 매장지를 발견했다고 밝혔다.",
+      "title": "Indonesia discovers rare earth reserves worth over $200 billion, president says",
+      "summary": "Indonesia has recently discovered new rare earth deposits worth more than $200 billion, President Prabowo Subianto said on Thursday.",
       "type": "news",
       "sources": [
         {
@@ -58,13 +154,13 @@
       ],
       "published_at": "2026-12-06 20:44",
       "sort_key": 1796589867.0,
-      "id": "8349691414226884382"
+      "id": "9157091713340015967"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "Eni, 인도네시아 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
-      "summary": "이탈리아 에너지 대기업 에니(NYSE: E)가 인도네시아 연안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아 가스 및 LNG 포트폴리오를 더욱 강화했다.",
+      "title": "Eni Finds More Gas Near Indonesia’s Existing LNG Infrastructure",
+      "summary": "Italian energy giant Eni (NYSE: E) has announced a significant natural gas discovery offshore Indonesia, strengthening its growing Southeast Asian gas and LNG portfolio.",
       "type": "news",
       "sources": [
         {
@@ -74,13 +170,13 @@
       ],
       "published_at": "2026-12-02 14:59",
       "sort_key": 1796223540.0,
-      "id": "7728215657518898034"
+      "id": "1063874564025087430"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "인도네시아 대통령, 정부를 불안정하게 만들려는 음모 폭로",
-      "summary": "방금 새로운 소식이 전해졌으며, 이 소식은 인도네시아의 프라보워 수비안토 대통령이 직접 전한 것입니다. 그에 따르면, 정부를 불안정하게 만들고 그를 퇴임시키려는 음모가 있었으며...",
+      "title": "Indonesia's President exposes plot to destabilise the government",
+      "summary": "A new update has just dropped, and it comes directly from Indonesia's President Prabowo Subianto. According to him, there had been a plot to destabilise the government, remove him from office, and...",
       "type": "news",
       "sources": [
         {
@@ -90,13 +186,13 @@
       ],
       "published_at": "2026-11-30 05:40",
       "sort_key": 1796017200.0,
-      "id": "533769699404922825"
+      "id": "4251214734166557002"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "'정말 행복해요': 인도네시아 프라보워 대통령을 매료시킨 5살 전통 무술 스타를 만나보세요",
-      "summary": "어린 펜칵 실랏 스타 우장 자프란(Ujang Zhafran)의 아버지가 아들의 재능과 성장에 영향을 미치는 건강 문제에 대한 이야기를 전했습니다. 이는 이 어린 소년이 인도네시아 프라보워 수비안토(Prabowo Subianto) 대통령과 함께 전국 교사의 날 기념식에 참석한 모습이 담긴 동영상이 화제가 된 후였습니다.",
+      "title": "‘So happy’: Meet the 5-year-old traditional martial art star who charmed Indonesia's President Prabowo",
+      "summary": "The father of young pencak silat star Ujang Zhafran shares the story of his son’s talent and the medical condition affecting his growth, after a video went viral of the little boy sitting with Indonesian President Prabowo Subianto at the National Teachers’ Day celebration.",
       "type": "news",
       "sources": [
         {
@@ -106,13 +202,13 @@
       ],
       "published_at": "2026-11-29 02:00",
       "sort_key": 1795917600.0,
-      "id": "1010081898581022022"
+      "id": "2418527483008868478"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 재난: 폭우로 불법 금광이 침수되어 13명이 사망하고 13명이 여전히 매몰된 상태",
-      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며, 13명이 여전히 지하에 갇혀 있습니다.",
+      "title": "Indonesia disaster: 13 dead, 13 still trapped after rain floods illegal gold mine",
+      "summary": "At least 13 people were confirmed dead and 13 still remain trapped underground after an illegal gold mine in Indonesia got flooded.",
       "type": "news",
       "sources": [
         {
@@ -122,13 +218,13 @@
       ],
       "published_at": "2026-11-26 08:20",
       "sort_key": 1795681200.0,
-      "id": "4983627839963745381"
+      "id": "8706444887296722407"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되고 광부 13명이 사망함",
-      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광에서 발생한 홍수로 인한 사망자 수가 13명으로 늘어났으며, 12명 이상이 여전히 실종 상태이다...",
+      "title": "Indonesia mining disaster: 100m-deep shaft flooded by overflowing river, 13 miners dead",
+      "summary": "JAKARTA, Nov 26 — The death toll from flooding in an illegal gold mine on Indonesia’s Java island, following heavy rain, rose to 13 with more than a dozen others still missing,...",
       "type": "news",
       "sources": [
         {
@@ -138,13 +234,13 @@
       ],
       "published_at": "2026-11-26 03:03",
       "sort_key": 1795662180.0,
-      "id": "9023434798190697861"
+      "id": "3744433112641077021"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상의 영예를 안았습니다.",
-      "summary": "코팅강을 사용한 태국과 인도네시아의 혁신적인 디자인을 선보이는 Steel Architectural Awards ASEAN 2026 수상작을 만나보세요.",
+      "title": "Four Projects in Thailand and Indonesia Recognized at the Steel Architectural Awards ASEAN 2026",
+      "summary": "Discover the Steel Architectural Awards ASEAN 2026 winners, showcasing innovative designs in Thailand and Indonesia using coated steel.",
       "type": "news",
       "sources": [
         {
@@ -154,13 +250,13 @@
       ],
       "published_at": "2026-11-24 06:45",
       "sort_key": 1795502700.0,
-      "id": "5260686294053443979"
+      "id": "740849587676679287"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아의 51Talk 학생이 COP31에서 기후 변화에 대해 연설하다",
-      "summary": "아타르는 튀르키예 안탈리아에서 열린 UN 기후변화 회의에서 기후변화에 대한 자신의 견해를 밝히며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
+      "title": "51Talk Student from Indonesia Takes the Stage at COP31 to Speak on Climate Change",
+      "summary": "Athar shares his perspective on climate change at the UN Climate Change Conference in Antalya, Türkiye, joining young participants from six countries on the global stage.",
       "type": "news",
       "sources": [
         {
@@ -170,13 +266,13 @@
       ],
       "published_at": "2026-11-23 01:26",
       "sort_key": 1795397216.0,
-      "id": "796763249828072839"
+      "id": "1829617159291284360"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "EU와 인도네시아, 10년간의 협상 끝에 획기적인 자유무역협정 체결",
-      "summary": "유럽연합(EU)과 인도네시아가 브뤼셀에서 획기적인 포괄적 경제 동반자 협정(CEPA)과 투자 보호 협정(IPA)에 공식 서명함으로써 거의 10년에 걸친...",
+      "title": "EU and Indonesia sign landmark free trade deal after 10-year talks",
+      "summary": "The European Union and Indonesia officially signed their landmark Comprehensive Economic Partnership Agreement and Investment Protection Agreement in Brussels, concluding nearly a decade of...",
       "type": "news",
       "sources": [
         {
@@ -202,13 +298,13 @@
       ],
       "published_at": "2026-11-21 17:57",
       "sort_key": 1795283820.0,
-      "id": "8607767897215546751"
+      "id": "1209157070005006626"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 대통령: 호르무즈 사태가 기후 행동의 경제학을 바꿨다",
-      "summary": "COP 기후 정상회의는 결코 야심이 부족하지 않았습니다. 하지만 실행은 미흡했습니다. 선진국에서 재정적 압박이 가중됨에 따라 많은 국가가",
+      "title": "Indonesia President: Hormuz Changed the Economics of Climate Action",
+      "summary": "The COP climate summits have never been short on ambition. But follow-through has fallen short. As fiscal pressures mount in developed countries, many are",
       "type": "news",
       "sources": [
         {
@@ -218,13 +314,13 @@
       ],
       "published_at": "2026-11-14 15:41",
       "sort_key": 1794670872.0,
-      "id": "8728824368724892812"
+      "id": "5644996353584604178"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "연구자들이 인도네시아에서 플라스틱 폐기물 소각이 건강에 미치는 영향을 조사합니다.",
-      "summary": "수십 년 동안 인도네시아 동자바의 주민들은 플라스틱 폐기물을 소각해 왔지만 건강에 미치는 영향에 대해 잘 모르고 있었을 수 있습니다.",
+      "title": "Researchers investigate health impact of burning plastic waste in Indonesia",
+      "summary": "For decades, locals in East Java in Indonesia have been burning plastic waste but may not have been aware of the health consequences.",
       "type": "news",
       "sources": [
         {
@@ -234,13 +330,13 @@
       ],
       "published_at": "2026-11-14 03:05",
       "sort_key": 1794625518.0,
-      "id": "1832522747724382663"
+      "id": "6199221761603724377"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "메타, 구글은 출판사에 보상금을 지급하고 싶어하지 않습니다. 인도네시아의 AI 저작권 계획이 빅테크 기업들을 긴장시키는 이유는 무엇일까요?",
-      "summary": "인도네시아는 저작권법 개정을 검토하고 있으며, 이에 따라 Meta, Google, TikTok과 같은 빅테크 기업들이 게시자의 콘텐츠를 사용하는 대가로 보상을 해야 할 가능성이 있습니다. , 기술 및 과학, 타임스 나우",
+      "title": "Meta, Google Don't Want To Pay Publishers: How Indonesia's AI Copyright Plan Is Putting Big Tech On Edge",
+      "summary": "Indonesia is considering amendments to its copyright law, potentially requiring tech giants like Meta, Google, and TikTok to compensate publishers for using their content. , Technology & Science, Times Now",
       "type": "news",
       "sources": [
         {
@@ -250,13 +346,13 @@
       ],
       "published_at": "2026-11-11 13:53",
       "sort_key": 1794405216.0,
-      "id": "3938411402533422517"
+      "id": "7143912264383412859"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "빅테크 기업들이 인도네시아의 AI 저작권법 개정안에 반발하다",
-      "summary": "수요일, 디지털 플랫폼인 Meta와 TikTok이 Google과 함께 인도네시아 저작권법 개정안에 대한 재검토를 촉구했습니다. 이 개정안은 디지털 플랫폼이...을 지불하도록 요구하는 내용입니다.",
+      "title": "Tech giants push back against major changes to Indonesia’s proposed AI copyright law",
+      "summary": "On Wednesday, digital platforms Meta, and TikTok joined Google in pushing for a reconsideration of the updates to Indonesia’s copyright law that would require digital platforms to pay...",
       "type": "news",
       "sources": [
         {
@@ -266,7 +362,7 @@
       ],
       "published_at": "2026-11-11 13:20",
       "sort_key": 1794403244.0,
-      "id": "2766359893706071606"
+      "id": "8435423617207393694"
     }
   ],
   "categories": [
@@ -288,7 +384,7 @@
     {
       "id": "car",
       "label": "자동차",
-      "count": 0
+      "count": 6
     },
     {
       "id": "int",
@@ -311,6 +407,10 @@
       "count": 3
     },
     {
+      "name": "Jakarta Globe",
+      "count": 2
+    },
+    {
       "name": "Times of India",
       "count": 2
     },
@@ -321,6 +421,22 @@
     {
       "name": "CNA",
       "count": 2
+    },
+    {
+      "name": "Kompas.com",
+      "count": 1
+    },
+    {
+      "name": "Zigwheels",
+      "count": 1
+    },
+    {
+      "name": "Serrari Group",
+      "count": 1
+    },
+    {
+      "name": "Databoks",
+      "count": 1
     },
     {
       "name": "PerthNow",
@@ -375,8 +491,6 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-08 15:02:21",
-  "errors": {
-    "car": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Indonesia+%28automotive+OR+%22electric+vehicle%22+OR+carmaker+OR+motorcycle+OR+%22car+sales%22%29+when%3A2d&hl=en-ID&gl=ID&ceid=ID%3Aen"
-  }
+  "last_updated": "2026-12-09 01:19:20",
+  "errors": {}
 }
