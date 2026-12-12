@@ -1,9 +1,169 @@
 {
   "items": [
     {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "Indonesia Digital Payments Market Estimated at $137.5 Billion in 2025 with Around 17% CAGR Forecast to 2030 | Fintech Market Entry Report Covers GoPay, OVO, DANA and QRIS",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUHJRMlNZS1RlUTZrVjZqUndsbmx3ZjZYamhXQlE3WUUzREx2SnFQMFljQkR6QVVTNHBHR240QXF4NlJXSS0zblg2N1d2THFmellIZ0lEQzJ2NXU3VEFKX0FONWVGSDlXcERZLVdUNGZ4TXU3a3ROa0dKYXoxdEgzeWgzVTFDaHpzUjBtWllmNWxpOUZMS29SdmlScG5rTGRUempDdXVfMA?oc=5"
+        }
+      ],
+      "published_at": "2026-12-11 16:54",
+      "sort_key": 1797008040.0,
+      "id": "5835308898638140855"
+    },
+    {
       "category": "car",
       "category_label": "자동차",
-      "title": "인도네시아의 전기 오토바이 보급 추진",
+      "title": "Indonesia’s car sales rise 19.2% as government points to resilient consumer demand",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Indonesia Business Post",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMUNzdkxVU2QyZ0FVUWRGZWZJUGMyWDdvYVk0X3JZQW1PTGtDTnozWndYRzExUmhhVmxRbUYyZDlSZEh1SzV0Q05BTzI2Q0VQWjhTR202VGE4eFVZSDZpaVJWNE9FSm05bWk2TDBnaE15b3IwZGJjLS1sYjhJaERLRHVvVUNCaGtFb1dORmhIUmtrZ01jalptU0RuS01lb3gtRnpVY1NYX0lwU0hnNXV5NThGd1lQaHF0TEF2cWRkR1ZVOHhqcjVtU05nQlRFR3NhTnZYa240OA?oc=5"
+        }
+      ],
+      "published_at": "2026-12-11 16:24",
+      "sort_key": 1797006241.0,
+      "id": "1570895625866701276"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "Indonesia Clean Energy: Chinese solar technology shapes daily life and tourism",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15U3VQdHJaT1FOa3lxQU92eUJIdTd0RFlKYklOT0xNVjYwMjAxVm80NEtjbW9BQjNzWExCTnFOSzNLbXh6dTI3YzFnTE1NbzFRZHgxWHA3Rko5Um54RnBnaVFvdXQxQ2wzRGlVV0J2V2lvWHNLWmNXbA?oc=5"
+        }
+      ],
+      "published_at": "2026-12-11 15:03",
+      "sort_key": 1797001402.0,
+      "id": "9086059593554127923"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "Taiwan’s Global Chip Industry: The Technology Ecosystem and Indonesian Talent Behind Its Success",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Indo Bali News",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONXc2ZFRtWGVFd3lGWVFFcU9hMnFNa20yck5Tc1BsVHZlalBtWGU1LVhzc0l6M21KVWV4bG80Nm9VM1BZTXhralNhQm56TW14QVB0V2NTdHliMDhLQ3d1LVBzRXdYelZRdm5kc3l3dEtleXNqRVJuXzJldDlyWG9GWWhLc1BKcVEtYzI1QjlEZ0w3Vy1qRUVPNy01REl1MDJhSFRVMWplQkJBLWdKWU5UdEJ6SDRNRUd1MTJ3M2FtY0tYMVV6SGpDWktxV0xuS0pSTHQ1ZmUwc28xZmpwVTNHbkVrRWxSRjlfRXpFNktobFpzczViQkE?oc=5"
+        }
+      ],
+      "published_at": "2026-12-11 14:23",
+      "sort_key": 1796999017.0,
+      "id": "236672674149518474"
+    },
+    {
+      "category": "pol",
+      "category_label": "정치·사회",
+      "title": "Indonesia elects new vice president as authorities probe alleged plot",
+      "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+      "type": "news",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
+        },
+        {
+          "name": "ABC (Australian Broadcasting Corporation)",
+          "url": "https://www.abc.net.au/news/2026-12-11/indonesia-vice-president-andi-amran-sulaiman-elected/107491458"
+        },
+        {
+          "name": "The Star",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/11/indonesia039s-parliament-chooses-agriculture-minister-amran-as-new-vice-president"
+        }
+      ],
+      "published_at": "2026-12-11 13:55",
+      "sort_key": 1796997339.0,
+      "id": "4065219634503077724"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "Indonesia seeks to expand digital skills in disadvantaged areas",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUJOYWVvV2FLUFVnWV9BU1M0ZGpQLXZLbEVJR21PRjNGRnVXdXVJVGF6UGxaa2xSZU41ekRsRW1PMGlzRHZuLWc3RS1uU0ZLYnc4cWw4TDZqWkRTWmhkZ0VkMjhQRk82S1dCMDNaYW5nY1NqeU1ZeGJ2UVNud3JKQTBzSnBGdEY4bmloVWdKd0xSUzJHbUVHNlJzQmZfSXl4R0Jv0gGoAUFVX3lxTE50a1J6UXZJWEZRSVdPOGRIa0liOUlrUkg5M1BzdmJ0a19fNTczT0NpTGVqb0dvTmlQSEQzZzRmeDNqZkdBREEwTzg3dld1VWJiLVVmR3ZjVFJsbTZMRDNOQ2xuYTdtZHByZ1AtaDNQN1d4TV9qYjNHNDlOU2ZCMFhGNWhXSktzc3R6Q1hXODNNNFFwZGEtTW41Z29TRmw4eGRPQXZlNEgxMw?oc=5"
+        }
+      ],
+      "published_at": "2026-12-11 12:57",
+      "sort_key": 1796993847.0,
+      "id": "6118983039429550684"
+    },
+    {
+      "category": "pol",
+      "category_label": "정치·사회",
+      "title": "Indonesia politics: Parliament selects Agriculture Minister Amran Sulaiman as vice president",
+      "summary": "Indonesia's new vice president Amran Sulaiman has pledged to do his best after rival Human Development and Culture Minister Sugiono withdrew his bid for the role. Mr Amran has taken the oath in the presence of President Prabowo Subianto and will serve until the end of Mr Prabowo's term in 2029. Mr Amran succeeds Gibran",
+      "type": "news",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/watch/indonesia-politics-parliament-selects-agriculture-minister-amran-sulaiman-vice-president-6710641"
+        },
+        {
+          "name": "Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/indonesias-parliament-chooses-agriculture-minister-as-new-vice-president/"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/indonesia-parliament-picks-agriculture-minister-as-new-vice-president/article71803415.ece"
+        }
+      ],
+      "published_at": "2026-12-11 12:42",
+      "sort_key": 1796992947.0,
+      "id": "5663487809806831381"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "Indonesia Strengthens Capital Market Reform Through Enhanced Transparency, Supervision, and Law Enforcement",
+      "summary": "/PRNewswire/ -- In early 2026, the Indonesia Financial Services Authority (OJK), together with the Self-Regulatory Organizations (SROs), launched action plans...",
+      "type": "news",
+      "sources": [
+        {
+          "name": "PR Newswire UK",
+          "url": "https://www.prnewswire.co.uk/news-releases/indonesia-strengthens-capital-market-reform-through-enhanced-transparency-supervision-and-law-enforcement-302964342.html"
+        }
+      ],
+      "published_at": "2026-12-11 07:59",
+      "sort_key": 1796975940.0,
+      "id": "2328259023513692584"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "PT Telkomsel clinches Indonesia Technology Excellence Awards 2026 title for AI-driven automation platform",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Asian Business Review",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVmJzb2pjWmlWQ3FhaDcwMDk1YjUxajVMTWFBQmJ5aWp6NU4yR2hyVHRDM2RWWk5OMzJpaTZ5YThFMXIxN1JTWUJiOXZzQmJ0M1VfN1RWT1hhOHV1ZXlVVmhmYmRMekJIS09YTWJlZERhYklPRVBMblJ2d3VoQ2FpSE5BQVF4cWNEaDFod3NuSHpjQlJMMnNTZ2xFclJsV3duSUtEQ1RsdGlQeVlZdUJpQVcwcmxiWVBNaUVMcHRwcVR2cFdRRFN2aHRnekwzVTJVRW1UTi1TSEJNWlByUUZiQXR3cWwyOEh4cTcyUk9IUGJrN0MtZUE?oc=5"
+        }
+      ],
+      "published_at": "2026-12-11 02:38",
+      "sort_key": 1796956691.0,
+      "id": "793884130295875072"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "Indonesia's e-motorcycle push",
       "summary": "",
       "type": "news",
       "sources": [
@@ -12,31 +172,31 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzcDJ6S3dLYkFRVmJZaUdkdlV1cUp1dWVoUV9udkIwMXhtZldvdUpYUkk3T1NBQmNhQ2hkbkU3SGlxNHMtdlo0ZGEwOHJNUGVVdWhyQWZwSnlLYlVIaXhlSkhNc1MwYW9tUmppOTM3NFpqakE?oc=5"
         }
       ],
-      "published_at": "2026-12-10 15:16",
-      "sort_key": 1796915775.0,
-      "id": "2923332372247020699"
+      "published_at": "2026-12-11 02:19",
+      "sort_key": 1796955548.0,
+      "id": "8042309903624912767"
     },
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "프라보워, 전기차 배터리 및 니켈 분야에서 중국과의 협력 확대 모색",
+      "title": "Indonesia Opens $670M CATL Battery Plant Boosting EV Industry",
       "summary": "",
       "type": "news",
       "sources": [
         {
-          "name": "联合早报",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjBSc2l1TGJfUWJNZ05IQU96Y1VIdVd5RHBWTHZuYjFOV1YyeGV5TXFqOG9JaEwta1NnaUE2aXFPbFBmbmdoMjlWb0hRdlRtNHVVOW14MUhueXVBcXpObTFhb19wQVpFbF9pM1pISUtMcnA5dzVySlRsdWtsa2FHek5IMGVoNkRaSGRxVTRycWw1bmVNRXoxWl9UcjVWUFE5dHhZ?oc=5"
+          "name": "Fuel Cells Works",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaV81V08zWkxEbmRyWXctODYyZnlTd1ZFNWcydE1Fdm5yMnlpRU1sLW5DTzFNMGdRR0VuZXBTUy11TExUSU5RdWpzckZ0UFRPNDN1d0RxUllpcW9xcC1iUGhfZnlOcTNvWld2cjB6LU95YjdLam5DZktsRG1YMzhjX3RpYTkwbS1XQXh0bW9PUWlJV1djSWlmVHN5bHRreklzT21RVWpwY2xxdW5vVGlpRkRWQXMwUFluX1hReDFWbFVMYjVKY0NESlNHZmR4NkJtU0JtQXg5SmEzMUxXQVN3cE5wYS0?oc=5"
         }
       ],
-      "published_at": "2026-12-10 13:26",
-      "sort_key": 1796909191.0,
-      "id": "8714232917418617040"
+      "published_at": "2026-12-10 15:24",
+      "sort_key": 1796916240.0,
+      "id": "5752920776055237684"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "인도네시아, 주식시장 법 집행 강화 및 위반자에게 불법 이익 반환 명령, 규제 당국 발표",
-      "summary": "이 메커니즘은 이미 상장사 4곳의 주식 거래와 관련된 사건에 적용된 바 있다. 자세한 내용은 straitstimes.com에서 확인하세요.",
+      "title": "Indonesia strengthens stock market law enforcement, orders violators to return illicit gains, regulator says",
+      "summary": "The mechanism has already been used in cases involving share transactions of four listed firms. Read more at straitstimes.com.",
       "type": "news",
       "sources": [
         {
@@ -46,12 +206,12 @@
       ],
       "published_at": "2026-12-10 08:58",
       "sort_key": 1796893080.0,
-      "id": "7540959062636505590"
+      "id": "9204569848282313928"
     },
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "인도네시아, 공장 개소식을 통해 전기차 공급망 강화",
+      "title": "Indonesia Strengthens Electric Vehicle Supply Chain with Factory Inauguration",
       "summary": "",
       "type": "news",
       "sources": [
@@ -62,12 +222,12 @@
       ],
       "published_at": "2026-12-10 08:21",
       "sort_key": 1796890900.0,
-      "id": "2802647798672725257"
+      "id": "4445047731775768860"
     },
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "프라보워 대통령, 전기차 배터리 공장 개소식 거행 및 HPAL 제련소 건설 착수",
+      "title": "President Prabowo Inaugurates EV Battery Plant, Begins Construction of HPAL Smelter",
       "summary": "",
       "type": "news",
       "sources": [
@@ -78,44 +238,12 @@
       ],
       "published_at": "2026-12-10 07:14",
       "sort_key": 1796886852.0,
-      "id": "8336785864603353896"
-    },
-    {
-      "category": "pol",
-      "category_label": "정치·사회",
-      "title": "인도네시아, 12월 11일(금) 신임 부통령 선출 및 취임 예정",
-      "summary": "자카르타: 인도네시아가 12월 11일 금요일에 새로운 부통령을 선출하고 취임식을 가질 예정이다. 이는 기브란 라카부밍 라카가 학력 관련 서류와 관련된 법적 사안으로 인해 공식적으로 사임을 표명한 지 거의 한 달 만에 이뤄지는 것이다.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Star",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/indonesia-set-to-elect-inaugurate-new-vice-president-on-friday-dec-11"
-        }
-      ],
-      "published_at": "2026-12-10 06:32",
-      "sort_key": 1796884320.0,
-      "id": "4874544620718178263"
+      "id": "535832686278708111"
     },
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "중국-인도네시아 컨소시엄, 서자바에 6억 7천만 달러 규모의 전기차 배터리 공장 개설",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZlp5TDQzTXdQbUJmYmhObjIzNVVtU3cybExXcnZGZ3NDakJua19wRmtlMjVDM0NOdjZNS2I3bk9hVnoxMFBYVF9fMERMRUxwTnJtU3FJUWVCQ1phd0NJQTlwdVlPMjZEQkt0OUZ3elRWYTA3QXNQYzB5RDFfcG1qNURSVTBIZzlOOTVLcmZuMWFNcnpKT3Z1aElxbVdTZl9vb3l3ZC10Yjl6SkdSUVdHczBEVnNuWllub3dEeDQ1clFPQmR4UlZFa3lKUTJRTE3SAc8BQVVfeXFMT1ZaZkVYTTVlSkdKRmxlMDFRTmY2Sl91X3VOcEpNWnNJSUhhdXUySmpnUE5iNGxIMHZ0QS1MRUZUSjBqOGhvMVpnekxuWWxxZ0pSZmtEdGlnb0ZNYzdNd2dqVXJYbWhRSFUyOUpYWWE5SDRBZ1JGRGNBeXE3d2MyMHN2bmFqLWFJemJJSWlBMFFnV3VqNWRIVlI4OGkzSFlsVFpYcDZFVlQxd0gxR2JVX01WYVNNWVhtV1hJN1lRV044MUNGTHh5YkRITlZybTNv?oc=5"
-        }
-      ],
-      "published_at": "2026-12-10 05:59",
-      "sort_key": 1796882395.0,
-      "id": "4224010961360086068"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "도요타, 2026년 11월까지 인도네시아 자동차 생산 시장을 장악할 전망",
+      "title": "Toyota Dominates Car Production in Indonesia until November 2026",
       "summary": "",
       "type": "news",
       "sources": [
@@ -126,77 +254,13 @@
       ],
       "published_at": "2026-12-10 05:50",
       "sort_key": 1796881800.0,
-      "id": "7626406727513461039"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "프라보워, 중국-인도네시아 전기차 배터리 공장 가동식 참석",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "联合早报",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1BoOUlEV1JrR1RwVkkzR1RuS0V2c3F2ZHU3UnYyYTlCVHhqQ2xoNGg0UXpUMFI4U0R2WGZSU3pFM0VPcmUyb1lPT2VYa3pRZENITm83Y095LUhmZmpTd0RJWlhDWXFDanlWclpVVHFDLXY3V1FTYi12MEpqUDg4NHNva3VCS2pyQ2tGNjVFMVd3VEJpSzh5RXZHcw?oc=5"
-        }
-      ],
-      "published_at": "2026-12-10 04:18",
-      "sort_key": 1796876336.0,
-      "id": "1589385859941324019"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "인도네시아, FIA 랠리크로스 2026 개최로 자동차 튜닝 생태계 가속화",
-      "summary": "인도네시아 공화국 문화창조경제부/창조경제진흥원",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPakV2OVIxbFBaNHBZOUNVWFF1WWJYUGxKM2NvWnZQdlZua3FhMGlVLWVBalJCOE5iQmhKTG9qd0R4TzYxTElZMmtzYm1HZ24tZDJWNlBQM3NEZGhxUDQxSWxnUUFZeFZIQWZaS21UWjhJZTRlS3hnQjF3RTEzWXRyVFlVODluaHA4REpuLTU4NUNDVkpzTzlUSE9hTmFham0zU3BCZDFiRQ?oc=5"
-        }
-      ],
-      "published_at": "2026-12-09 19:35",
-      "sort_key": 1796844933.0,
-      "id": "8736004560891286537"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "인도네시아 대통령, 서자바에 CATL 지원 전기차 배터리 공장 개소식 개최",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Xinhua",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OdkxnWndnQjR6bUFrRHkzaU5WUjRsSW1nZWxhMmV4d3N6TFZZR2ZfTVZzek9rQUdJd0hCRlJfNmhtTzFwbkI5Qnc4NlNBV0JCVnRRNzdOcng0UGJMQkxQX1c1MlVCMzJzdGN1cG1ZdFF4VExwVWotLW1FZy0?oc=5"
-        }
-      ],
-      "published_at": "2026-12-09 15:08",
-      "sort_key": 1796828925.0,
-      "id": "7128129967363823489"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "프라보워: 자동차 판매량 증가가 보여주는 것은 사람들이 돈을 가지고 있다는 사실",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Tempo.co English",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcXljVUR0MnNKeUU5dDhwU1hVWnVpalRJS3BCbTBUdUpBUjZQNVBEelNjaVhjN3IzOHIzZFlzQ3BEZm9Xam9EcVBScHVoY3FKNjNOTk4xVHVvRFVCNE1CbXZ2Vm5sTi1EdGd2U1JfaEw1XzVuak5RTEpNSHBHcHo3bzlSOERYUzg?oc=5"
-        }
-      ],
-      "published_at": "2026-12-09 14:02",
-      "sort_key": 1796824970.0,
-      "id": "4511606574902577556"
+      "id": "5902675527044403757"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "농장 문 밖으로: 2023년 인도네시아 식품 경제는 6,400만 개의 일자리를 지원했습니다.",
-      "summary": "세계은행 그룹 인도네시아 및 동티모르 담당 부문 책임자인 캐롤린 터크(Carolyn Turk)는 인도네시아가 발전할 수 있는 탄탄한 기반을 갖추고 있다고 말했습니다.",
+      "title": "Beyond the Farm Gate: Indonesia’s Food Economy Supported 64 Million Jobs in 2023",
+      "summary": "Carolyn Turk, World Bank Group division director for Indonesia and Timor-Leste, said the country has a strong foundation on which to build.",
       "type": "news",
       "sources": [
         {
@@ -206,13 +270,13 @@
       ],
       "published_at": "2026-12-09 05:39",
       "sort_key": 1796794792.0,
-      "id": "4034541548678962790"
+      "id": "4298476703291883359"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "인도네시아 시장 건물 붕괴로 2명 사망",
-      "summary": "인도네시아 동자바주에 있는 시장 건물의 일부가 붕괴되어 콘크리트와 잔해가 바닥으로 떨어지면서 2명이 사망했습니다.",
+      "title": "Two die in market building collapse in Indonesia",
+      "summary": "Two people have died after a section of a market building in Indonesia's East Java province collapsed, sending concrete and debris crashing to the ground.",
       "type": "news",
       "sources": [
         {
@@ -226,45 +290,17 @@
         {
           "name": "Times of India",
           "url": "https://timesofindia.indiatimes.com/world/rest-of-world/2-killed-as-market-building-collapses-in-indonesias-east-java/articleshow/136504838.cms"
-        },
-        {
-          "name": "The Star",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/two-people-die-and-several-injured-after-a-market-building-collapses-in-indonesias-east-java"
         }
       ],
       "published_at": "2026-12-06 22:13",
       "sort_key": 1796595216.0,
-      "id": "7195158305088709703"
-    },
-    {
-      "category": "pol",
-      "category_label": "정치·사회",
-      "title": "인도네시아 대통령, 2천억 달러가 넘는 희토류 매장지 발견 발표",
-      "summary": "프라보워 수비안토 대통령은 지난 목요일, 인도네시아가 최근 2천억 달러가 넘는 가치의 새로운 희토류 매장지를 발견했다고 밝혔다.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "EUROPE SAYS",
-          "url": "https://www.europesays.com/3425813/"
-        },
-        {
-          "name": "The Star",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/03/indonesia-discovers-rare-earth-reserves-worth-over-us200bil---president"
-        },
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/world/asia/news/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-4339461"
-        }
-      ],
-      "published_at": "2026-12-06 20:44",
-      "sort_key": 1796589867.0,
-      "id": "6457331169144835336"
+      "id": "4448211505936879573"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "에니, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
-      "summary": "이탈리아 에너지 대기업 에니(NYSE: E)가 인도네시아 연안에서 대규모 천연가스전을 발견했다고 발표하며, 동남아시아 가스 및 LNG 포트폴리오를 더욱 강화했다.",
+      "title": "Eni Finds More Gas Near Indonesia’s Existing LNG Infrastructure",
+      "summary": "Italian energy giant Eni (NYSE: E) has announced a significant natural gas discovery offshore Indonesia, strengthening its growing Southeast Asian gas and LNG portfolio.",
       "type": "news",
       "sources": [
         {
@@ -274,29 +310,13 @@
       ],
       "published_at": "2026-12-02 14:59",
       "sort_key": 1796223540.0,
-      "id": "6599266284730374555"
-    },
-    {
-      "category": "pol",
-      "category_label": "정치·사회",
-      "title": "인도네시아 대통령, 정부를 불안정하게 하려는 음모를 폭로하다",
-      "summary": "방금 새로운 소식이 전해졌으며, 이 소식은 인도네시아의 프라보워 수비안토 대통령이 직접 전한 것입니다. 그에 따르면, 정부를 불안정하게 만들고 그를 실각시키려는 음모가 있었으며...",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The News International",
-          "url": "https://www.thenews.com.pk/latest/1425733-indonesias-president-exposes-plot-to-destabilise-the-government"
-        }
-      ],
-      "published_at": "2026-11-30 05:40",
-      "sort_key": 1796017200.0,
-      "id": "4335464914048187946"
+      "id": "7171364632095070706"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 재난: 폭우로 불법 금광이 침수되어 13명이 사망하고 13명이 여전히 매몰된 상태",
-      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며 13명이 여전히 지하에 갇혀 있습니다.",
+      "title": "Indonesia disaster: 13 dead, 13 still trapped after rain floods illegal gold mine",
+      "summary": "At least 13 people were confirmed dead and 13 still remain trapped underground after an illegal gold mine in Indonesia got flooded.",
       "type": "news",
       "sources": [
         {
@@ -306,13 +326,13 @@
       ],
       "published_at": "2026-11-26 08:20",
       "sort_key": 1795681200.0,
-      "id": "4898268143504763860"
+      "id": "537869823662978416"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되고 광부 13명이 사망함",
-      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광에서 발생한 홍수로 인한 사망자 수가 13명으로 증가했으며, 12명 이상이 여전히 실종된 상태이다...",
+      "title": "Indonesia mining disaster: 100m-deep shaft flooded by overflowing river, 13 miners dead",
+      "summary": "JAKARTA, Nov 26 — The death toll from flooding in an illegal gold mine on Indonesia’s Java island, following heavy rain, rose to 13 with more than a dozen others still missing,...",
       "type": "news",
       "sources": [
         {
@@ -322,13 +342,13 @@
       ],
       "published_at": "2026-11-26 03:03",
       "sort_key": 1795662180.0,
-      "id": "4523895363521787130"
+      "id": "5147617164950242322"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상",
-      "summary": "코팅강을 사용한 태국과 인도네시아의 혁신적인 디자인을 선보이는 Steel Architectural Awards ASEAN 2026 수상작을 만나보세요.",
+      "title": "Four Projects in Thailand and Indonesia Recognized at the Steel Architectural Awards ASEAN 2026",
+      "summary": "Discover the Steel Architectural Awards ASEAN 2026 winners, showcasing innovative designs in Thailand and Indonesia using coated steel.",
       "type": "news",
       "sources": [
         {
@@ -338,13 +358,13 @@
       ],
       "published_at": "2026-11-24 06:45",
       "sort_key": 1795502700.0,
-      "id": "5583826819277499370"
+      "id": "6692544458963607855"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아의 51Talk 학생이 COP31에서 기후 변화에 대해 연설하다",
-      "summary": "아타르(Athar)는 튀르키예 안탈리아에서 열린 유엔 기후변화 회의에서 기후변화에 대한 자신의 견해를 밝히며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
+      "title": "51Talk Student from Indonesia Takes the Stage at COP31 to Speak on Climate Change",
+      "summary": "Athar shares his perspective on climate change at the UN Climate Change Conference in Antalya, Türkiye, joining young participants from six countries on the global stage.",
       "type": "news",
       "sources": [
         {
@@ -354,13 +374,13 @@
       ],
       "published_at": "2026-11-23 01:26",
       "sort_key": 1795397216.0,
-      "id": "4969891320998740807"
+      "id": "3757771800675825493"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "EU와 인도네시아, 10년에 걸친 협상 끝에 획기적인 자유무역협정 체결",
-      "summary": "유럽연합(EU)과 인도네시아가 브뤼셀에서 획기적인 포괄적 경제 동반자 협정(CEPA)과 투자 보호 협정(IPA)에 공식 서명함으로써 거의 10년에 걸친...",
+      "title": "EU and Indonesia sign landmark free trade deal after 10-year talks",
+      "summary": "The European Union and Indonesia officially signed their landmark Comprehensive Economic Partnership Agreement and Investment Protection Agreement in Brussels, concluding nearly a decade of...",
       "type": "news",
       "sources": [
         {
@@ -386,13 +406,13 @@
       ],
       "published_at": "2026-11-21 17:57",
       "sort_key": 1795283820.0,
-      "id": "7549448374646447192"
+      "id": "5588693243006106318"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 대통령: 호르무즈 사태가 기후 행동의 경제학을 바꿨다",
-      "summary": "COP 기후 정상회의는 결코 야심이 부족하지 않았습니다. 하지만 실행은 미흡했습니다. 선진국에서 재정적 압박이 가중됨에 따라 많은 국가들이",
+      "title": "Indonesia President: Hormuz Changed the Economics of Climate Action",
+      "summary": "The COP climate summits have never been short on ambition. But follow-through has fallen short. As fiscal pressures mount in developed countries, many are",
       "type": "news",
       "sources": [
         {
@@ -402,13 +422,13 @@
       ],
       "published_at": "2026-11-14 15:41",
       "sort_key": 1794670872.0,
-      "id": "4457926669385608234"
+      "id": "6660049015513670203"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "연구자들이 인도네시아에서 플라스틱 폐기물 소각이 건강에 미치는 영향을 조사하다",
-      "summary": "수십 년 동안 인도네시아 동자바의 주민들은 플라스틱 폐기물을 소각해 왔지만 건강에 미치는 영향에 대해 잘 모르고 있었을 수 있습니다.",
+      "title": "Researchers investigate health impact of burning plastic waste in Indonesia",
+      "summary": "For decades, locals in East Java in Indonesia have been burning plastic waste but may not have been aware of the health consequences.",
       "type": "news",
       "sources": [
         {
@@ -418,61 +438,29 @@
       ],
       "published_at": "2026-11-14 03:05",
       "sort_key": 1794625518.0,
-      "id": "3297408913892412908"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "메타, 구글은 출판사에 보상금을 지급하고 싶어하지 않습니다. 인도네시아의 AI 저작권 계획이 빅테크 기업들을 긴장시키는 이유",
-      "summary": "인도네시아는 저작권법 개정을 검토하고 있으며, 이에 따라 Meta, Google, TikTok과 같은 빅테크 기업들이 출판사의 콘텐츠를 사용하는 대가로 보상을 해야 할 가능성이 있습니다. , 기술 및 과학, 타임스 나우",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Times Now",
-          "url": "https://www.timesnownews.com/technology-science/meta-google-dont-want-to-pay-publishers-how-indonesias-ai-copyright-plan-is-putting-big-tech-on-edge-article-156495015"
-        }
-      ],
-      "published_at": "2026-11-11 13:53",
-      "sort_key": 1794405216.0,
-      "id": "2545779616864352214"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "인도네시아의 AI 저작권법 개정안에 대한 주요 변경 사항에 반발하는 빅테크 기업들",
-      "summary": "수요일, 디지털 플랫폼인 Meta와 TikTok이 Google과 함께 인도네시아 저작권법 개정안의 재검토를 촉구했습니다. 이 개정안은 디지털 플랫폼이 다음과 같은 비용을 지불하도록 요구하는 내용입니다...",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The News International",
-          "url": "https://www.thenews.com.pk/latest/1423263-tech-giants-push-back-against-major-changes-to-indonesias-proposed-ai-copyright-law"
-        }
-      ],
-      "published_at": "2026-11-11 13:20",
-      "sort_key": 1794403244.0,
-      "id": "1718741952885080957"
+      "id": "1054708786240656678"
     }
   ],
   "categories": [
     {
       "id": "eco",
       "label": "경제·증시",
-      "count": 3
+      "count": 4
     },
     {
       "id": "pol",
       "label": "정치·사회",
-      "count": 3
+      "count": 2
     },
     {
       "id": "tek",
       "label": "테크·산업",
-      "count": 2
+      "count": 5
     },
     {
       "id": "car",
       "label": "자동차",
-      "count": 10
+      "count": 6
     },
     {
       "id": "int",
@@ -487,15 +475,15 @@
   ],
   "sources": [
     {
+      "name": "ABC (Australian Broadcasting Corporation)",
+      "count": 2
+    },
+    {
       "name": "The Star",
-      "count": 4
+      "count": 2
     },
     {
-      "name": "The News International",
-      "count": 3
-    },
-    {
-      "name": "联合早报",
+      "name": "CNA",
       "count": 2
     },
     {
@@ -507,11 +495,51 @@
       "count": 2
     },
     {
-      "name": "EUROPE SAYS",
-      "count": 2
+      "name": "Yahoo Finance",
+      "count": 1
+    },
+    {
+      "name": "Indonesia Business Post",
+      "count": 1
+    },
+    {
+      "name": "CGTN",
+      "count": 1
+    },
+    {
+      "name": "Indo Bali News",
+      "count": 1
+    },
+    {
+      "name": "NPR",
+      "count": 1
+    },
+    {
+      "name": "ANTARA News",
+      "count": 1
+    },
+    {
+      "name": "Daily Excelsior",
+      "count": 1
+    },
+    {
+      "name": "The Hindu",
+      "count": 1
+    },
+    {
+      "name": "PR Newswire UK",
+      "count": 1
+    },
+    {
+      "name": "Asian Business Review",
+      "count": 1
     },
     {
       "name": "DW.com",
+      "count": 1
+    },
+    {
+      "name": "Fuel Cells Works",
       "count": 1
     },
     {
@@ -523,23 +551,7 @@
       "count": 1
     },
     {
-      "name": "South China Morning Post",
-      "count": 1
-    },
-    {
       "name": "Databoks",
-      "count": 1
-    },
-    {
-      "name": "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia",
-      "count": 1
-    },
-    {
-      "name": "Xinhua",
-      "count": 1
-    },
-    {
-      "name": "Tempo.co English",
       "count": 1
     },
     {
@@ -552,10 +564,6 @@
     },
     {
       "name": "The Canberra Times",
-      "count": 1
-    },
-    {
-      "name": "The Daily Star",
       "count": 1
     },
     {
@@ -575,7 +583,7 @@
       "count": 1
     },
     {
-      "name": "CNA",
+      "name": "The News International",
       "count": 1
     },
     {
@@ -583,14 +591,10 @@
       "count": 1
     },
     {
-      "name": "ABC (Australian Broadcasting Corporation)",
-      "count": 1
-    },
-    {
-      "name": "Times Now",
+      "name": "EUROPE SAYS",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-11 09:45:32",
+  "last_updated": "2026-12-12 02:58:53",
   "errors": {}
 }
