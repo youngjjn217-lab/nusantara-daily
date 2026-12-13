@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "태국에서 조립된 자동차가 베트남으로 쏟아져 들어오는 한편, 인도네시아산 저가 자동차의 가격은 급격히 하락하고 있습니다.",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSWVoemhGaTZtaTh1aVpBRzZBT0RwaEoyR3NvRlRBdnFpb2daSzhOaVBnenR0V2lhdDZ0Z1pmS0tlRzc3TEt2cGUwcFJQTEZBWlFmMDhYRDgyLWE2N2dNYlRFSTlwc0JFN3NGS0IxUW5oV01TU2FhNWlfRHFJMEFLTGxqcm5IU054elBUTktWU2s5cTZBRVdYOVpibEYzQQ?oc=5"
+        }
+      ],
+      "published_at": "2026-12-13 03:36",
+      "sort_key": 1797132960.0,
+      "id": "2043814888601759739"
+    },
+    {
       "category": "tek",
       "category_label": "테크·산업",
       "title": "TVS 모터, 인도 생산 기지 확장 및 2030년까지 인도네시아 생산 능력 2배로 확대 계획",
@@ -12,9 +28,9 @@
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMkEwZVpWdEhaeENLdmZiblNCUkh6OE5FTU5NUzNodkNJZlJKZFVlSXdxMHFmRUZtbFRKaS1CUS1RX2JMdmVwLVFFd1g5VmgzY0VFYXZnc1h4a3d0dnJobHZ0aG9ZR1p2UUhjbUF6R2Mxc25CdGRUR2Z0TWg4ZVUySlZFWTg5SGRBaDFPaS1kdEtJdDh6Y2NXNTUwcVA0UHN6S3R6U2dxYlE5dndqbXQ1T2hYSHVqeWVSMVZCYjJHSThFV2tkLVRsMmhtV2JlM1htYW9tNEhnZlUyX1lDTE9aSzB30gHnAUFVX3lxTE1zdmtrTXhfSkF6Z25Lam02T2tEWk5ZVDBaaFNOb3ZxbTVKNjRpQXRGbWZNWTZvMzlZdGdoUDQxY0xYSmY5Zzk3SHgzZ1lJSjdXdDNDcXdpOEo5MllGeTlHbFRTLURMWF9pUlBSa3VyODZ1SV91MXdkMDZTU0ZNdmQxYzNhLW14TWpCelFyakQ1SEFvdGpsVzZlb0ZrZEFIZjhvZFlHS0tlWmxpb1VkSFVNQXFMeVh5eGpSUkg3MmVwaW9LVXE2TmdJRVZsSlFibzNiQnZRS3ZycG5NSkJyZHpibXZGNDFkOA?oc=5"
         }
       ],
-      "published_at": "2026-12-12 10:21",
-      "sort_key": 1797070884.0,
-      "id": "2114214546645416868"
+      "published_at": "2026-12-12 18:07",
+      "sort_key": 1797098841.0,
+      "id": "4374933904285645431"
     },
     {
       "category": "tek",
@@ -30,12 +46,12 @@
       ],
       "published_at": "2026-12-12 06:02",
       "sort_key": 1797055330.0,
-      "id": "3216871114431428121"
+      "id": "4177739248846201914"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "인도네시아 프라보워 대통령, CATL의 동남아시아 최초 배터리 셀 공장 개소식 참석",
+      "title": "인도네시아 프라보워 대통령, CATL의 동남아시아 첫 배터리 셀 공장 개소식 참석",
       "summary": "자카르타: 세계 최대 전기차(EV) 배터리 제조업체인 중국의 CATL이 12월 9일 인도네시아에 동남아시아 최초의 배터리 셀 공장을 개소했다. 이 공장은 전기차 제조업체뿐만 아니라 향후 싱가포르와 인도네시아에 전력을 공급할 태양광 발전소에도 배터리를 공급할 계획이다.",
       "type": "news",
       "sources": [
@@ -46,13 +62,13 @@
       ],
       "published_at": "2026-12-12 03:38",
       "sort_key": 1797046680.0,
-      "id": "5257738043143683087"
+      "id": "1390644751321171519"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "인도네시아 의회, 당국이 음모 혐의를 수사하는 가운데 신임 부통령 선출",
-      "summary": "자카르타, 12월 11일: 인도네시아 의회가 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하는 한편 당국이 그의 정부를 약화시키려는 음모 혐의를 수사하는 가운데 이뤄진 광범위한 권력 재편의 일환이다....",
+      "title": "인도네시아 의회, 당국이 음모 혐의를 수사하는 가운데 새 부통령 선출",
+      "summary": "자카르타, 12월 11일: 인도네시아 의회는 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하려는 가운데 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 상황에서 이루어진 광범위한 재편의 일환이다....",
       "type": "news",
       "sources": [
         {
@@ -70,7 +86,7 @@
       ],
       "published_at": "2026-12-11 22:54",
       "sort_key": 1797029686.0,
-      "id": "3975602711077677608"
+      "id": "6610708116460604917"
     },
     {
       "category": "car",
@@ -86,13 +102,13 @@
       ],
       "published_at": "2026-12-11 16:24",
       "sort_key": 1797006241.0,
-      "id": "7944604276323183814"
+      "id": "3813519059713803332"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
       "title": "인도네시아, 암란 술라이만 농림부 장관을 신임 부통령으로 선출",
-      "summary": "당국이 프라보워 대통령의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데, 농림부 장관이 기브란을 대신하게 되었습니다.",
+      "summary": "당국이 프라보워 대통령의 정부를 약화시키려는 음모 혐의를 수사하는 가운데, 농림부 장관이 기브란을 대신하게 되었다.",
       "type": "news",
       "sources": [
         {
@@ -106,7 +122,7 @@
       ],
       "published_at": "2026-12-11 15:29",
       "sort_key": 1797002954.0,
-      "id": "8271180353030596089"
+      "id": "6500031839800026066"
     },
     {
       "category": "tek",
@@ -122,28 +138,12 @@
       ],
       "published_at": "2026-12-11 15:03",
       "sort_key": 1797001402.0,
-      "id": "2171910613408570846"
+      "id": "1097684196787995727"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "대만의 글로벌 반도체 산업: 성공을 이끈 기술 생태계와 인도네시아 인재",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Indo Bali News",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONXc2ZFRtWGVFd3lGWVFFcU9hMnFNa20yck5Tc1BsVHZlalBtWGU1LVhzc0l6M21KVWV4bG80Nm9VM1BZTXhralNhQm56TW14QVB0V2NTdHliMDhLQ3d1LVBzRXdYelZRdm5kc3l3dEtleXNqRVJuXzJldDlyWG9GWWhLc1BKcVEtYzI1QjlEZ0w3Vy1qRUVPNy01REl1MDJhSFRVMWplQkJBLWdKWU5UdEJ6SDRNRUd1MTJ3M2FtY0tYMVV6SGpDWktxV0xuS0pSTHQ1ZmUwc28xZmpwVTNHbkVrRWxSRjlfRXpFNktobFpzczViQkE?oc=5"
-        }
-      ],
-      "published_at": "2026-12-11 14:23",
-      "sort_key": 1796999017.0,
-      "id": "8227879724161377455"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "인도네시아, 취약 지역의 디지털 역량 강화 추진",
+      "title": "인도네시아, 취약 지역의 디지털 역량 확대 추진",
       "summary": "",
       "type": "news",
       "sources": [
@@ -154,12 +154,12 @@
       ],
       "published_at": "2026-12-11 12:57",
       "sort_key": 1796993847.0,
-      "id": "1001956053999087769"
+      "id": "5132694130494903666"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "인도네시아, 투명성, 감독 및 법 집행 강화로 자본시장 개혁 추진",
+      "title": "인도네시아, 투명성, 감독 및 법 집행 강화를 통한 자본시장 개혁 강화",
       "summary": "/PRNewswire/ -- 2026년 초, 인도네시아 금융감독원(OJK)은 자율규제기구(SRO)와 함께 행동 계획을 발표했습니다...",
       "type": "news",
       "sources": [
@@ -170,61 +170,13 @@
       ],
       "published_at": "2026-12-11 07:59",
       "sort_key": 1796975940.0,
-      "id": "4588632851289806963"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "배터리 | CATL이 지원하는 인도네시아 전기차 배터리 공장, 연간 6.9GWh 생산 능력으로 가동 시작",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Shanghai Metals Market",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUU9HTW9ISEk0LXlfRGJLRXRRdnpIMVA2bjZOTXdGcW5MS3RERzhIZmFhNnNOR0JRZ19lQVdKY3Z6aHBjRGFheFQ0b0xmRzlvdnZzaEJZYzljdVh1UXJCNmIzMjVaLWJ2R3VnckdidXJCX0xjcVJFcVZsajJxTjJkcDFkVFF1Snl4Z2hDb0FPdU45eTI4T25UTHBzRjdLNG1NYVRRdlFUUldtZWc0RzhjQXhEM3FoTFNpR0FrUmE0bFhhbmZyOVprbHl2ajJNeTVZajlKc2Q0aTBQcHJjZlplcjJiZlpYVjhKNk1VLWYyVHFfcjhpUDBrVUVZaEljNk0?oc=5"
-        }
-      ],
-      "published_at": "2026-12-11 04:05",
-      "sort_key": 1796961900.0,
-      "id": "7040898259614654761"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "PT Telkomsel, AI 기반 자동화 플랫폼으로 2026년 인도네시아 기술 우수성 어워드 수상",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Asian Business Review",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVmJzb2pjWmlWQ3FhaDcwMDk1YjUxajVMTWFBQmJ5aWp6NU4yR2hyVHRDM2RWWk5OMzJpaTZ5YThFMXIxN1JTWUJiOXZzQmJ0M1VfN1RWT1hhOHV1ZXlVVmhmYmRMekJIS09YTWJlZERhYklPRVBMblJ2d3VoQ2FpSE5BQVF4cWNEaDFod3NuSHpjQlJMMnNTZ2xFclJsV3duSUtEQ1RsdGlQeVlZdUJpQVcwcmxiWVBNaUVMcHRwcVR2cFdRRFN2aHRnekwzVTJVRW1UTi1TSEJNWlByUUZiQXR3cWwyOEh4cTcyUk9IUGJrN0MtZUE?oc=5"
-        }
-      ],
-      "published_at": "2026-12-11 02:38",
-      "sort_key": 1796956691.0,
-      "id": "7906481833278817545"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "인도네시아의 전기 오토바이 보급 추진",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzcDJ6S3dLYkFRVmJZaUdkdlV1cUp1dWVoUV9udkIwMXhtZldvdUpYUkk3T1NBQmNhQ2hkbkU3SGlxNHMtdlo0ZGEwOHJNUGVVdWhyQWZwSnlLYlVIaXhlSkhNc1MwYW9tUmppOTM3NFpqakE?oc=5"
-        }
-      ],
-      "published_at": "2026-12-11 02:19",
-      "sort_key": 1796955548.0,
-      "id": "163681534626300358"
+      "id": "2010783328499804905"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "인도네시아, 주식시장 법 집행 강화 및 위반자에게 불법 이득 반환 명령, 규제 당국 발표",
-      "summary": "이 메커니즘은 이미 상장사 4곳의 주식 거래와 관련된 사건에 적용된 바 있다. 자세한 내용은 straitstimes.com에서 확인하실 수 있습니다.",
+      "title": "인도네시아, 주식시장 법 집행 강화 및 위반자에게 불법 이익 반환 명령, 규제 당국 발표",
+      "summary": "이 메커니즘은 이미 상장사 4곳의 주식 거래와 관련된 사건에 적용된 바 있다. 자세한 내용은 straitstimes.com에서 확인하세요.",
       "type": "news",
       "sources": [
         {
@@ -234,7 +186,7 @@
       ],
       "published_at": "2026-12-10 08:58",
       "sort_key": 1796893080.0,
-      "id": "6089542865382527282"
+      "id": "3451744949142911975"
     },
     {
       "category": "eco",
@@ -250,13 +202,13 @@
       ],
       "published_at": "2026-12-09 05:39",
       "sort_key": 1796794792.0,
-      "id": "8994119248805081799"
+      "id": "7638040348361396280"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
       "title": "인도네시아 시장 건물 붕괴로 2명 사망",
-      "summary": "인도네시아 동자바주에 있는 시장 건물의 일부가 붕괴되어 콘크리트와 잔해가 바닥으로 떨어지면서 2명이 사망했다.",
+      "summary": "인도네시아 동자바주에 있는 시장 건물의 일부가 붕괴되어 콘크리트와 잔해가 바닥으로 떨어지면서 2명이 사망했습니다.",
       "type": "news",
       "sources": [
         {
@@ -274,13 +226,13 @@
       ],
       "published_at": "2026-12-06 22:13",
       "sort_key": 1796595216.0,
-      "id": "1380874939804473037"
+      "id": "8521469059194320760"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "Eni, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
-      "summary": "이탈리아 에너지 대기업 에니(NYSE: E)가 인도네시아 연안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아에서 확대 중인 가스 및 LNG 포트폴리오를 강화했다.",
+      "title": "에니, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
+      "summary": "이탈리아 에너지 대기업 에니(Eni, NYSE: E)가 인도네시아 연안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아에서 확대 중인 가스 및 LNG 포트폴리오를 강화했다.",
       "type": "news",
       "sources": [
         {
@@ -290,13 +242,13 @@
       ],
       "published_at": "2026-12-02 14:59",
       "sort_key": 1796223540.0,
-      "id": "7513890995808159822"
+      "id": "7049152634658033059"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 재난: 폭우로 불법 금광이 침수되어 13명 사망, 13명 여전히 매몰 상태",
-      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며, 여전히 13명이 지하에 갇혀 있습니다.",
+      "title": "인도네시아 재난: 폭우로 불법 금광이 침수되어 13명이 사망하고 13명이 여전히 매몰된 상태",
+      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며 13명이 여전히 지하에 갇혀 있습니다.",
       "type": "news",
       "sources": [
         {
@@ -306,13 +258,13 @@
       ],
       "published_at": "2026-11-26 08:20",
       "sort_key": 1795681200.0,
-      "id": "6482056488290338077"
+      "id": "1478985082447226504"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 광산 사고: 범람한 강물로 100m 깊이의 갱도가 침수되어 광부 13명 사망",
-      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광이 침수되면서 사망자가 13명으로 늘어났으며, 12명 이상이 여전히 실종 상태이다...",
+      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되고 광부 13명이 사망함",
+      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광에서 발생한 홍수로 인한 사망자 수가 13명으로 증가했으며, 12명 이상이 여전히 실종 상태이다...",
       "type": "news",
       "sources": [
         {
@@ -322,12 +274,12 @@
       ],
       "published_at": "2026-11-26 03:03",
       "sort_key": 1795662180.0,
-      "id": "9122730690807625416"
+      "id": "906343096772066462"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상의 영예를 안았습니다.",
+      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상",
       "summary": "코팅강을 사용한 태국과 인도네시아의 혁신적인 디자인을 선보이는 Steel Architectural Awards ASEAN 2026 수상작을 만나보세요.",
       "type": "news",
       "sources": [
@@ -338,13 +290,13 @@
       ],
       "published_at": "2026-11-24 06:45",
       "sort_key": 1795502700.0,
-      "id": "1216681247706460112"
+      "id": "6553085519591580899"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "인도네시아의 51Talk 학생이 COP31에서 기후 변화에 대해 연설하다",
-      "summary": "아타르(Athar)는 튀르키예 안탈리아에서 열린 유엔 기후변화 회의에서 기후변화에 대한 자신의 견해를 밝히며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
+      "summary": "아타르(Athar)는 터키 안탈리아에서 열린 UN 기후변화 회의에서 기후변화에 대한 자신의 견해를 밝히며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
       "type": "news",
       "sources": [
         {
@@ -354,12 +306,12 @@
       ],
       "published_at": "2026-11-23 01:26",
       "sort_key": 1795397216.0,
-      "id": "9181924590470725406"
+      "id": "4853082487999175353"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "EU와 인도네시아, 10년에 걸친 협상 끝에 획기적인 자유무역협정 체결",
+      "title": "EU와 인도네시아, 10년간의 협상 끝에 획기적인 자유무역협정 체결",
       "summary": "유럽연합(EU)과 인도네시아가 브뤼셀에서 획기적인 포괄적 경제 동반자 협정(CEPA)과 투자 보호 협정(IPA)에 공식 서명함으로써 거의 10년에 걸친...",
       "type": "news",
       "sources": [
@@ -386,12 +338,12 @@
       ],
       "published_at": "2026-11-21 17:57",
       "sort_key": 1795283820.0,
-      "id": "6823208249391218154"
+      "id": "3414151136298599163"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 대통령: 호르무즈 사태가 기후 행동의 경제학을 바꿨다",
+      "title": "인도네시아 대통령: 호르무즈 사태가 기후 행동의 경제학을 변화시켰다",
       "summary": "COP 기후 정상회의는 결코 야심이 부족하지 않았습니다. 하지만 실행은 미흡했습니다. 선진국에서 재정적 압박이 가중됨에 따라 많은 국가가",
       "type": "news",
       "sources": [
@@ -402,12 +354,12 @@
       ],
       "published_at": "2026-11-14 15:41",
       "sort_key": 1794670872.0,
-      "id": "9072121567350012655"
+      "id": "526619329104092753"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "연구자들이 인도네시아에서 플라스틱 폐기물 소각이 건강에 미치는 영향을 조사합니다",
+      "title": "연구자들이 인도네시아에서 플라스틱 폐기물 소각이 건강에 미치는 영향을 조사하다",
       "summary": "수십 년 동안 인도네시아 동자바의 주민들은 플라스틱 폐기물을 소각해 왔지만 건강에 미치는 영향에 대해 잘 모르고 있었을 수 있습니다.",
       "type": "news",
       "sources": [
@@ -418,7 +370,7 @@
       ],
       "published_at": "2026-11-14 03:05",
       "sort_key": 1794625518.0,
-      "id": "8717585368269766759"
+      "id": "4951866557509209898"
     }
   ],
   "categories": [
@@ -435,12 +387,12 @@
     {
       "id": "tek",
       "label": "테크·산업",
-      "count": 6
+      "count": 4
     },
     {
       "id": "car",
       "label": "자동차",
-      "count": 3
+      "count": 2
     },
     {
       "id": "int",
@@ -475,6 +427,10 @@
       "count": 2
     },
     {
+      "name": "Vietnam.vn",
+      "count": 1
+    },
+    {
       "name": "ET Auto",
       "count": 1
     },
@@ -503,23 +459,7 @@
       "count": 1
     },
     {
-      "name": "Indo Bali News",
-      "count": 1
-    },
-    {
       "name": "PR Newswire UK",
-      "count": 1
-    },
-    {
-      "name": "Shanghai Metals Market",
-      "count": 1
-    },
-    {
-      "name": "Asian Business Review",
-      "count": 1
-    },
-    {
-      "name": "DW.com",
       "count": 1
     },
     {
@@ -567,6 +507,6 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-12 17:47:36",
+  "last_updated": "2026-12-13 07:13:50",
   "errors": {}
 }
