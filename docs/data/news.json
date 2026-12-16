@@ -3,6 +3,70 @@
     {
       "category": "tek",
       "category_label": "테크·산업",
+      "title": "인도네시아, 한국, 반도체 및 디지털 경제 협력 강화 모색",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "ET CIO SEA",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbUFyQUlCT3V5ODNVemptU2ZSQkdTOFZwVGw5MXJZdlgzMHVLR3h1VW44Qnd1X05QNE1HZmRhQ3dCb0FaT09rbXNQOUNqdzQ5UDkwWVdxdS1Bblpic3Z5WExaNXNfOXFSU19od3A1dDNmTzJzSlB5eDNQdTVFZGItNnA3cWUwWGNRNnJLRXhpN3VwR3dPeDF1SExGaFVfdjh4SUJXWGduXzNIQlFUN3R0bHVTY3VtZGJRdEZ0QllxNEZDcU05dFN5YVgtbXl1eWZNUE16a0l3?oc=5"
+        }
+      ],
+      "published_at": "2026-12-16 09:54",
+      "sort_key": 1797414866.0,
+      "id": "4531101066653964596"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "인도네시아, 배터리, 전기차, 반도체 분야에서 한국의 기술과 투자 유치 모색",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wMG92RllkalpnNS1yZlBfZ3M3MmpwcUZYcG5MR2NxMUhSaUVyNjNGcUoxUExITzhPYUFUbGpuYkhlT1p2ZU5sOE5qbXJUdGM5LXhpMDg1NHo?oc=5"
+        }
+      ],
+      "published_at": "2026-12-16 07:15",
+      "sort_key": 1797405337.0,
+      "id": "4163186053682393893"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "공공 예산 부패 방지를 위한 디지털 전환: 2026년 인도네시아 정부의 투명성과 책임성 분석",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "JurnalPost",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcThYQkZwZzdYZTRIMl80Zk16Q0JrbmxEelBnUlhMYXNGSnNoZmFqUjJMZDB6S1BkOVJpN2dKcHRwVkl2QkVGejVQam5hNE1uYkp1MG5zR1VmRHJzTDJlOWl4bTBhaVdRNVVNblROUkhXREJrakk0Q1Y0OWVfOHoyZ1NIZVpwVWRRV2ctQ3dzZmJSbldGbDBTaGxiMUwtVFBoTDQ4?oc=5"
+        }
+      ],
+      "published_at": "2026-12-16 04:21",
+      "sort_key": 1797394889.0,
+      "id": "367923510711889341"
+    },
+    {
+      "category": "int",
+      "category_label": "국제",
+      "title": "인도네시아, 관세 인상 방지를 위해 미국과의 무역 협정 개정",
+      "summary": "인도네시아는 별도의 미국 무역 조사에 따른 추가 관세 부과 위협으로부터 수출을 보호하기 위해 미국과의 무역 협정을 수정했다.",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Bloomberg Tax News",
+          "url": "https://news.bloombergtax.com/daily-tax-report/indonesia-amends-us-trade-deal-to-ensure-tariffs-dont-go-higher"
+        }
+      ],
+      "published_at": "2026-12-16 02:17",
+      "sort_key": 1797387420.0,
+      "id": "5777767654072271941"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
       "title": "인도네시아와 미국, G20에서 34억 달러 규모의 에너지 및 기술 거래 체결",
       "summary": "EU와 인도네시아가 10년에 걸친 협상 끝에 무역 협정을 체결하고 제품 90% 이상에 대한 관세를 인하했습니다. 자세한 내용은 straitstimes.com에서 확인하세요.",
       "type": "news",
@@ -22,31 +86,11 @@
         {
           "name": "CNA",
           "url": "https://www.channelnewsasia.com/world/eu-indonesia-trade-deal-sign-ambitious-6571696"
-        },
-        {
-          "name": "The Star",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/21/eu-and-indonesia-officially-sign-039ambitious039-trade-deal"
         }
       ],
       "published_at": "2026-12-16 00:58",
       "sort_key": 1797382717.0,
-      "id": "3276282715920231112"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "인도네시아에서 전자상거래 활성화하기: 풀필먼트 파트너 선정 시 고려 사항",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "DHL",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQS2hoUTdMdGpZZXZQbTgxNzVCTGpZWWc5WDQzZ05SYkZfdTBvQ0pxZXhjeTNiTFlUNGxvM3RpSV9pMmtTZ3ZMSzdoZWYzTUZDdEhncHJTWWVja05TVVl4NFZjSTdMQ29Wa3BOQUVkdmo2LXJKUVZ6QXd1WnBkRU9jWTBhdWxIdm1XejkxdDNILU1Wa3oxMUZJZnVPNTJkejZfU09lZ1FnLUlMMGJXMWJsdDc3MWxQWFpvYUVpZlUwZzRzRjRQMzFtVXBwbWc3NFNnemN0T3RRenR1TkJOX1FoaWpOYl84MDNiYU5HQ2dDWkFuNm45Zzhr?oc=5"
-        }
-      ],
-      "published_at": "2026-12-15 21:08",
-      "sort_key": 1797368934.0,
-      "id": "6086342852923468902"
+      "id": "5879950270984459603"
     },
     {
       "category": "tek",
@@ -62,7 +106,7 @@
       ],
       "published_at": "2026-12-15 17:53",
       "sort_key": 1797357227.0,
-      "id": "2203795676182680279"
+      "id": "4893065462548337657"
     },
     {
       "category": "car",
@@ -78,7 +122,7 @@
       ],
       "published_at": "2026-12-15 10:13",
       "sort_key": 1797329601.0,
-      "id": "8956135693372718708"
+      "id": "7657453723517818963"
     },
     {
       "category": "car",
@@ -94,12 +138,28 @@
       ],
       "published_at": "2026-12-15 08:32",
       "sort_key": 1797323574.0,
-      "id": "4163212359403357838"
+      "id": "513880363211696301"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "한국의 전기차 충전기 업체인 차에비, 인도네시아 고속도로 휴게소 53곳에 충전 네트워크 구축 예정",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52RVNfUlRvYUxRZUVzSTVteFp0dEd5dDYxazhtVjhWMkVBa3A5dGRMTUc1MjJUb0VBaTRyaTNrcENEZ0k5Y09GOXJXM1U2dU1Rc1c1RUFlZw?oc=5"
+        }
+      ],
+      "published_at": "2026-12-15 08:15",
+      "sort_key": 1797322539.0,
+      "id": "3419091574650611908"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "인도네시아, 미국 에너지·기술 협력 증진을 위한 규제 장벽 해소 목표 설정",
+      "title": "인도네시아, 미국 에너지·기술 협력 증진을 위한 규제 장벽 해소 목표",
       "summary": "",
       "type": "news",
       "sources": [
@@ -110,12 +170,12 @@
       ],
       "published_at": "2026-12-15 02:51",
       "sort_key": 1797303095.0,
-      "id": "4436035738406300636"
+      "id": "4134810290853867964"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "인도네시아 INA Digital Edu, GTK 부문 책임자 Lasty Devira Kesdu",
+      "title": "인도네시아 INA Digital Edu, GTK 트라이브 부장 Lasty Devira Kesdu",
       "summary": "",
       "type": "news",
       "sources": [
@@ -126,12 +186,12 @@
       ],
       "published_at": "2026-12-15 00:34",
       "sort_key": 1797294898.0,
-      "id": "5191671808131363368"
+      "id": "8683709063946103887"
     },
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "인도네시아에는 전기차 약 30만 대에 비해 전기차 충전소가 6,000개 미만입니다.",
+      "title": "인도네시아에는 전기차 30만 대에 비해 전기차 충전소가 6,000개 미만입니다.",
       "summary": "",
       "type": "news",
       "sources": [
@@ -142,12 +202,12 @@
       ],
       "published_at": "2026-12-14 23:12",
       "sort_key": 1797289920.0,
-      "id": "6632910845337823356"
+      "id": "2275147180168243692"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "인도네시아의 페르시브 반둥, 매진된 아세안 클럽 챔피언십 JDT와의 경기에서 긍정적인 결과를 기대",
+      "title": "인도네시아의 페르시브 반둥, 매진된 아세안 클럽 챔피언십 JDT와의 경기에서 좋은 성적을 거두고자 노력",
       "summary": "페르시브 반둥은 목요일(12월 17일)에 2026/27 아세안 클럽 챔피언십 쇼피 컵 B조 1위 탈환을 위한 도전을 재개할 예정이다.",
       "type": "news",
       "sources": [
@@ -158,59 +218,7 @@
       ],
       "published_at": "2026-12-14 12:52",
       "sort_key": 1797252720.0,
-      "id": "2369033004304825801"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "순위: 인도네시아 산업 제조 기업 상위 15곳",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "ISI Markets",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRUxqblZqaWZsdWhBQmROVjA5ZW84cmZ3T3p5ekp0NU9LamduQU5iOWgwR011WWVWQmJ4LWZCSEtSZGkwbFkwMW9BQkNFd21BOFgyOTFTeUZEUjhRdGRTdGpVcjBEVEthNU9mVmV6TXhQb3RpcDVPWjlHTGhpTXUyNExCbEtpTm1ZUE9EWWxNUXh6YVlkclZRZk9jVQ?oc=5"
-        }
-      ],
-      "published_at": "2026-12-14 09:34",
-      "sort_key": 1797240843.0,
-      "id": "2013809122190307054"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "포톤, 인도네시아에서 전기 트럭 생산 시작",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Just Auto",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVVMGc2SlBpMFFra2ZOcEVBOHhqdjg2U0Naek03Wngyb3BoWkZWUGlaSVJTSHdyQkdMYklib1EzZVlyd3lKWXpkeE5QNlphMmRqTk1yVmt2cDlYNzh5WVNfeFZSYzFmaGpuVnRJZW9sZWxfUTdNWVBFWm5ZZ2h2UFBqQQ?oc=5"
-        }
-      ],
-      "published_at": "2026-12-14 09:27",
-      "sort_key": 1797240439.0,
-      "id": "2957397011363313514"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "인도네시아, UAE의 에너지 및 전기차 배터리 부문 투자 유치 추진",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "IDNFinancials",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTm9zb1dkcUZaSTFrSkp2UDJzb2ZBdHNxMHlOT2x6UUJtb1Y2ZktnaHNyOHZLRWhEbUxUUzlYa2dfS0V0S3ZmQWpYelVzMlpsZUN4OWdMaUxpeDRCZFYtbFBpMHdfVk9wNnY3aUdGSTVOZ0dGMXI5REdnMTNqVFBVQ2piNlV4WDBDVlRSUDZ4WGJHdkh0cEtEWTVIZFd2UGs?oc=5"
-        },
-        {
-          "name": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWRqZEg0WE8xUE5wVnhUaFdUNWZtQmZZV2RyMG9yNERBYjgzM0MwRUxaazNqeUN5VDVuTnQ4TWR6NFJHUkw4Z29LblhPekpkV05mZ3JTS09TSWJnYkV6WjdiY0Z1bWFvbmQ4UldEcHRqR2tlUFJoLUM0ZW4yY2hVWURJUnNHSXZxVXZYWkhOQXNKT3c?oc=5"
-        }
-      ],
-      "published_at": "2026-12-14 08:35",
-      "sort_key": 1797237322.0,
-      "id": "7058366098096916794"
+      "id": "3452807762501703084"
     },
     {
       "category": "pol",
@@ -226,13 +234,13 @@
       ],
       "published_at": "2026-12-12 03:38",
       "sort_key": 1797046680.0,
-      "id": "4399436923744674741"
+      "id": "8591145270370905743"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "하지 이삼(Haji Isam) 관련 주식, 신임 부통령 지명 후 인도네시아의 부진한 시장을 웃도는 성과를 보임",
-      "summary": "자카르타: '하지 이삼'으로 더 잘 알려진 현지 거물 안디 시암수딘 아르샤드와 관련된 주식은 지난주 대부분의 기간 동안 거래 활동이 저조했던 하락장 속에서도 그의 친척인 암란 술라이만이 지난 11일(금) 인도네시아의 새로운 부통령으로 선출된 후 급등하며 두드러진 모습을 보였다.",
+      "title": "하지 이삼 관련 주식, 신임 부통령 지명 후 인도네시아의 부진한 시장을 웃도는 성과를 보임",
+      "summary": "자카르타: '하지 이삼'으로 더 잘 알려진 현지 거물 안디 시암수딘 아르샤드와 관련된 주식은 지난주 대부분의 기간 동안 거래 활동이 저조했던 하락장 속에서 두드러지게 상승했다. 이는 그의 친척인 암란 술라이만이 지난 11일(금) 인도네시아의 새로운 부통령으로 선출된 후 나타난 현상이다.",
       "type": "news",
       "sources": [
         {
@@ -242,13 +250,13 @@
       ],
       "published_at": "2026-12-12 00:00",
       "sort_key": 1797033600.0,
-      "id": "3899535874376251489"
+      "id": "5183638491349941408"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
       "title": "인도네시아 의회, 당국이 음모 혐의를 수사하는 가운데 신임 부통령 선출",
-      "summary": "자카르타, 12월 11일: 인도네시아 의회가 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하는 한편 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데 이루어진 광범위한 재편의 일환이다....",
+      "summary": "자카르타, 12월 11일: 인도네시아 의회가 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하려는 가운데 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 상황에서 이뤄진 광범위한 재편의 일환이다....",
       "type": "news",
       "sources": [
         {
@@ -266,13 +274,13 @@
       ],
       "published_at": "2026-12-11 22:54",
       "sort_key": 1797029686.0,
-      "id": "5835625140591438298"
+      "id": "4808801082536964019"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
       "title": "인도네시아, 암란 술라이만 농림부 장관을 신임 부통령으로 선출",
-      "summary": "당국이 프라보워 대통령의 정부를 약화시키려는 음모 혐의를 조사하는 가운데, 농림부 장관이 기브란을 대신하게 되었다.",
+      "summary": "당국이 프라보워 대통령의 행정부를 약화시키려는 음모 혐의를 조사하는 가운데, 농림부 장관이 기브란을 대신하게 되었다.",
       "type": "news",
       "sources": [
         {
@@ -286,7 +294,7 @@
       ],
       "published_at": "2026-12-11 15:29",
       "sort_key": 1797002954.0,
-      "id": "3506827045216491927"
+      "id": "9094025037438049649"
     },
     {
       "category": "eco",
@@ -302,12 +310,12 @@
       ],
       "published_at": "2026-12-11 07:59",
       "sort_key": 1796975940.0,
-      "id": "166739802940023648"
+      "id": "1315080273532714338"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "인도네시아, 주식시장 법 집행 강화 및 위반자에게 불법 이익 반환 명령, 규제 당국 발표",
+      "title": "인도네시아, 주식시장 법 집행 강화 및 위반자에게 불법 이득 반환 명령, 규제 당국 발표",
       "summary": "이 메커니즘은 이미 상장사 4곳의 주식 거래와 관련된 사건에 적용된 바 있다. 자세한 내용은 straitstimes.com에서 확인하세요.",
       "type": "news",
       "sources": [
@@ -318,12 +326,12 @@
       ],
       "published_at": "2026-12-10 08:58",
       "sort_key": 1796893080.0,
-      "id": "8253168418799124926"
+      "id": "4972462114607401288"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "농장 문 밖으로: 2023년 인도네시아 식품 경제는 6,400만 개의 일자리를 뒷받침했습니다.",
+      "title": "농장 문 밖으로: 2023년 인도네시아의 식량 경제는 6,400만 개의 일자리를 뒷받침했습니다.",
       "summary": "세계은행 그룹 인도네시아 및 동티모르 담당 부서 책임자인 캐롤린 터크(Carolyn Turk)는 인도네시아가 발전할 수 있는 탄탄한 기반을 갖추고 있다고 말했습니다.",
       "type": "news",
       "sources": [
@@ -334,7 +342,7 @@
       ],
       "published_at": "2026-12-09 05:39",
       "sort_key": 1796794792.0,
-      "id": "7338995153964228873"
+      "id": "1342905635083506639"
     },
     {
       "category": "eco",
@@ -354,13 +362,13 @@
       ],
       "published_at": "2026-12-06 22:13",
       "sort_key": 1796595216.0,
-      "id": "8503588521595771421"
+      "id": "7549984115041291414"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "Eni, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 발견",
-      "summary": "이탈리아 에너지 대기업 에니(Eni, NYSE: E)가 인도네시아 연안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아 가스 및 LNG 포트폴리오를 더욱 강화했다.",
+      "title": "Eni, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
+      "summary": "이탈리아 에너지 대기업 에니(NYSE: E)가 인도네시아 연안에서 대규모 천연가스전을 발견했다고 발표하며, 동남아시아에서 확대되고 있는 가스 및 LNG 포트폴리오를 강화했다.",
       "type": "news",
       "sources": [
         {
@@ -370,13 +378,13 @@
       ],
       "published_at": "2026-12-02 14:59",
       "sort_key": 1796223540.0,
-      "id": "2718772297192818627"
+      "id": "434638008638687348"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "인도네시아 재난: 폭우로 불법 금광이 침수되어 13명이 사망하고 13명이 여전히 매몰된 상태",
-      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며 13명이 여전히 지하에 갇혀 있습니다.",
+      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며, 13명이 여전히 지하에 갇혀 있습니다.",
       "type": "news",
       "sources": [
         {
@@ -386,12 +394,12 @@
       ],
       "published_at": "2026-11-26 08:20",
       "sort_key": 1795681200.0,
-      "id": "2403653158704440136"
+      "id": "942671237752903755"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되어 광부 13명 사망",
+      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되고 광부 13명이 사망함",
       "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광에서 발생한 홍수로 인한 사망자 수가 13명으로 증가했으며, 12명 이상이 여전히 실종 상태이다...",
       "type": "news",
       "sources": [
@@ -402,12 +410,12 @@
       ],
       "published_at": "2026-11-26 03:03",
       "sort_key": 1795662180.0,
-      "id": "20655363221259483"
+      "id": "6824892527620795216"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상의 영예를 안았습니다.",
+      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상",
       "summary": "코팅강을 사용한 태국과 인도네시아의 혁신적인 디자인을 선보이는 Steel Architectural Awards ASEAN 2026 수상작을 만나보세요.",
       "type": "news",
       "sources": [
@@ -418,13 +426,13 @@
       ],
       "published_at": "2026-11-24 06:45",
       "sort_key": 1795502700.0,
-      "id": "6548013609193320868"
+      "id": "3992212470133893235"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "인도네시아의 51Talk 학생이 COP31에서 기후 변화에 대해 연설하다",
-      "summary": "아타르(Athar)는 튀르키예 안탈리아에서 열린 유엔 기후변화 회의에서 기후변화에 대한 자신의 견해를 공유했으며, 이 자리에는 6개국에서 온 청소년 참가자들이 함께해 글로벌 무대에 섰습니다.",
+      "summary": "아타르(Athar)는 튀르키예 안탈리아에서 열린 UN 기후변화 회의에서 기후변화에 대한 자신의 견해를 공유했으며, 이 자리에는 6개국에서 온 청소년 참가자들이 함께했습니다.",
       "type": "news",
       "sources": [
         {
@@ -434,12 +442,12 @@
       ],
       "published_at": "2026-11-23 01:26",
       "sort_key": 1795397216.0,
-      "id": "544177727605991805"
+      "id": "2778307000035492462"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "EU와 인도네시아, 10년에 걸친 협상 끝에 획기적인 자유무역협정 체결",
+      "title": "EU와 인도네시아, 10년간의 협상 끝에 획기적인 자유무역협정 체결",
       "summary": "유럽연합(EU)과 인도네시아가 브뤼셀에서 획기적인 포괄적 경제 동반자 협정(CEPA)과 투자 보호 협정(IPA)에 공식 서명함으로써 거의 10년에 걸친...",
       "type": "news",
       "sources": [
@@ -450,7 +458,7 @@
       ],
       "published_at": "2026-11-21 17:57",
       "sort_key": 1795283820.0,
-      "id": "8455303372581827295"
+      "id": "298140140490295194"
     }
   ],
   "categories": [
@@ -467,17 +475,17 @@
     {
       "id": "tek",
       "label": "테크·산업",
-      "count": 6
+      "count": 7
     },
     {
       "id": "car",
       "label": "자동차",
-      "count": 5
+      "count": 4
     },
     {
       "id": "int",
       "label": "국제",
-      "count": 3
+      "count": 4
     },
     {
       "id": "liv",
@@ -488,7 +496,7 @@
   "sources": [
     {
       "name": "The Star",
-      "count": 4
+      "count": 3
     },
     {
       "name": "The Straits Times",
@@ -499,8 +507,20 @@
       "count": 2
     },
     {
-      "name": "Just Auto",
-      "count": 2
+      "name": "ET CIO SEA",
+      "count": 1
+    },
+    {
+      "name": "파이낸셜뉴스",
+      "count": 1
+    },
+    {
+      "name": "JurnalPost",
+      "count": 1
+    },
+    {
+      "name": "Bloomberg Tax News",
+      "count": 1
     },
     {
       "name": "Asia News Network",
@@ -511,15 +531,19 @@
       "count": 1
     },
     {
-      "name": "DHL",
-      "count": 1
-    },
-    {
       "name": "Indonesia Business Post",
       "count": 1
     },
     {
+      "name": "Just Auto",
+      "count": 1
+    },
+    {
       "name": "INDiplomacy",
+      "count": 1
+    },
+    {
+      "name": "헤럴드경제",
       "count": 1
     },
     {
@@ -532,18 +556,6 @@
     },
     {
       "name": "Jakarta Globe",
-      "count": 1
-    },
-    {
-      "name": "ISI Markets",
-      "count": 1
-    },
-    {
-      "name": "IDNFinancials",
-      "count": 1
-    },
-    {
-      "name": "Pluang",
       "count": 1
     },
     {
@@ -603,6 +615,6 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-16 03:21:41",
+  "last_updated": "2026-12-16 14:49:00",
   "errors": {}
 }
