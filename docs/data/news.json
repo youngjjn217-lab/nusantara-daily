@@ -1,28 +1,16 @@
 {
   "items": [
     {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "Chaevi, 인도네시아 고속도로 휴게소 53곳의 전기차 충전 시스템 관리 맡아",
-      "summary": "",
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "인도네시아와 미국, G20에서 34억 달러 규모의 에너지 및 기술 거래 체결",
+      "summary": "EU와 인도네시아가 10년에 걸친 협상 끝에 무역 협정을 체결하고 제품 90% 이상에 대한 관세를 인하했습니다. 자세한 내용은 straitstimes.com에서 확인하세요.",
       "type": "news",
       "sources": [
         {
-          "name": "The Korea Times",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPejh2XzVTN0dxX3JIQkFhV3c2b3piTUR2WGRyeEtDWmRhdG9wa2xTSUZrUUtZckVjaThMWXNlc2V1OGxvZFgwU05CdUJDei0tQldmZEg2Y3E5a085eExqQXh4Zi1Xc2c2NU9MR19sRThXemVzNmU4ZXJqNTgtbGZHWl82Zjk0T3ZLQkNkc3FRNk5MSU1HRDFHME1MVHJWNW9zbWtSVWJIRHRhekFZa1QtUXdPZlFXZ1RjVEdkMUNSRFpJcG5uYmZ3UtIBzgFBVV95cUxPLWkzd3VzVkFNdmxJYklEaFBMXy16ZWFWZExnYkZuN0l4RzF1a3VWMDRLNUwzUlpPTWVrVG5uOF95MktrUHEyOGpjSzY3SkNwcVdDdFY1bHdTdVRoalk0WFlPT2VuS1VVS29EbzU2Uno5Q09hV1RoVlc0T0QwMzJQRVd4QjVURm1OYUNDbUNxal9aVkZHdjJ1LTNXbnVreXZxR0dEdGF2VjVPSW5iM1JLZG5lbUpZQ2diRUZMVjY2S2tRUHRQME13LW9qMnd5dw?oc=5"
-        }
-      ],
-      "published_at": "2026-12-15 05:03",
-      "sort_key": 1797310982.0,
-      "id": "6019659860195589251"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "인도네시아와 미국, 가스화, 저탄소 발전 및 기술을 아우르는 32억 5천만 달러 규모의 에너지 거래 체결",
-      "summary": "EU와 인도네시아가 10년간의 협상 끝에 무역 협정을 체결하고 제품 90% 이상에 대한 관세를 인하했습니다. 자세한 내용은 straitstimes.com에서 확인하세요.",
-      "type": "news",
-      "sources": [
+          "name": "Asia News Network",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTFdQM2VDLWkzeHdSU0I4c1NYZ3NqdE1KOUt1aFNSUEFjWkRldmwxS2dFZ2JvQVpodG91ejBtdlYzcVc1QXhIbnkzUElfS25tOGllVkZlM3pOQUNWVVNZU0pTSndqVjg4OUdGY3R5OEpDS3dwRFkweDFkWVpnd3ZoYXpDejRfclk?oc=5"
+        },
         {
           "name": "Ecobiz Asia",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUxKRFltNjBrNFdLTXNKMm8wUHJMeHY1eTllWVJGSG81YmhpWnIxcldxLTFnUWxpa1ZhYWF5VUQ0T1NZRUEwTGs5MFczdzZKcE5rdzB2aHlSelM1NlBlZjBiNkZUNk9JMlBjdl9tVENJWWtHOWJmdXNOdEpkeVY1R0djem1uRlRVTXlBeUpjVTBBWVhsODdMenRpeVJHTkN5XzVhbk04ejdCLXZrVzR2eUpUTUJhVjNuUWN3ZFotYnRKZw?oc=5"
@@ -40,14 +28,110 @@
           "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/21/eu-and-indonesia-officially-sign-039ambitious039-trade-deal"
         }
       ],
-      "published_at": "2026-12-15 02:21",
-      "sort_key": 1797301302.0,
-      "id": "1184377648397807824"
+      "published_at": "2026-12-16 00:58",
+      "sort_key": 1797382717.0,
+      "id": "3276282715920231112"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "인도네시아에서 전자상거래 활성화하기: 풀필먼트 파트너 선정 시 고려 사항",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "DHL",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQS2hoUTdMdGpZZXZQbTgxNzVCTGpZWWc5WDQzZ05SYkZfdTBvQ0pxZXhjeTNiTFlUNGxvM3RpSV9pMmtTZ3ZMSzdoZWYzTUZDdEhncHJTWWVja05TVVl4NFZjSTdMQ29Wa3BOQUVkdmo2LXJKUVZ6QXd1WnBkRU9jWTBhdWxIdm1XejkxdDNILU1Wa3oxMUZJZnVPNTJkejZfU09lZ1FnLUlMMGJXMWJsdDc3MWxQWFpvYUVpZlUwZzRzRjRQMzFtVXBwbWc3NFNnemN0T3RRenR1TkJOX1FoaWpOYl84MDNiYU5HQ2dDWkFuNm45Zzhr?oc=5"
+        }
+      ],
+      "published_at": "2026-12-15 21:08",
+      "sort_key": 1797368934.0,
+      "id": "6086342852923468902"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "인도네시아, 글로벌 공급망을 심화하기 위해 첨단 기술 및 수출 산업에 초점",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Indonesia Business Post",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLWpJa3RVTHBKY0dYaXJ0anlGalljZmRoeDNGWTg0TEtWOHJHRXRNZmhsVGgxaVhXU3hmNVIzODh0X2stOG9wTUY4YWdFNUZnaG5zdE85YUZYNnExN3FLLWZnRGNMWmUxTUpqeEpyUi14VGNaTm5lekxXQzRINGY1dFp1NktIYmxaNjN1bThKWjFuX2QtVm54ay00eGlYZEhzNnFfcjUxenpoNHBfdHJ0V1pzWkV6NlZwc2dLOXN0UXJnSDFMVTBwT050Vm5nMVJVR1hyT3ZUSDdCWkk?oc=5"
+        }
+      ],
+      "published_at": "2026-12-15 17:53",
+      "sort_key": 1797357227.0,
+      "id": "2203795676182680279"
     },
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "인도네시아에는 전기차 30만 대에 비해 전기차 충전소가 6,000개 미만입니다.",
+      "title": "11월 인도네시아 자동차 판매량 10% 증가",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Just Auto",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRV9wTHE2dmdCWXJIU05iZnN4ZUVGb0ppRzNKU3E3ZGlzN1E5bU84UzdVSlZnRzdEZFhRUDVXazI0Y1JvaUg4b3RjZjh1WFpDSWJpNWY4TDAxU1lPM1o1eThaV0hnMGdYelpGX0Zsb0JGZzRhVWFwUDNRNDY2MVpmVl9n?oc=5"
+        }
+      ],
+      "published_at": "2026-12-15 10:13",
+      "sort_key": 1797329601.0,
+      "id": "8956135693372718708"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "아세안과 중국, 자카르타 자동차 대화에서 친환경 차량 관련 3가지 공동 성과물 발표",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "INDiplomacy",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcnRDREI0a21yMDNHaEo3RGhBNjdzUHkyYkZ0SXNsRHRRc01KTWlhejl0ZVlQWXBEWkJ3V1NrWk4teE05a0dMSFhPWU1vcVRQVHlzcFQwNEF1elozelRvUGxyS0JKVzJlR3RNOHdnaVdNaXRFbGdQVTZDRndhWVpTc3k3Rkh0N2RBQWNESEZTZTR1RVRGd2JOcHYyYUNGM0VNWVFueFloUnMyLVhSaVBrMWUtX2REOVVPT011TTdzVXp4VUNzMzU4dHE1VQ?oc=5"
+        }
+      ],
+      "published_at": "2026-12-15 08:32",
+      "sort_key": 1797323574.0,
+      "id": "4163212359403357838"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "인도네시아, 미국 에너지·기술 협력 증진을 위한 규제 장벽 해소 목표 설정",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "MLex",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMW9NNlZyUUNkT2hST0dKOHAzb296eVoxVnp0b2RRTXI2b3Z2LUs4WVZYR2NHZ3VZcHN5RHg1ZVhaMGkwSV9GWllacWZlc3ZSd29kZldpRTZXSmIxOXMwR2V5TVA2dHM4WEc5LV94SFZjLXlvVXpBMy0yay1SSE5jalFTWnd5SkZFc05pSWxmRkZCc2xDNXd0bnV4T0VNT1FLaXdhM0ttWVJhT3pUNHEwa21QWUJYblZENHRJbUY0WmdkeVhROUVTc0tn0gFaQVVfeXFMUDRiTk1qU0NoOVpyZi0zME9tWWNZNEpjR0NMZmJfV2tWck41OF9NZDlXaUNzR2VEa3FFTGpwa1l5VU8zNHdDOWhDRlg0QTU2eTlsMTlVYllLaU9n?oc=5"
+        }
+      ],
+      "published_at": "2026-12-15 02:51",
+      "sort_key": 1797303095.0,
+      "id": "4436035738406300636"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "인도네시아 INA Digital Edu, GTK 부문 책임자 Lasty Devira Kesdu",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "GovInsider",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ09CMFpsVWNFa2dQemxpRG1HdzNVX1ZiUndDRjZ3R2p5M2N2VnVKLVVEeUVaSXIxUWwyaHFQaU5aNWtOczcxSm8yTVhJWDdyRjFMdGdGdENxa1R2UVF2VHVLZC02X2tpWGFYc1dzMTBYZnpib1VFak1lOEdiaWFqeENHZ1czdmVnM2NLUW9hc0JSMlZUVlRuejlmQ1VMVlIweU1HOGxIcjBCNUxCS2c?oc=5"
+        }
+      ],
+      "published_at": "2026-12-15 00:34",
+      "sort_key": 1797294898.0,
+      "id": "5191671808131363368"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "인도네시아에는 전기차 약 30만 대에 비해 전기차 충전소가 6,000개 미만입니다.",
       "summary": "",
       "type": "news",
       "sources": [
@@ -58,7 +142,7 @@
       ],
       "published_at": "2026-12-14 23:12",
       "sort_key": 1797289920.0,
-      "id": "1380011715872315997"
+      "id": "6632910845337823356"
     },
     {
       "category": "int",
@@ -74,23 +158,7 @@
       ],
       "published_at": "2026-12-14 12:52",
       "sort_key": 1797252720.0,
-      "id": "2207483707576925509"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "약속을 지키며 올해 3배 성장한 인도네시아 Grab의 전기차 차량단",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "VOI.ID",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xdERuazBzS25BaFpxQi1HSFBteFdEREFQTHkxN0MzczNFLWZDN1Z1aUU2bW9Mc2ZEN1ItaUp1bEkzcV82RW85TFNBbw?oc=5"
-        }
-      ],
-      "published_at": "2026-12-14 11:04",
-      "sort_key": 1797246240.0,
-      "id": "3536205217687514062"
+      "id": "2369033004304825801"
     },
     {
       "category": "tek",
@@ -106,7 +174,7 @@
       ],
       "published_at": "2026-12-14 09:34",
       "sort_key": 1797240843.0,
-      "id": "522894146948595431"
+      "id": "2013809122190307054"
     },
     {
       "category": "car",
@@ -122,12 +190,12 @@
       ],
       "published_at": "2026-12-14 09:27",
       "sort_key": 1797240439.0,
-      "id": "5743120546035803738"
+      "id": "2957397011363313514"
     },
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "인도네시아, UAE의 에너지 및 전기차 배터리 부문 투자 유치 모색",
+      "title": "인도네시아, UAE의 에너지 및 전기차 배터리 부문 투자 유치 추진",
       "summary": "",
       "type": "news",
       "sources": [
@@ -136,33 +204,13 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTm9zb1dkcUZaSTFrSkp2UDJzb2ZBdHNxMHlOT2x6UUJtb1Y2ZktnaHNyOHZLRWhEbUxUUzlYa2dfS0V0S3ZmQWpYelVzMlpsZUN4OWdMaUxpeDRCZFYtbFBpMHdfVk9wNnY3aUdGSTVOZ0dGMXI5REdnMTNqVFBVQ2piNlV4WDBDVlRSUDZ4WGJHdkh0cEtEWTVIZFd2UGs?oc=5"
         },
         {
-          "name": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQekl0dU51b1M4emtNaTJYSTVZelJLcGhRaldrWmlZU0xzSmFBQmszT1JWVVd6aWJmVXZndXJwdXhVeXg5aGlHalJLNGdHcm5qeTZCeVZQb0Z3VG4xdzdhRXU0R2NTelM2S0pqS3I0SC1zTWZsOVg3ZWVqYk9tNHd4SnUtV3pObnBGNXlYYUV3bXFRd0NRa3ZabVdxdUlLNknSAaQBQVVfeXFMUHlkTmhURFp3b2Z3OWN3U0VlTVdFeWlRTzhBT2dCRmtYMk0xV1dJUjBkOUh4NmRjOFVhSmNoN2l0b05TeDMyOGQyMlZkc3Y1X1RBV0o2SFRrUGdPTDRtekFuR1VEcGNhZHpuYjhHTExrbU55ZTQ0Q3ZldWVDYndpSjRmQ0RUeXNpTGR2VDFhLWJuOWMtanZDWnNjR0xmRTBRVUhQWUU?oc=5"
-        },
-        {
           "name": "Pluang",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWRqZEg0WE8xUE5wVnhUaFdUNWZtQmZZV2RyMG9yNERBYjgzM0MwRUxaazNqeUN5VDVuTnQ4TWR6NFJHUkw4Z29LblhPekpkV05mZ3JTS09TSWJnYkV6WjdiY0Z1bWFvbmQ4UldEcHRqR2tlUFJoLUM0ZW4yY2hVWURJUnNHSXZxVXZYWkhOQXNKT3c?oc=5"
         }
       ],
       "published_at": "2026-12-14 08:35",
       "sort_key": 1797237322.0,
-      "id": "124624666265399964"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "Sulnox Group, 벙커C유 재생 기술에 대한 인도네시아 특허 획득",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ181dTJlME1WN2ZYRVJNV2pQWFBJcEtVZVFDRjlDbVRmdkxzeEdxdW4tWk1CeFlaZ1o3Sl9hMFZZSkdqLURKTWZrUml0VDlfMjV5RFVFMll4MFBCWlFleVp6eUwzT0gyXy1zT0tPT1dyZTdWczFHSUZKSkdBUnoxQm9ENDVNeXhlNmQyZzNQQkp2bU0tZFlHZkxQMWwtdGFEREgwRTFBT20yRGlrWWJZSS05WXB1OTI3R2EzSGhuQzZySlpybnRvVDVsenF0WUhGWFpSdnhaWl9MajQ?oc=5"
-        }
-      ],
-      "published_at": "2026-12-14 07:54",
-      "sort_key": 1797234840.0,
-      "id": "8220557916601821857"
+      "id": "7058366098096916794"
     },
     {
       "category": "pol",
@@ -178,13 +226,13 @@
       ],
       "published_at": "2026-12-12 03:38",
       "sort_key": 1797046680.0,
-      "id": "4089806590106737185"
+      "id": "4399436923744674741"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
       "title": "하지 이삼(Haji Isam) 관련 주식, 신임 부통령 지명 후 인도네시아의 부진한 시장을 웃도는 성과를 보임",
-      "summary": "자카르타: '하지 이삼(Haji Isam)'으로 더 잘 알려진 현지 거물 안디 시얌수딘 아르샤드(Andi Syamsuddin Arsyad)와 관련된 주식들이 지난 11일(금) 그의 친척인 암란 술라이만(Amran Sulaiman)이 인도네시아의 새로운 부통령으로 선출된 후 급등하며, 지난주 대부분의 기간 동안 거래 활동이 저조했던 하락장 속에서 두드러진 모습을 보였다.",
+      "summary": "자카르타: '하지 이삼'으로 더 잘 알려진 현지 거물 안디 시암수딘 아르샤드와 관련된 주식은 지난주 대부분의 기간 동안 거래 활동이 저조했던 하락장 속에서도 그의 친척인 암란 술라이만이 지난 11일(금) 인도네시아의 새로운 부통령으로 선출된 후 급등하며 두드러진 모습을 보였다.",
       "type": "news",
       "sources": [
         {
@@ -194,7 +242,7 @@
       ],
       "published_at": "2026-12-12 00:00",
       "sort_key": 1797033600.0,
-      "id": "4413812527721494705"
+      "id": "3899535874376251489"
     },
     {
       "category": "pol",
@@ -218,13 +266,13 @@
       ],
       "published_at": "2026-12-11 22:54",
       "sort_key": 1797029686.0,
-      "id": "5963125080544729232"
+      "id": "5835625140591438298"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "인도네시아, 암란 술라이만 농림부 장관을 신임 부통령으로 지명",
-      "summary": "당국이 프라보워 대통령의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데, 농림부 장관이 기브란을 대신하게 되었습니다.",
+      "title": "인도네시아, 암란 술라이만 농림부 장관을 신임 부통령으로 선출",
+      "summary": "당국이 프라보워 대통령의 정부를 약화시키려는 음모 혐의를 조사하는 가운데, 농림부 장관이 기브란을 대신하게 되었다.",
       "type": "news",
       "sources": [
         {
@@ -238,7 +286,7 @@
       ],
       "published_at": "2026-12-11 15:29",
       "sort_key": 1797002954.0,
-      "id": "8697344906669736322"
+      "id": "3506827045216491927"
     },
     {
       "category": "eco",
@@ -254,13 +302,13 @@
       ],
       "published_at": "2026-12-11 07:59",
       "sort_key": 1796975940.0,
-      "id": "2550221484846372324"
+      "id": "166739802940023648"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
       "title": "인도네시아, 주식시장 법 집행 강화 및 위반자에게 불법 이익 반환 명령, 규제 당국 발표",
-      "summary": "이 메커니즘은 이미 상장사 4곳의 주식 거래와 관련된 사안에 적용된 바 있다. 자세한 내용은 straitstimes.com에서 확인하세요.",
+      "summary": "이 메커니즘은 이미 상장사 4곳의 주식 거래와 관련된 사건에 적용된 바 있다. 자세한 내용은 straitstimes.com에서 확인하세요.",
       "type": "news",
       "sources": [
         {
@@ -270,13 +318,13 @@
       ],
       "published_at": "2026-12-10 08:58",
       "sort_key": 1796893080.0,
-      "id": "5217577109813946961"
+      "id": "8253168418799124926"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
       "title": "농장 문 밖으로: 2023년 인도네시아 식품 경제는 6,400만 개의 일자리를 뒷받침했습니다.",
-      "summary": "세계은행 그룹의 인도네시아 및 동티모르 담당 부문 책임자인 캐롤린 터크(Carolyn Turk)는 인도네시아가 발전할 수 있는 탄탄한 기반을 갖추고 있다고 말했습니다.",
+      "summary": "세계은행 그룹 인도네시아 및 동티모르 담당 부서 책임자인 캐롤린 터크(Carolyn Turk)는 인도네시아가 발전할 수 있는 탄탄한 기반을 갖추고 있다고 말했습니다.",
       "type": "news",
       "sources": [
         {
@@ -286,13 +334,13 @@
       ],
       "published_at": "2026-12-09 05:39",
       "sort_key": 1796794792.0,
-      "id": "5907273508080413437"
+      "id": "7338995153964228873"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
       "title": "인도네시아 시장 건물 붕괴로 2명 사망",
-      "summary": "인도네시아 동자바주에 있는 시장 건물의 일부가 무너지면서 콘크리트와 잔해가 바닥으로 떨어져 2명이 사망했습니다.",
+      "summary": "인도네시아 동자바주에 있는 시장 건물의 일부가 붕괴되어 콘크리트와 잔해가 바닥으로 떨어지면서 2명이 사망했습니다.",
       "type": "news",
       "sources": [
         {
@@ -306,13 +354,13 @@
       ],
       "published_at": "2026-12-06 22:13",
       "sort_key": 1796595216.0,
-      "id": "1737874373234210134"
+      "id": "8503588521595771421"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "에니, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
-      "summary": "이탈리아 에너지 대기업 에니(NYSE: E)가 인도네시아 연안에서 대규모 천연가스 매장지를 발견했다고 발표하면서, 동남아시아에서 성장 중인 가스 및 LNG 포트폴리오를 더욱 강화하게 되었다.",
+      "title": "Eni, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 발견",
+      "summary": "이탈리아 에너지 대기업 에니(Eni, NYSE: E)가 인도네시아 연안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아 가스 및 LNG 포트폴리오를 더욱 강화했다.",
       "type": "news",
       "sources": [
         {
@@ -322,13 +370,13 @@
       ],
       "published_at": "2026-12-02 14:59",
       "sort_key": 1796223540.0,
-      "id": "3214527968586838011"
+      "id": "2718772297192818627"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "인도네시아 재난: 폭우로 불법 금광이 침수되어 13명이 사망하고 13명이 여전히 매몰된 상태",
-      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며, 13명이 여전히 지하에 갇혀 있습니다.",
+      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며 13명이 여전히 지하에 갇혀 있습니다.",
       "type": "news",
       "sources": [
         {
@@ -338,13 +386,13 @@
       ],
       "published_at": "2026-11-26 08:20",
       "sort_key": 1795681200.0,
-      "id": "882443278614937707"
+      "id": "2403653158704440136"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 광산 참사: 범람한 강물로 100m 깊이의 갱도가 침수되어 광부 13명 사망",
-      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광이 침수되면서 사망자가 13명으로 늘어났으며, 12명 이상이 여전히 실종 상태이다...",
+      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되어 광부 13명 사망",
+      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광에서 발생한 홍수로 인한 사망자 수가 13명으로 증가했으며, 12명 이상이 여전히 실종 상태이다...",
       "type": "news",
       "sources": [
         {
@@ -354,7 +402,7 @@
       ],
       "published_at": "2026-11-26 03:03",
       "sort_key": 1795662180.0,
-      "id": "4811304337903455074"
+      "id": "20655363221259483"
     },
     {
       "category": "int",
@@ -370,13 +418,13 @@
       ],
       "published_at": "2026-11-24 06:45",
       "sort_key": 1795502700.0,
-      "id": "7116598276553550540"
+      "id": "6548013609193320868"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "인도네시아의 51Talk 학생이 COP31에서 기후 변화에 대해 연설하다",
-      "summary": "아타르(Athar)는 튀르키예 안탈리아에서 열린 유엔 기후변화 회의에서 기후변화에 대한 자신의 견해를 밝히며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
+      "summary": "아타르(Athar)는 튀르키예 안탈리아에서 열린 유엔 기후변화 회의에서 기후변화에 대한 자신의 견해를 공유했으며, 이 자리에는 6개국에서 온 청소년 참가자들이 함께해 글로벌 무대에 섰습니다.",
       "type": "news",
       "sources": [
         {
@@ -386,12 +434,12 @@
       ],
       "published_at": "2026-11-23 01:26",
       "sort_key": 1795397216.0,
-      "id": "3477959482511057083"
+      "id": "544177727605991805"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "EU와 인도네시아, 10년간의 협상 끝에 획기적인 자유무역협정 체결",
+      "title": "EU와 인도네시아, 10년에 걸친 협상 끝에 획기적인 자유무역협정 체결",
       "summary": "유럽연합(EU)과 인도네시아가 브뤼셀에서 획기적인 포괄적 경제 동반자 협정(CEPA)과 투자 보호 협정(IPA)에 공식 서명함으로써 거의 10년에 걸친...",
       "type": "news",
       "sources": [
@@ -402,7 +450,7 @@
       ],
       "published_at": "2026-11-21 17:57",
       "sort_key": 1795283820.0,
-      "id": "7608699450679029625"
+      "id": "8455303372581827295"
     }
   ],
   "categories": [
@@ -419,7 +467,7 @@
     {
       "id": "tek",
       "label": "테크·산업",
-      "count": 3
+      "count": 6
     },
     {
       "id": "car",
@@ -451,7 +499,11 @@
       "count": 2
     },
     {
-      "name": "The Korea Times",
+      "name": "Just Auto",
+      "count": 2
+    },
+    {
+      "name": "Asia News Network",
       "count": 1
     },
     {
@@ -459,11 +511,27 @@
       "count": 1
     },
     {
-      "name": "Jakarta Globe",
+      "name": "DHL",
       "count": 1
     },
     {
-      "name": "VOI.ID",
+      "name": "Indonesia Business Post",
+      "count": 1
+    },
+    {
+      "name": "INDiplomacy",
+      "count": 1
+    },
+    {
+      "name": "MLex",
+      "count": 1
+    },
+    {
+      "name": "GovInsider",
+      "count": 1
+    },
+    {
+      "name": "Jakarta Globe",
       "count": 1
     },
     {
@@ -471,23 +539,11 @@
       "count": 1
     },
     {
-      "name": "Just Auto",
-      "count": 1
-    },
-    {
       "name": "IDNFinancials",
       "count": 1
     },
     {
-      "name": "ANTARA News",
-      "count": 1
-    },
-    {
       "name": "Pluang",
-      "count": 1
-    },
-    {
-      "name": "TradingView",
       "count": 1
     },
     {
@@ -547,6 +603,6 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-15 07:55:00",
+  "last_updated": "2026-12-16 03:21:41",
   "errors": {}
 }
