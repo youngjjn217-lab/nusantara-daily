@@ -3,23 +3,7 @@
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "인도네시아에서 아찔한 순간: 기차가 도착하기 직전에 철로를 건너는 오토바이 운전자(동영상)",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Asianet Newsable",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRk1NOHQ2M3JuMXpQSFBwbGprWTM1Ymc0WTZ2ek45M2tBZ01ha1NpemNMQWdUQ0VrWWtJdnNXaTduYldnTV9wcGtfTVVSS21lQjNGTFNxampsSjNHeTVYcjJ1clZpRU9UYkJUSE02NjVJOUlkRkNCTm5xZHFVc19jaDN0OG1HRlBfSTF1Ti1hdEhBanY5SEFtMjc5X3BKNkxpOVFQOXNMRDAyX2p2c0QyS0FfeFJiQWZmQlBrOEZ1UkZDaGZrU2xITjkzQUh2NFZ3WTVBQndneWVuaElTT28xcl8ydUVUS05EaWxpLVI0eUJ3TGhX0gH6AUFVX3lxTFBxYUFrOHN3MVZpWDBJRVRET28yUGV4WjNqY2Y1VzU2c2VZemRoeXVYMml4UlBNNXhpdXl4WUNJdnpxNUp2VHQwMUFlSVRRS0dkdklZbHIwUGVUNHdnN0xzR2dUS2d4eDVmOGVLc1FESnZ1c21DSjdsSFFENS1Vb1FRRE1MQ3UwQ0FPQVhXajlkMDFPUUYwY3UwWmFxMG9oLTNDSVEtNVFHX1JfWU9GWkt0N29oNE93b2lwSXFwNFBZWVBvMHdKc0c1Y0Y3RmJLSTB6b1ZMbDBQYW1STG9aN3YzRUVPVG91ckhPak1fMkp6aEJpMktQYWZUSFE?oc=5"
-        }
-      ],
-      "published_at": "2026-12-17 15:12",
-      "sort_key": 1797520347.0,
-      "id": "1669375124538999260"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "인도네시아의 전기차 보급이 인프라를 앞지르면서 PLN은 충전 네트워크를 확대하라는 압박에 직면해 있습니다.",
+      "title": "인도네시아의 전기차 보급이 인프라 확충 속도를 앞지르면서 PLN이 충전 네트워크를 확대해야 하는 압박에 직면하다",
       "summary": "",
       "type": "news",
       "sources": [
@@ -28,9 +12,25 @@
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRkt3VWVIbXpFbDluTmdBTWJ2Q2F5ZFVCb25nT0xwVG5WLV9XV2ZVNl80Q0JqX0ZLSURWMFRDZnd3b3I3azg1cWNiZjlzY3V2V1FsSE9xTWpZZDQ1SWctS29RdDg1ZlU5OC0wWHJzX3FXdm45MWRtRUpuRy0xNU9DN3JMa0ZnWVJkQ3FJaVFPa2R4cExNM3BVcldrb25Ld0didWVER19WaVBGZU92cEFnb0R2MmFIOEoxOWtwYjdkTHRJTmczeHJHYTlSNG5pZWg0NmdmRXloYjF0aHdXbHVUZ1poNHR5THRta215RQ?oc=5"
         }
       ],
-      "published_at": "2026-12-17 10:09",
-      "sort_key": 1797502167.0,
-      "id": "3118420813797897817"
+      "published_at": "2026-12-17 16:07",
+      "sort_key": 1797523633.0,
+      "id": "6574708114314325673"
+    },
+    {
+      "category": "int",
+      "category_label": "국제",
+      "title": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/pr-newswire/plan-indonesia-and-asean-foundation-announce-launch-of-digital-you-initiative-to-reach-1-million-teens-caregivers-and-educators-with-free-digital-safety-education/2493272"
+        }
+      ],
+      "published_at": "2026-12-17 07:52",
+      "sort_key": 1797493947.0,
+      "id": "8801690509940264232"
     },
     {
       "category": "car",
@@ -46,12 +46,12 @@
       ],
       "published_at": "2026-12-17 07:25",
       "sort_key": 1797492321.0,
-      "id": "6590658760615873659"
+      "id": "1778084771157662151"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "인도네시아에서 전자상거래 비즈니스 기회 포착하기: 풀필먼트 파트너 선정 시 고려 사항",
+      "title": "인도네시아에서 전자상거래 활성화하기: 풀필먼트 파트너 선정 시 고려 사항",
       "summary": "",
       "type": "news",
       "sources": [
@@ -62,7 +62,7 @@
       ],
       "published_at": "2026-12-16 22:00",
       "sort_key": 1797458405.0,
-      "id": "7881927165797150254"
+      "id": "8651766911791961812"
     },
     {
       "category": "tek",
@@ -78,13 +78,13 @@
       ],
       "published_at": "2026-12-16 15:54",
       "sort_key": 1797436491.0,
-      "id": "7972054588376242579"
+      "id": "7770748690726500513"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
       "title": "인도네시아 중앙은행, 루피아 방어를 위해 금리 인상",
-      "summary": "인도네시아 중앙은행이 인플레이션이 목표치 내에 머무는 가운데 루피아 방어를 위해 다시 금리를 인상했습니다. 자세한 내용은 straitstimes.com에서 확인하세요.",
+      "summary": "인도네시아 중앙은행이 인플레이션이 목표치 이내로 유지되는 가운데 루피아를 방어하기 위해 다시 금리를 인상했습니다. 자세한 내용은 straitstimes.com에서 확인하세요.",
       "type": "news",
       "sources": [
         {
@@ -94,7 +94,7 @@
       ],
       "published_at": "2026-12-16 10:15",
       "sort_key": 1797416100.0,
-      "id": "2645587776749229701"
+      "id": "1708493259621262357"
     },
     {
       "category": "tek",
@@ -110,7 +110,7 @@
       ],
       "published_at": "2026-12-16 07:15",
       "sort_key": 1797405337.0,
-      "id": "3326464509164759613"
+      "id": "455481342684848914"
     },
     {
       "category": "int",
@@ -126,20 +126,16 @@
         {
           "name": "The Straits Times",
           "url": "https://www.straitstimes.com/world/europe/eu-and-indonesia-sign-trade-deal-after-10-years-of-negotiations"
-        },
-        {
-          "name": "CNA",
-          "url": "https://www.channelnewsasia.com/world/eu-indonesia-trade-deal-sign-ambitious-6571696"
         }
       ],
       "published_at": "2026-12-16 02:17",
       "sort_key": 1797387420.0,
-      "id": "7717681549692273546"
+      "id": "745220960402639899"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "인도네시아, G20에서 미국과 34억 달러 규모의 에너지·기술 거래 체결",
+      "title": "인도네시아, G20에서 미국과 34억 달러 규모의 에너지 및 기술 거래 체결",
       "summary": "",
       "type": "news",
       "sources": [
@@ -150,29 +146,13 @@
       ],
       "published_at": "2026-12-16 00:58",
       "sort_key": 1797382717.0,
-      "id": "5419746765826864108"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "인도네시아, 글로벌 공급망 심화를 위해 첨단 기술 및 수출 산업에 초점",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Indonesia Business Post",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLWpJa3RVTHBKY0dYaXJ0anlGalljZmRoeDNGWTg0TEtWOHJHRXRNZmhsVGgxaVhXU3hmNVIzODh0X2stOG9wTUY4YWdFNUZnaG5zdE85YUZYNnExN3FLLWZnRGNMWmUxTUpqeEpyUi14VGNaTm5lekxXQzRINGY1dFp1NktIYmxaNjN1bThKWjFuX2QtVm54ay00eGlYZEhzNnFfcjUxenpoNHBfdHJ0V1pzWkV6NlZwc2dLOXN0UXJnSDFMVTBwT050Vm5nMVJVR1hyT3ZUSDdCWkk?oc=5"
-        }
-      ],
-      "published_at": "2026-12-15 17:53",
-      "sort_key": 1797357227.0,
-      "id": "5242701863852120314"
+      "id": "1257462138174330348"
     },
     {
       "category": "int",
       "category_label": "국제",
       "title": "인도네시아의 페르시브 반둥, 매진된 아세안 클럽 챔피언십 JDT와의 경기에서 긍정적인 결과를 기대",
-      "summary": "페르시브 반둥은 목요일(12월 17일)에 2026/27 아세안 클럽 챔피언십 쇼피 컵 B조 선두 탈환을 위한 도전을 재개할 예정이다.",
+      "summary": "페르시브 반둥은 목요일(12월 17일)에 2026/27 아세안 클럽 챔피언십 쇼피 컵 B조 1위 탈환을 위한 도전을 재개할 예정이다.",
       "type": "news",
       "sources": [
         {
@@ -182,7 +162,7 @@
       ],
       "published_at": "2026-12-14 12:52",
       "sort_key": 1797252720.0,
-      "id": "2274811277899097741"
+      "id": "5507283254708712139"
     },
     {
       "category": "pol",
@@ -198,13 +178,13 @@
       ],
       "published_at": "2026-12-12 03:38",
       "sort_key": 1797046680.0,
-      "id": "2725729044956646150"
+      "id": "2870523966810480621"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "하지 이삼 관련 주식, 신임 부통령 지명 후 인도네시아의 부진한 시장을 웃도는 성과를 보임",
-      "summary": "자카르타: '하지 이삼'으로 더 잘 알려진 현지 거물 안디 시암수딘 아르샤드와 관련된 주식은 지난주 대부분의 기간 동안 거래 활동이 부진했던 하락장 속에서 두드러지게 상승했다. 이는 그의 친척인 암란 술라이만이 지난 11일(금) 인도네시아의 새로운 부통령으로 선출된 후 나타난 현상이다.",
+      "title": "하지 이삼(Haji Isam) 관련 주식, 신임 부통령 지명 후 인도네시아의 부진한 시장을 웃도는 성과를 보임",
+      "summary": "자카르타: '하지 이삼'으로 더 잘 알려진 현지 거물 안디 시암수딘 아르샤드와 관련된 주식은 지난주 대부분의 기간 동안 거래 활동이 부진했던 하락세의 시장에서 두드러지게 상승했다. 이는 그의 친척인 암란 술라이만이 지난 11일(금) 인도네시아의 새로운 부통령으로 선출된 후 나타난 현상이다.",
       "type": "news",
       "sources": [
         {
@@ -214,13 +194,13 @@
       ],
       "published_at": "2026-12-12 00:00",
       "sort_key": 1797033600.0,
-      "id": "7918371697727826604"
+      "id": "8888763307519135799"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
       "title": "인도네시아 의회, 당국이 음모 혐의를 수사하는 가운데 새 부통령 선출",
-      "summary": "자카르타, 12월 11일: 인도네시아 의회는 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하는 한편 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데 이뤄진 광범위한 재편의 일환이다....",
+      "summary": "자카르타, 12월 11일: 인도네시아 의회가 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하는 한편 당국이 그의 정부를 약화시키려는 음모 혐의를 수사하는 가운데 이루어진 광범위한 재편의 일환이다....",
       "type": "news",
       "sources": [
         {
@@ -238,13 +218,13 @@
       ],
       "published_at": "2026-12-11 22:54",
       "sort_key": 1797029686.0,
-      "id": "5577294984687507454"
+      "id": "171351933868482181"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "인도네시아, 암란 술라이만 농림부 장관을 신임 부통령으로 선출",
-      "summary": "당국이 프라보워 대통령의 정부를 약화시키려는 음모 혐의를 조사하는 가운데, 농림부 장관이 기브란을 대신하게 되었다.",
+      "title": "인도네시아, 암란 술라이만 농림부 장관을 신임 부통령으로 지명",
+      "summary": "당국이 프라보워 대통령의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데, 농림부 장관이 기브란을 대신하게 되었다.",
       "type": "news",
       "sources": [
         {
@@ -258,13 +238,13 @@
       ],
       "published_at": "2026-12-11 15:29",
       "sort_key": 1797002954.0,
-      "id": "2094048242346517133"
+      "id": "3266264745318612153"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
       "title": "인도네시아, 투명성, 감독 및 법 집행 강화를 통한 자본시장 개혁 강화",
-      "summary": "/PRNewswire/ -- 2026년 초, 인도네시아 금융감독원(OJK)은 자율규제기구(SRO)와 함께 행동 계획을 발표했습니다...",
+      "summary": "/PRNewswire/ -- 2026년 초, 인도네시아 금융감독원(OJK)은 자율규제기구(SRO)와 함께 실행 계획을 발표했습니다...",
       "type": "news",
       "sources": [
         {
@@ -274,7 +254,7 @@
       ],
       "published_at": "2026-12-11 07:59",
       "sort_key": 1796975940.0,
-      "id": "5655838470135062923"
+      "id": "1907946513235386718"
     },
     {
       "category": "eco",
@@ -290,13 +270,13 @@
       ],
       "published_at": "2026-12-10 08:58",
       "sort_key": 1796893080.0,
-      "id": "3248066829581741133"
+      "id": "6526860835100636597"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "농장 문 밖으로: 2023년 인도네시아 식품 경제가 6,400만 개의 일자리를 뒷받침했습니다.",
-      "summary": "세계은행 그룹 인도네시아 및 동티모르 담당 부문 책임자인 캐롤린 터크(Carolyn Turk)는 인도네시아가 발전할 수 있는 탄탄한 기반을 갖추고 있다고 말했습니다.",
+      "title": "농장 문 밖으로: 2023년 인도네시아 식품 경제는 6,400만 개의 일자리를 창출했습니다.",
+      "summary": "세계은행 그룹의 인도네시아 및 동티모르 담당 부서 책임자인 캐롤린 터크(Carolyn Turk)는 인도네시아가 발전할 수 있는 탄탄한 기반을 갖추고 있다고 말했습니다.",
       "type": "news",
       "sources": [
         {
@@ -306,7 +286,7 @@
       ],
       "published_at": "2026-12-09 05:39",
       "sort_key": 1796794792.0,
-      "id": "6876933334821971192"
+      "id": "4680531819808068707"
     },
     {
       "category": "eco",
@@ -322,13 +302,13 @@
       ],
       "published_at": "2026-12-06 22:13",
       "sort_key": 1796595216.0,
-      "id": "1486001890415805347"
+      "id": "212122538171621278"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "Eni, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
-      "summary": "이탈리아 에너지 대기업 에니(Eni, NYSE: E)가 인도네시아 연안에서 대규모 천연가스전을 발견했다고 발표하며, 동남아시아 가스 및 LNG 포트폴리오를 더욱 강화했다.",
+      "title": "에니, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
+      "summary": "이탈리아 에너지 대기업 에니(NYSE: E)가 인도네시아 연안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아에서 확대 중인 가스 및 LNG 포트폴리오를 강화했다.",
       "type": "news",
       "sources": [
         {
@@ -338,13 +318,13 @@
       ],
       "published_at": "2026-12-02 14:59",
       "sort_key": 1796223540.0,
-      "id": "4354325818218697581"
+      "id": "8598293797785626430"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 참사: 폭우로 불법 금광이 침수되어 13명이 사망하고 13명이 여전히 매몰된 상태",
-      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며, 13명이 여전히 지하에 갇혀 있습니다.",
+      "title": "인도네시아 재난: 폭우로 불법 금광이 침수되어 13명 사망, 13명 여전히 매몰 상태",
+      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며 13명이 여전히 지하에 갇혀 있습니다.",
       "type": "news",
       "sources": [
         {
@@ -354,13 +334,13 @@
       ],
       "published_at": "2026-11-26 08:20",
       "sort_key": 1795681200.0,
-      "id": "8375272182474404289"
+      "id": "2612813617474788950"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되어 광부 13명 사망",
-      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광에서 발생한 홍수로 인한 사망자 수가 13명으로 증가했으며, 12명 이상이 여전히 실종 상태이다...",
+      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되어 광부 13명이 사망",
+      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광이 침수되면서 사망자 수가 13명으로 늘어났으며, 12명 이상이 여전히 실종 상태이다...",
       "type": "news",
       "sources": [
         {
@@ -370,7 +350,7 @@
       ],
       "published_at": "2026-11-26 03:03",
       "sort_key": 1795662180.0,
-      "id": "5821014961598138075"
+      "id": "8735767107025603216"
     },
     {
       "category": "int",
@@ -386,13 +366,13 @@
       ],
       "published_at": "2026-11-24 06:45",
       "sort_key": 1795502700.0,
-      "id": "6042681233780264268"
+      "id": "7801200058325295341"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "인도네시아의 51Talk 학생이 COP31에서 기후 변화에 대해 연설하다",
-      "summary": "아타르(Athar)는 터키 안탈야에서 열린 유엔 기후변화 회의에서 기후변화에 대한 자신의 견해를 밝히며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
+      "summary": "아타르(Athar)는 튀르키예 안탈리아에서 열린 유엔 기후변화 회의에서 기후변화에 대한 자신의 견해를 발표하며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
       "type": "news",
       "sources": [
         {
@@ -402,7 +382,7 @@
       ],
       "published_at": "2026-11-23 01:26",
       "sort_key": 1795397216.0,
-      "id": "2061978096624308193"
+      "id": "1803854053977631157"
     },
     {
       "category": "int",
@@ -418,7 +398,7 @@
       ],
       "published_at": "2026-11-21 17:57",
       "sort_key": 1795283820.0,
-      "id": "8115999149817863424"
+      "id": "2966311335543943064"
     }
   ],
   "categories": [
@@ -435,17 +415,17 @@
     {
       "id": "tek",
       "label": "테크·산업",
-      "count": 5
+      "count": 4
     },
     {
       "id": "car",
       "label": "자동차",
-      "count": 3
+      "count": 2
     },
     {
       "id": "int",
       "label": "국제",
-      "count": 4
+      "count": 5
     },
     {
       "id": "liv",
@@ -463,15 +443,11 @@
       "count": 3
     },
     {
+      "name": "The Manila Times",
+      "count": 2
+    },
+    {
       "name": "Indonesia Business Post",
-      "count": 2
-    },
-    {
-      "name": "CNA",
-      "count": 2
-    },
-    {
-      "name": "Asianet Newsable",
       "count": 1
     },
     {
@@ -515,6 +491,10 @@
       "count": 1
     },
     {
+      "name": "CNA",
+      "count": 1
+    },
+    {
       "name": "PR Newswire UK",
       "count": 1
     },
@@ -543,14 +523,10 @@
       "count": 1
     },
     {
-      "name": "The Manila Times",
-      "count": 1
-    },
-    {
       "name": "The News International",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-17 15:50:38",
+  "last_updated": "2026-12-17 20:11:07",
   "errors": {}
 }
