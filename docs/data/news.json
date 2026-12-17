@@ -1,26 +1,26 @@
 {
   "items": [
     {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "인도네시아, 한국, 반도체 및 디지털 경제 협력 강화 모색",
+      "category": "car",
+      "category_label": "자동차",
+      "title": "서자바 청소년들이 야마하 공장에서 오토바이 생산 과정을 배우다",
       "summary": "",
       "type": "news",
       "sources": [
         {
-          "name": "ET CIO SEA",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbUFyQUlCT3V5ODNVemptU2ZSQkdTOFZwVGw5MXJZdlgzMHVLR3h1VW44Qnd1X05QNE1HZmRhQ3dCb0FaT09rbXNQOUNqdzQ5UDkwWVdxdS1Bblpic3Z5WExaNXNfOXFSU19od3A1dDNmTzJzSlB5eDNQdTVFZGItNnA3cWUwWGNRNnJLRXhpN3VwR3dPeDF1SExGaFVfdjh4SUJXWGduXzNIQlFUN3R0bHVTY3VtZGJRdEZ0QllxNEZDcU05dFN5YVgtbXl1eWZNUE16a0l3?oc=5"
+          "name": "VOI.ID",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9zd0hNdmZiNVBQbmd1TFZSeUwtcG96Y205Vi1FdTk3d0NFUk80UW04THM3cXNFSjBFS1Q0WGtPeWJaRWRI?oc=5"
         }
       ],
-      "published_at": "2026-12-16 15:54",
-      "sort_key": 1797436491.0,
-      "id": "5823278709909152046"
+      "published_at": "2026-12-17 07:25",
+      "sort_key": 1797492321.0,
+      "id": "2246768893124812562"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
       "title": "인도네시아 중앙은행, 루피아 방어를 위해 금리 인상",
-      "summary": "인도네시아 중앙은행이 인플레이션이 목표치 내에 머무는 가운데 루피아를 방어하기 위해 다시 금리를 인상했습니다. 자세한 내용은 straitstimes.com에서 확인하세요.",
+      "summary": "인도네시아 중앙은행이 인플레이션이 목표치 이내로 유지되는 가운데 루피아 방어를 위해 다시 금리를 인상했습니다. 자세한 내용은 straitstimes.com에서 확인하세요.",
       "type": "news",
       "sources": [
         {
@@ -30,13 +30,13 @@
       ],
       "published_at": "2026-12-16 10:15",
       "sort_key": 1797416100.0,
-      "id": "8637588253152675492"
+      "id": "5164602559140729543"
     },
     {
       "category": "int",
       "category_label": "국제",
       "title": "인도네시아, 관세 인상 방지를 위해 미국과의 무역 협정 개정",
-      "summary": "인도네시아는 별도의 미국 무역 조사에서 부과될 가능성이 있는 추가 관세로부터 수출을 보호하기 위해 미국과의 무역 협정을 수정했다.",
+      "summary": "인도네시아는 별도의 미국 무역 조사에 따른 추가 관세 부과 위협으로부터 수출을 보호하기 위해 미국과의 무역 협정을 개정했다.",
       "type": "news",
       "sources": [
         {
@@ -54,87 +54,7 @@
       ],
       "published_at": "2026-12-16 02:17",
       "sort_key": 1797387420.0,
-      "id": "2299217434181217590"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "인도네시아, G20에서 미국과 34억 달러 규모의 에너지 및 기술 거래 체결",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Asia News Network",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTFdQM2VDLWkzeHdSU0I4c1NYZ3NqdE1KOUt1aFNSUEFjWkRldmwxS2dFZ2JvQVpodG91ejBtdlYzcVc1QXhIbnkzUElfS25tOGllVkZlM3pOQUNWVVNZU0pTSndqVjg4OUdGY3R5OEpDS3dwRFkweDFkWVpnd3ZoYXpDejRfclk?oc=5"
-        }
-      ],
-      "published_at": "2026-12-16 00:58",
-      "sort_key": 1797382717.0,
-      "id": "4850022215336598755"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "인도네시아, 글로벌 공급망 심화를 위해 첨단 기술 및 수출 산업에 초점",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Indonesia Business Post",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLWpJa3RVTHBKY0dYaXJ0anlGalljZmRoeDNGWTg0TEtWOHJHRXRNZmhsVGgxaVhXU3hmNVIzODh0X2stOG9wTUY4YWdFNUZnaG5zdE85YUZYNnExN3FLLWZnRGNMWmUxTUpqeEpyUi14VGNaTm5lekxXQzRINGY1dFp1NktIYmxaNjN1bThKWjFuX2QtVm54ay00eGlYZEhzNnFfcjUxenpoNHBfdHJ0V1pzWkV6NlZwc2dLOXN0UXJnSDFMVTBwT050Vm5nMVJVR1hyT3ZUSDdCWkk?oc=5"
-        }
-      ],
-      "published_at": "2026-12-15 17:53",
-      "sort_key": 1797357227.0,
-      "id": "5410479489451733511"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "11월 인도네시아 자동차 판매량 10% 증가",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Just Auto",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRV9wTHE2dmdCWXJIU05iZnN4ZUVGb0ppRzNKU3E3ZGlzN1E5bU84UzdVSlZnRzdEZFhRUDVXazI0Y1JvaUg4b3RjZjh1WFpDSWJpNWY4TDAxU1lPM1o1eThaV0hnMGdYelpGX0Zsb0JGZzRhVWFwUDNRNDY2MVpmVl9n?oc=5"
-        }
-      ],
-      "published_at": "2026-12-15 10:13",
-      "sort_key": 1797329601.0,
-      "id": "7500199681486288159"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "아세안과 중국, 자카르타 자동차 대화에서 3가지 친환경 차량 공동 성과물 발표",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "INDiplomacy",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcnRDREI0a21yMDNHaEo3RGhBNjdzUHkyYkZ0SXNsRHRRc01KTWlhejl0ZVlQWXBEWkJ3V1NrWk4teE05a0dMSFhPWU1vcVRQVHlzcFQwNEF1elozelRvUGxyS0JKVzJlR3RNOHdnaVdNaXRFbGdQVTZDRndhWVpTc3k3Rkh0N2RBQWNESEZTZTR1RVRGd2JOcHYyYUNGM0VNWVFueFloUnMyLVhSaVBrMWUtX2REOVVPT011TTdzVXp4VUNzMzU4dHE1VQ?oc=5"
-        }
-      ],
-      "published_at": "2026-12-15 08:32",
-      "sort_key": 1797323574.0,
-      "id": "5007297657830304815"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "인도네시아, 미국 에너지·기술 협력 증진을 위한 규제 장벽 해소 목표 설정",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "MLex",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMW9NNlZyUUNkT2hST0dKOHAzb296eVoxVnp0b2RRTXI2b3Z2LUs4WVZYR2NHZ3VZcHN5RHg1ZVhaMGkwSV9GWllacWZlc3ZSd29kZldpRTZXSmIxOXMwR2V5TVA2dHM4WEc5LV94SFZjLXlvVXpBMy0yay1SSE5jalFTWnd5SkZFc05pSWxmRkZCc2xDNXd0bnV4T0VNT1FLaXdhM0ttWVJhT3pUNHEwa21QWUJYblZENHRJbUY0WmdkeVhROUVTc0tn0gFaQVVfeXFMUDRiTk1qU0NoOVpyZi0zME9tWWNZNEpjR0NMZmJfV2tWck41OF9NZDlXaUNzR2VEa3FFTGpwa1l5VU8zNHdDOWhDRlg0QTU2eTlsMTlVYllLaU9n?oc=5"
-        }
-      ],
-      "published_at": "2026-12-15 02:51",
-      "sort_key": 1797303095.0,
-      "id": "1943252628951916793"
+      "id": "6098241299630699435"
     },
     {
       "category": "int",
@@ -150,7 +70,7 @@
       ],
       "published_at": "2026-12-14 12:52",
       "sort_key": 1797252720.0,
-      "id": "3459690723669770828"
+      "id": "5333078870785858528"
     },
     {
       "category": "pol",
@@ -166,13 +86,13 @@
       ],
       "published_at": "2026-12-12 03:38",
       "sort_key": 1797046680.0,
-      "id": "9032757135667648834"
+      "id": "2130150117400264815"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "하지 이삼 관련 주식, 신임 부통령 지명 후 인도네시아의 부진한 시장을 웃도는 성과를 보임",
-      "summary": "자카르타: '하지 이삼'으로 더 잘 알려진 현지 거물 안디 시암수딘 아르샤드와 관련된 주식은 지난주 대부분의 기간 동안 거래 활동이 저조했던 하락장 속에서도 그의 친척인 암란 술라이만이 지난 11일(금) 인도네시아의 새로운 부통령으로 선출된 후 급등하며 두드러진 모습을 보였다.",
+      "title": "하지 이삼(Haji Isam) 관련 주식, 신임 부통령 지명 후 인도네시아의 부진한 시장을 웃도는 성과를 보임",
+      "summary": "자카르타: '하지 이삼'으로 더 잘 알려진 현지 거물 안디 시암수딘 아르샤드와 관련된 주식은 지난주 대부분의 기간 동안 거래 활동이 저조했던 하락장 속에서도 두드러진 상승세를 보이며, 그의 친척인 암란 술라이만이 지난 11일(금) 인도네시아의 새로운 부통령으로 선출된 후 급등했다.",
       "type": "news",
       "sources": [
         {
@@ -182,13 +102,13 @@
       ],
       "published_at": "2026-12-12 00:00",
       "sort_key": 1797033600.0,
-      "id": "1978268940606459427"
+      "id": "904480124162704821"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
       "title": "인도네시아 의회, 당국이 음모 혐의를 수사하는 가운데 새 부통령 선출",
-      "summary": "자카르타, 12월 11일: 인도네시아 의회가 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하려는 가운데 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 상황에서 이루어진 광범위한 재편의 일환이다....",
+      "summary": "자카르타, 12월 11일: 인도네시아 의회가 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하려는 가운데 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데 이뤄진 광범위한 재편의 일환이다....",
       "type": "news",
       "sources": [
         {
@@ -206,12 +126,12 @@
       ],
       "published_at": "2026-12-11 22:54",
       "sort_key": 1797029686.0,
-      "id": "6140321431578630870"
+      "id": "7718133315726252416"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "인도네시아, 암란 술라이만 농림부 장관을 신임 부통령으로 선출",
+      "title": "인도네시아, 암란 술라이만 농림부 장관을 신임 부통령으로 지명",
       "summary": "당국이 프라보워 대통령의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데, 농림부 장관이 기브란을 대신하게 되었다.",
       "type": "news",
       "sources": [
@@ -226,13 +146,13 @@
       ],
       "published_at": "2026-12-11 15:29",
       "sort_key": 1797002954.0,
-      "id": "4701835755099908429"
+      "id": "2421765258203451871"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
       "title": "인도네시아, 투명성, 감독 및 법 집행 강화를 통한 자본시장 개혁 강화",
-      "summary": "/PRNewswire/ -- 2026년 초, 인도네시아 금융감독원(OJK)은 자율규제기구(SRO)와 함께 실행 계획을 발표했다...",
+      "summary": "/PRNewswire/ -- 2026년 초, 인도네시아 금융감독원(OJK)은 자율규제기구(SRO)와 함께 행동 계획을 발표했습니다...",
       "type": "news",
       "sources": [
         {
@@ -242,12 +162,12 @@
       ],
       "published_at": "2026-12-11 07:59",
       "sort_key": 1796975940.0,
-      "id": "3209856085085048724"
+      "id": "1882013477261638121"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "인도네시아, 주식시장 법 집행 강화 및 위반자에게 불법 이득 반환 명령, 규제 당국 발표",
+      "title": "인도네시아, 주식시장 법 집행 강화 및 위반자에게 불법 이익 반환 명령, 규제 당국 발표",
       "summary": "이 메커니즘은 이미 상장사 4곳의 주식 거래와 관련된 사건에 적용된 바 있다. 자세한 내용은 straitstimes.com에서 확인하세요.",
       "type": "news",
       "sources": [
@@ -258,13 +178,13 @@
       ],
       "published_at": "2026-12-10 08:58",
       "sort_key": 1796893080.0,
-      "id": "9209092595462339841"
+      "id": "8829722927662626715"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "농장 문 밖으로: 2023년 인도네시아 식품 경제는 6,400만 개의 일자리를 뒷받침했습니다.",
-      "summary": "세계은행 그룹 인도네시아 및 동티모르 담당 부문 책임자인 캐롤린 터크(Carolyn Turk)는 인도네시아가 발전할 수 있는 탄탄한 기반을 갖추고 있다고 말했습니다.",
+      "title": "농장 문 밖으로: 2023년 인도네시아의 식량 경제는 6,400만 개의 일자리를 뒷받침했습니다.",
+      "summary": "세계은행 그룹 인도네시아 및 동티모르 담당 부서 책임자인 캐롤린 터크(Carolyn Turk)는 인도네시아가 발전할 수 있는 탄탄한 기반을 갖추고 있다고 말했습니다.",
       "type": "news",
       "sources": [
         {
@@ -274,7 +194,7 @@
       ],
       "published_at": "2026-12-09 05:39",
       "sort_key": 1796794792.0,
-      "id": "2207448345020164909"
+      "id": "4383790258470077016"
     },
     {
       "category": "eco",
@@ -290,13 +210,13 @@
       ],
       "published_at": "2026-12-06 22:13",
       "sort_key": 1796595216.0,
-      "id": "3904148651638683521"
+      "id": "912171983003308728"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "에니, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
-      "summary": "이탈리아 에너지 대기업 에니(NYSE: E)가 인도네시아 연안에서 대규모 천연가스전을 발견했다고 발표하며, 동남아시아에서 성장 중인 가스 및 LNG 포트폴리오를 강화했다.",
+      "summary": "이탈리아 에너지 대기업 에니(Eni, NYSE: E)가 인도네시아 해안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아에서 확대 중인 가스 및 LNG 포트폴리오를 강화했다.",
       "type": "news",
       "sources": [
         {
@@ -306,13 +226,13 @@
       ],
       "published_at": "2026-12-02 14:59",
       "sort_key": 1796223540.0,
-      "id": "3743542308653666417"
+      "id": "4153232919161435934"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "인도네시아 재난: 폭우로 불법 금광이 침수되어 13명이 사망하고 13명이 여전히 매몰된 상태",
-      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며, 13명이 여전히 지하에 갇혀 있습니다.",
+      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며 13명이 여전히 지하에 갇혀 있습니다.",
       "type": "news",
       "sources": [
         {
@@ -322,13 +242,13 @@
       ],
       "published_at": "2026-11-26 08:20",
       "sort_key": 1795681200.0,
-      "id": "1390690816503665979"
+      "id": "2608647378041713295"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되어 광부 13명 사망",
-      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광이 침수되면서 사망자가 13명으로 늘어났으며, 12명 이상이 여전히 실종된 상태이다...",
+      "title": "인도네시아 광산 사고: 범람한 강물로 인해 100m 깊이의 갱도가 침수되고 광부 13명이 사망함",
+      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광에서 발생한 홍수로 인한 사망자 수가 13명으로 늘어났으며, 12명 이상이 여전히 실종 상태이다...",
       "type": "news",
       "sources": [
         {
@@ -338,12 +258,12 @@
       ],
       "published_at": "2026-11-26 03:03",
       "sort_key": 1795662180.0,
-      "id": "3380978834630309610"
+      "id": "1702252120686727360"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상",
+      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상의 영예를 안았습니다.",
       "summary": "코팅강을 사용한 태국과 인도네시아의 혁신적인 디자인을 선보이는 Steel Architectural Awards ASEAN 2026 수상작을 만나보세요.",
       "type": "news",
       "sources": [
@@ -354,7 +274,7 @@
       ],
       "published_at": "2026-11-24 06:45",
       "sort_key": 1795502700.0,
-      "id": "4833393827364403165"
+      "id": "5105531407130495408"
     },
     {
       "category": "liv",
@@ -370,12 +290,12 @@
       ],
       "published_at": "2026-11-23 01:26",
       "sort_key": 1795397216.0,
-      "id": "1530329423920226033"
+      "id": "1763336397328635053"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "EU와 인도네시아, 10년에 걸친 협상 끝에 획기적인 자유무역협정 체결",
+      "title": "EU와 인도네시아, 10년간의 협상 끝에 획기적인 자유무역협정 체결",
       "summary": "유럽연합(EU)과 인도네시아가 브뤼셀에서 획기적인 포괄적 경제 동반자 협정(CEPA)과 투자 보호 협정(IPA)에 공식 서명함으로써 거의 10년에 걸친...",
       "type": "news",
       "sources": [
@@ -386,7 +306,7 @@
       ],
       "published_at": "2026-11-21 17:57",
       "sort_key": 1795283820.0,
-      "id": "7531366239714763276"
+      "id": "6095430293898929414"
     }
   ],
   "categories": [
@@ -403,12 +323,12 @@
     {
       "id": "tek",
       "label": "테크·산업",
-      "count": 4
+      "count": 0
     },
     {
       "id": "car",
       "label": "자동차",
-      "count": 2
+      "count": 1
     },
     {
       "id": "int",
@@ -435,31 +355,11 @@
       "count": 2
     },
     {
-      "name": "ET CIO SEA",
+      "name": "VOI.ID",
       "count": 1
     },
     {
       "name": "Bloomberg Tax News",
-      "count": 1
-    },
-    {
-      "name": "Asia News Network",
-      "count": 1
-    },
-    {
-      "name": "Indonesia Business Post",
-      "count": 1
-    },
-    {
-      "name": "Just Auto",
-      "count": 1
-    },
-    {
-      "name": "INDiplomacy",
-      "count": 1
-    },
-    {
-      "name": "MLex",
       "count": 1
     },
     {
@@ -515,6 +415,8 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-17 02:45:31",
-  "errors": {}
+  "last_updated": "2026-12-17 09:05:03",
+  "errors": {
+    "tek": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Indonesia+%28technology+OR+startup+OR+fintech+OR+e-commerce+OR+manufacturing%29+when%3A2d&hl=en-ID&gl=ID&ceid=ID%3Aen"
+  }
 }
