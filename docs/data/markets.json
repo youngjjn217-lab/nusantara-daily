@@ -3,32 +3,32 @@
     {
       "id": "usdidr",
       "label": "USD/IDR",
-      "value": 18324.0,
-      "change": -0.41791645513270465,
+      "value": 18413.0,
+      "change": 0.07609109190716887,
       "decimals": 0
     },
     {
       "id": "idrkrw",
       "label": "1,000 IDR→KRW",
-      "value": 73.11613344776659,
-      "change": 0.3365431782071653,
+      "value": 72.97181365789456,
+      "change": -0.782704113394386,
       "decimals": 2
     },
     {
       "id": "ihsg",
       "label": "IHSG",
-      "value": 5076.0048828125,
-      "change": -0.8690171158190447,
+      "value": 5165.02294921875,
+      "change": 2.0497220443619573,
       "decimals": 2
     },
     {
       "id": "kospi",
       "label": "KOSPI",
-      "value": 5039.68994140625,
-      "change": 0.5918096883971853,
+      "value": 5167.7099609375,
+      "change": 0.27261798918699315,
       "decimals": 2
     }
   ],
-  "last_updated": "2026-12-17 23:55:41",
+  "last_updated": "2026-12-18 04:32:30",
   "error": null
 }
