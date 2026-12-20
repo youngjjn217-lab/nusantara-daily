@@ -3,7 +3,7 @@
     {
       "category": "tek",
       "category_label": "테크·산업",
-      "title": "TVS 모터, 5천만 달러 투자로 인도네시아 생산 능력 2배 확대해 글로벌 수출 확대",
+      "title": "TVS Motor, 글로벌 수출 확대를 위해 5천만 달러 투자로 인도네시아 생산 능력 2배로 확대",
       "summary": "",
       "type": "news",
       "sources": [
@@ -14,7 +14,7 @@
       ],
       "published_at": "2026-12-19 20:59",
       "sort_key": 1797713942.0,
-      "id": "1992146824253791349"
+      "id": "6670888341720713773"
     },
     {
       "category": "tek",
@@ -30,12 +30,12 @@
       ],
       "published_at": "2026-12-19 13:16",
       "sort_key": 1797686199.0,
-      "id": "5746224354210850919"
+      "id": "7450812948054623563"
     },
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "인도네시아, 4,686만 달러 규모의 전기 오토바이 조달 스캔들과 관련해 5명 지목",
+      "title": "인도네시아, 4,686만 달러 규모의 전기 오토바이 조달 스캔들과 관련해 5명 지명",
       "summary": "",
       "type": "news",
       "sources": [
@@ -46,13 +46,13 @@
       ],
       "published_at": "2026-12-18 12:30",
       "sort_key": 1797597049.0,
-      "id": "5293666190909999534"
+      "id": "532639823568467561"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "인도네시아의 페르시브 반둥이 아세안 클럽 챔피언십 B조 선두인 JDT와 승점을 나눠 가졌다.",
-      "summary": "매진된 경기에서 인도네시아 팀은 말레이시아의 선두 팀이 대회에서 첫 승점을 잃도록 만들었습니다.",
+      "title": "인도네시아의 페르시브 반둥이 아세안 클럽 챔피언십 B조 선두인 JDT와 승점을 나눠 가졌습니다.",
+      "summary": "매진된 경기에서 인도네시아 팀은 말레이시아의 선두 팀이 대회에서 첫 승점을 놓치도록 만들었습니다.",
       "type": "news",
       "sources": [
         {
@@ -62,12 +62,12 @@
       ],
       "published_at": "2026-12-18 11:09",
       "sort_key": 1797592140.0,
-      "id": "8863634377723617353"
+      "id": "7241846043163852508"
     },
     {
       "category": "car",
       "category_label": "자동차",
-      "title": "Ashok Leyland, 차량 유통을 위해 인도네시아에 100% 자회사 설립",
+      "title": "Ashok Leyland, 인도네시아에 차량 유통을 위한 100% 자회사 설립",
       "summary": "",
       "type": "news",
       "sources": [
@@ -78,7 +78,7 @@
       ],
       "published_at": "2026-12-18 10:20",
       "sort_key": 1797589211.0,
-      "id": "1971800646717662052"
+      "id": "8197952193642022082"
     },
     {
       "category": "tek",
@@ -94,7 +94,7 @@
       ],
       "published_at": "2026-12-18 06:06",
       "sort_key": 1797573960.0,
-      "id": "4842252301854487976"
+      "id": "6659716879023208788"
     },
     {
       "category": "car",
@@ -110,7 +110,7 @@
       ],
       "published_at": "2026-12-18 05:49",
       "sort_key": 1797572946.0,
-      "id": "2919931811834069722"
+      "id": "2869446442680484748"
     },
     {
       "category": "tek",
@@ -126,7 +126,7 @@
       ],
       "published_at": "2026-12-18 04:13",
       "sort_key": 1797567236.0,
-      "id": "1831373778461114664"
+      "id": "6112850765625958814"
     },
     {
       "category": "tek",
@@ -142,23 +142,7 @@
       ],
       "published_at": "2026-12-18 03:00",
       "sort_key": 1797562800.0,
-      "id": "1512795298660506511"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/charoen-pokphand-indonesia-cpi-famsun-140-tph-large-scale-poultry-feed-project-completed-empowering-eastern-indonesia-market/2494067"
-        }
-      ],
-      "published_at": "2026-12-18 01:26",
-      "sort_key": 1797557201.0,
-      "id": "7322975936272208213"
+      "id": "5495149193199904675"
     },
     {
       "category": "int",
@@ -174,23 +158,7 @@
       ],
       "published_at": "2026-12-17 07:52",
       "sort_key": 1797493947.0,
-      "id": "5747344255938970982"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "인도네시아 중앙은행, 루피아 방어를 위해 금리 인상",
-      "summary": "인도네시아 중앙은행이 인플레이션이 목표치 내에 머무는 가운데 루피아를 방어하기 위해 다시 금리를 인상했습니다. 자세한 내용은 straitstimes.com에서 확인하세요.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Straits Times",
-          "url": "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah"
-        }
-      ],
-      "published_at": "2026-12-16 10:15",
-      "sort_key": 1797416100.0,
-      "id": "5021216879719771958"
+      "id": "3542230778708345293"
     },
     {
       "category": "int",
@@ -206,7 +174,7 @@
       ],
       "published_at": "2026-12-16 02:17",
       "sort_key": 1797387420.0,
-      "id": "7683628346594113458"
+      "id": "462232073612199970"
     },
     {
       "category": "pol",
@@ -222,29 +190,13 @@
       ],
       "published_at": "2026-12-12 03:38",
       "sort_key": 1797046680.0,
-      "id": "5407978759154135110"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "하지 이삼(Haji Isam) 관련 주식, 인도네시아 신임 부통령 지명 후 부진한 시장을 웃도는 성과 기록",
-      "summary": "자카르타: '하지 이삼'으로 더 잘 알려진 현지 거물 안디 시얌수딘 아르샤드와 관련된 주식은 지난주 대부분의 기간 동안 거래 활동이 저조했던 하락세의 시장에서 두드러지게 상승했다. 이는 그의 친척인 암란 술라이만이 지난 11일(금) 인도네시아의 새로운 부통령으로 선출된 후 나타난 현상이다.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Star",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/14/haji-isam-related-stocks-outperform-sluggish-market-in-indonesia-after-new-vp-pick"
-        }
-      ],
-      "published_at": "2026-12-12 00:00",
-      "sort_key": 1797033600.0,
-      "id": "8512821218921658122"
+      "id": "402407348327057305"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
       "title": "인도네시아 의회, 당국이 음모 혐의를 수사하는 가운데 신임 부통령 선출",
-      "summary": "자카르타, 12월 11일: 인도네시아 의회는 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하는 한편 당국이 그의 정부를 약화시키려는 음모 혐의를 수사하는 가운데 이루어진 광범위한 재편의 일환이다....",
+      "summary": "자카르타, 12월 11일: 인도네시아 의회가 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하는 한편 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데 이뤄진 광범위한 권력 재편의 일환이다....",
       "type": "news",
       "sources": [
         {
@@ -262,13 +214,13 @@
       ],
       "published_at": "2026-12-11 22:54",
       "sort_key": 1797029686.0,
-      "id": "1140756727797895582"
+      "id": "586732973008505326"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
       "title": "인도네시아, 암란 술라이만 농림부 장관을 신임 부통령으로 지명",
-      "summary": "당국이 프라보워 대통령의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데, 농림부 장관이 기브란을 대신하게 되었습니다.",
+      "summary": "당국이 프라보워 대통령의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데, 농림부 장관이 기브란을 대신하게 되었다.",
       "type": "news",
       "sources": [
         {
@@ -282,61 +234,53 @@
       ],
       "published_at": "2026-12-11 15:29",
       "sort_key": 1797002954.0,
-      "id": "7644269476746778666"
+      "id": "9099333335612781444"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "인도네시아, 투명성, 감독 및 법 집행 강화를 통한 자본시장 개혁 강화",
-      "summary": "/PRNewswire/ -- 2026년 초, 인도네시아 금융감독원(OJK)은 자율규제기구(SRO)와 함께 실행 계획을 발표했습니다...",
+      "title": "인도네시아 시장 건물 붕괴로 2명 사망",
+      "summary": "인도네시아 동자바주에 있는 시장 건물의 일부가 붕괴되어 콘크리트와 잔해가 바닥으로 떨어지면서 2명이 사망했습니다.",
       "type": "news",
       "sources": [
         {
-          "name": "PR Newswire UK",
-          "url": "https://www.prnewswire.co.uk/news-releases/indonesia-strengthens-capital-market-reform-through-enhanced-transparency-supervision-and-law-enforcement-302964342.html"
-        }
-      ],
-      "published_at": "2026-12-11 07:59",
-      "sort_key": 1796975940.0,
-      "id": "7649355900686717088"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "인도네시아, 증권시장 법 집행 강화 및 위반자에게 불법 이득 반환 명령, 규제 당국 발표",
-      "summary": "이 메커니즘은 이미 상장사 4곳의 주식 거래와 관련된 사건에 적용된 바 있다. 자세한 내용은 straitstimes.com에서 확인하세요.",
-      "type": "news",
-      "sources": [
+          "name": "PerthNow",
+          "url": "https://www.perthnow.com.au/news/disaster-and-emergency/two-die-in-market-building-collapse-in-indonesia-c-23261057"
+        },
         {
-          "name": "The Straits Times",
-          "url": "https://www.straitstimes.com/business/indonesia-strengthens-stock-market-law-enforcement-orders-violators-to-return-illicit-gains"
+          "name": "The Canberra Times",
+          "url": "https://www.canberratimes.com.au/story/9404149/two-die-in-market-building-collapse-in-indonesia/"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/2-killed-as-market-building-collapses-in-indonesias-east-java/articleshow/136504838.cms"
         }
       ],
-      "published_at": "2026-12-10 08:58",
-      "sort_key": 1796893080.0,
-      "id": "5324465854199377591"
+      "published_at": "2026-12-06 22:13",
+      "sort_key": 1796595216.0,
+      "id": "3920692069708662732"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "농장 문 밖으로: 2023년 인도네시아 식품 경제는 6,400만 개의 일자리를 뒷받침했습니다.",
-      "summary": "세계은행 그룹 인도네시아 및 동티모르 담당 부문 책임자인 캐롤린 터크(Carolyn Turk)는 인도네시아가 발전할 수 있는 탄탄한 기반을 갖추고 있다고 말했습니다.",
+      "title": "인도네시아의 프라보워 대통령, 시장 불안 속에서 투자자들 앞에서 경제 정책 옹호",
+      "summary": "시장 불안 속에서 인도네시아의 프라보워 대통령이 투자자들 앞에서 경제 정책을 옹호한 내용에 대해 Devdiscourse에서 자세히 알아보세요.",
       "type": "news",
       "sources": [
         {
           "name": "Devdiscourse",
-          "url": "https://www.devdiscourse.com/article/business/4018657-beyond-the-farm-gate-indonesias-food-economy-supported-64-million-jobs-in-2023"
+          "url": "https://www.devdiscourse.com/article/international/4015849-indonesias-prabowo-defends-economic-policies-before-investors-amid-market-unease"
         }
       ],
-      "published_at": "2026-12-09 05:39",
-      "sort_key": 1796794792.0,
-      "id": "1627772196316241630"
+      "published_at": "2026-12-03 10:26",
+      "sort_key": 1796293561.0,
+      "id": "8742107032130679524"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "Eni, 인도네시아 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
-      "summary": "이탈리아 에너지 대기업 에니(NYSE: E)가 인도네시아 해안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아에서 성장 중인 가스 및 LNG 포트폴리오를 강화했다.",
+      "title": "Eni, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
+      "summary": "이탈리아 에너지 대기업 에니(Eni, NYSE: E)가 인도네시아 연안에서 대규모 천연가스전을 발견했다고 발표하며, 동남아시아에서 확대 중인 가스 및 LNG 포트폴리오를 강화했다.",
       "type": "news",
       "sources": [
         {
@@ -346,13 +290,45 @@
       ],
       "published_at": "2026-12-02 14:59",
       "sort_key": 1796223540.0,
-      "id": "2813568401763340762"
+      "id": "5721265137213822893"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "KT&G, 인도네시아 가열식 궐련형 전자담배 시장에 직접 진출",
+      "summary": "/PRNewswire/ -- KT&G(대표이사 방경만)가 인도네시아에서 궐련형 전자담배 기기 '플렉스(FLEX)'와 궐련형 전자담배 전용 스틱 'Faiim(파임)' 4종을 출시했다...",
+      "type": "news",
+      "sources": [
+        {
+          "name": "PR Newswire UK",
+          "url": "https://www.prnewswire.co.uk/news-releases/ktg-makes-direct-entry-into-indonesias-heated-tobacco-market-302952372.html"
+        }
+      ],
+      "published_at": "2026-11-30 07:08",
+      "sort_key": 1796022480.0,
+      "id": "5554878196850577332"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "인도네시아, 투명성, 감독 및 법 집행 강화를 통한 자본시장 개혁 강화",
+      "summary": "인도네시아 자카르타, 2026년 11월 27일 /PRNewswire/ -- 2026년 초, 인도네시아 금융감독원(OJK)은 자율규제기구(SRO)와 함께 청렴성, 투명성, 규율 및 투자자 보호에 중점을 둔 인도네시아 자본시장 개혁을 위한 실행 계획을 발표했다.",
+      "type": "news",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "url": "https://www.manilatimes.net/2026/11/27/tmt-newswire/pr-newswire/indonesia-strengthens-capital-market-reform-through-enhanced-transparency-supervision-and-law-enforcement/2478816"
+        }
+      ],
+      "published_at": "2026-11-26 23:49",
+      "sort_key": 1795736974.0,
+      "id": "7996980935381819151"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "인도네시아 재난: 폭우로 불법 금광이 침수되어 13명이 사망하고 13명이 여전히 매몰된 상태",
-      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며 13명이 여전히 지하에 갇혀 있습니다.",
+      "summary": "인도네시아의 불법 금광이 침수된 후 최소 13명이 사망한 것으로 확인되었으며, 13명이 여전히 지하에 갇혀 있습니다.",
       "type": "news",
       "sources": [
         {
@@ -362,13 +338,13 @@
       ],
       "published_at": "2026-11-26 08:20",
       "sort_key": 1795681200.0,
-      "id": "3929079797893559522"
+      "id": "4603547669569508674"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
       "title": "인도네시아 광산 사고: 범람한 강물로 100m 깊이의 갱도가 침수되어 광부 13명 사망",
-      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광에서 발생한 홍수로 인한 사망자 수가 13명으로 늘어났으며, 아직 10명 이상이 실종된 상태이다...",
+      "summary": "자카르타, 11월 26일 — 폭우로 인해 인도네시아 자바섬의 불법 금광에서 발생한 홍수로 인한 사망자 수가 13명으로 증가했으며, 12명 이상이 여전히 실종 상태이다...",
       "type": "news",
       "sources": [
         {
@@ -378,12 +354,12 @@
       ],
       "published_at": "2026-11-26 03:03",
       "sort_key": 1795662180.0,
-      "id": "1235686428377666093"
+      "id": "6133838946704112483"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상의 영예를 안았습니다.",
+      "title": "태국과 인도네시아의 4개 프로젝트가 Steel Architectural Awards ASEAN 2026에서 수상",
       "summary": "코팅강을 사용한 태국과 인도네시아의 혁신적인 디자인을 선보이는 Steel Architectural Awards ASEAN 2026 수상작을 만나보세요.",
       "type": "news",
       "sources": [
@@ -394,13 +370,13 @@
       ],
       "published_at": "2026-11-24 06:45",
       "sort_key": 1795502700.0,
-      "id": "8571367906006437317"
+      "id": "5255937206957580294"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "인도네시아의 51Talk 학생이 COP31에서 기후 변화에 대해 연설하다",
-      "summary": "아타르(Athar)는 터키 안탈야에서 열린 UN 기후 변화 회의에서 기후 변화에 대한 자신의 견해를 밝히며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
+      "title": "인도네시아의 51Talk 학생, COP31에서 기후 변화에 대해 연설하다",
+      "summary": "아타르는 튀르키예 안탈야에서 열린 UN 기후변화 회의에서 기후변화에 대한 자신의 견해를 밝히며 6개국에서 온 청소년 참가자들과 함께 세계 무대에 섰습니다.",
       "type": "news",
       "sources": [
         {
@@ -410,12 +386,12 @@
       ],
       "published_at": "2026-11-23 01:26",
       "sort_key": 1795397216.0,
-      "id": "1875411169442253568"
+      "id": "7054262658367237088"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "EU와 인도네시아, 10년에 걸친 협상 끝에 획기적인 자유무역협정 체결",
+      "title": "EU와 인도네시아, 10년간의 협상 끝에 획기적인 자유무역협정 체결",
       "summary": "유럽연합(EU)과 인도네시아가 브뤼셀에서 획기적인 포괄적 경제 동반자 협정(CEPA)과 투자 보호 협정(IPA)에 공식 서명함으로써 거의 10년에 걸친...",
       "type": "news",
       "sources": [
@@ -426,14 +402,14 @@
       ],
       "published_at": "2026-11-21 17:57",
       "sort_key": 1795283820.0,
-      "id": "2497097450497441638"
+      "id": "1780177999787365931"
     }
   ],
   "categories": [
     {
       "id": "eco",
       "label": "경제·증시",
-      "count": 6
+      "count": 4
     },
     {
       "id": "pol",
@@ -463,15 +439,15 @@
   ],
   "sources": [
     {
-      "name": "The Star",
-      "count": 3
-    },
-    {
       "name": "The Manila Times",
       "count": 3
     },
     {
-      "name": "The Straits Times",
+      "name": "The Star",
+      "count": 2
+    },
+    {
+      "name": "Times of India",
       "count": 2
     },
     {
@@ -531,7 +507,11 @@
       "count": 1
     },
     {
-      "name": "PR Newswire UK",
+      "name": "PerthNow",
+      "count": 1
+    },
+    {
+      "name": "The Canberra Times",
       "count": 1
     },
     {
@@ -543,7 +523,7 @@
       "count": 1
     },
     {
-      "name": "Times of India",
+      "name": "PR Newswire UK",
       "count": 1
     },
     {
@@ -559,6 +539,6 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-19 22:13:15",
+  "last_updated": "2026-12-20 01:00:58",
   "errors": {}
 }
