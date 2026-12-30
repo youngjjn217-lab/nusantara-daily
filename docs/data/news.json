@@ -1,244 +1,460 @@
 {
   "items": [
     {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "팔레스타인에 대한 인도네시아의 이중 잣대의 정치경제학",
-      "summary": "이 글은 팔레스타인 문제에 대한 인도네시아의 이중 잣대의 정치 경제학을 다루는 시리즈의 첫 번째 편으로, 자본주의, 기업 이익 등이 어떻게 작용하는지 살펴봅니다.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Middle East Monitor",
-          "url": "https://www.middleeastmonitor.com/20261229-the-political-economy-of-indonesias-double-standards-on-palestine/"
-        }
-      ],
-      "published_at": "2026-12-29 08:43",
-      "sort_key": 1798533830.0,
-      "id": "1255783179959508662"
-    },
-    {
-      "category": "car",
-      "category_label": "자동차",
-      "title": "빈패스트, 인도네시아 전기차 생태계 발전에 기여한 공로로 Jawa Pos Awards 2026에서 수상",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "url": "https://www.manilatimes.net/2026/12/21/tmt-newswire/media-outreach-newswire/vinfast-honored-at-jawa-pos-awards-2026-for-advancing-indonesias-electric-vehicle-ecosystem/2495186"
-        }
-      ],
-      "published_at": "2026-12-21 09:24",
-      "sort_key": 1797845048.0,
-      "id": "8948854545254286462"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Tribune",
-          "url": "https://www.tribuneindia.com/news/business/moving-indonesias-capital-market-reform-agenda-from-commitments-to-concrete-change/"
-        },
-        {
-          "name": "Lokmat Times",
-          "url": "https://www.lokmattimes.com/business/indonesia-advances-capital-market-reforms-to-boost-transparency-and-liquidity-a001-w01/"
-        },
-        {
-          "name": "The Manila Times",
-          "url": "https://www.manilatimes.net/2026/12/21/tmt-newswire/pr-newswire/moving-indonesias-capital-market-reform-agenda-from-commitments-to-concrete-change/2495075"
-        }
-      ],
-      "published_at": "2026-12-21 04:37",
-      "sort_key": 1797827854.0,
-      "id": "6842046601677655288"
-    },
-    {
-      "category": "tek",
-      "category_label": "테크·산업",
-      "title": "친환경 기술을 위한 니켈: 유럽과 인도네시아가 제공하는 것",
-      "summary": "EU는 새로운 무역 파트너십을 통해 중국에 대한 의존도를 낮추고자 합니다. 하지만 인도네시아가 여전히 중국에 크게 의존하고 있는 상황에서 도움을 줄 수 있을까요?",
-      "type": "news",
-      "sources": [
-        {
-          "name": "EUROPE SAYS",
-          "url": "https://www.europesays.com/3456234/"
-        }
-      ],
-      "published_at": "2026-12-20 11:18",
-      "sort_key": 1797765498.0,
-      "id": "9095481738458985148"
-    },
-    {
-      "category": "int",
-      "category_label": "국제",
-      "title": "인도네시아의 페르시브 반둥이 아세안 클럽 챔피언십 B조 선두인 JDT와 승점을 나눠 가졌다.",
-      "summary": "매진된 경기에서 인도네시아 팀은 말레이시아의 선두 팀이 대회에서 첫 승점을 놓치도록 만들었습니다.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Star",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/indonesia039s-persib-bandung-shares-the-spoils-with-group-b-leaders-jdt-in-the-asean-club-championship"
-        }
-      ],
-      "published_at": "2026-12-18 11:09",
-      "sort_key": 1797592140.0,
-      "id": "2534614706929520718"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/charoen-pokphand-indonesia-cpi-famsun-140-tph-large-scale-poultry-feed-project-completed-empowering-eastern-indonesia-market/2494067"
-        }
-      ],
-      "published_at": "2026-12-18 01:26",
-      "sort_key": 1797557201.0,
-      "id": "1896266523820743511"
-    },
-    {
-      "category": "int",
-      "category_label": "국제",
-      "title": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "summary": "",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/pr-newswire/plan-indonesia-and-asean-foundation-announce-launch-of-digital-you-initiative-to-reach-1-million-teens-caregivers-and-educators-with-free-digital-safety-education/2493272"
-        }
-      ],
-      "published_at": "2026-12-17 07:52",
-      "sort_key": 1797493947.0,
-      "id": "4328712675472598177"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "인도네시아 중앙은행, 루피아 방어를 위해 금리 인상",
-      "summary": "인도네시아 중앙은행이 인플레이션이 목표치 내에 머무는 가운데 루피아를 방어하기 위해 다시 금리를 인상했습니다. 자세한 내용은 straitstimes.com에서 확인하세요.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Straits Times",
-          "url": "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah"
-        }
-      ],
-      "published_at": "2026-12-16 10:15",
-      "sort_key": 1797416100.0,
-      "id": "1956546538697982873"
-    },
-    {
-      "category": "int",
-      "category_label": "국제",
-      "title": "인도네시아, 관세 인상 방지를 위해 미국과의 무역 협정 개정",
-      "summary": "인도네시아는 별도의 미국 무역 조사에서 부과될 가능성이 있는 추가 관세로부터 수출품을 보호하기 위해 미국과의 무역 협정을 수정했다.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Bloomberg Tax News",
-          "url": "https://news.bloombergtax.com/daily-tax-report/indonesia-amends-us-trade-deal-to-ensure-tariffs-dont-go-higher"
-        }
-      ],
-      "published_at": "2026-12-16 02:17",
-      "sort_key": 1797387420.0,
-      "id": "2866242474912256654"
-    },
-    {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "인도네시아 프라보워 대통령, CATL의 동남아시아 최초 배터리 셀 공장 개소식 참석",
-      "summary": "자카르타: 세계 최대 전기차(EV) 배터리 제조업체인 중국의 CATL이 12월 9일 인도네시아에 동남아시아 최초의 배터리 셀 공장을 개소했다. 이 공장은 전기차 제조업체뿐만 아니라 향후 싱가포르와 인도네시아에 전력을 공급할 태양광 발전소에도 배터리를 공급할 계획이다.",
+      "title": "프라보워, 인도네시아 차기 선거관리위원 선출 절차 개시",
+      "summary": "",
       "type": "news",
       "sources": [
         {
-          "name": "The Star",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/indonesias-president-prabowo-opens-catls-first-s-e-asian-battery-cell-plant"
+          "name": "Indonesia Business Post",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNXo0YnY0eVVJdjVwUHVhcU53ZUhabEJCVmEyZXlncnVJVnpBSEdNdkxJSWlmdDNYZ2RnbVlpRWlEQTlfNFVPWlhtem5MTmU0NC1wcFljMW1yYXZEUGVuSUg5TkVRQ3h0cGhFSXJGZ3hIRHFVMHlYTGlraC1WV0xOd2FLTmpnRU1BWU5tSm5IbWxkQjJvakdwRnBuNktxY1NvNFhyR2xjQ0laTEQtUkNHUWRBTUxnbzVqcVZ1bmZHOXI3REJraUE?oc=5"
         }
       ],
-      "published_at": "2026-12-12 03:38",
-      "sort_key": 1797046680.0,
-      "id": "7330887373696592521"
+      "published_at": "2026-12-30 15:49",
+      "sort_key": 1798645740.0,
+      "id": "1503724720564080607"
     },
     {
-      "category": "pol",
-      "category_label": "정치·사회",
-      "title": "인도네시아 의회, 당국이 음모 혐의를 수사하는 가운데 새 부통령 선출",
-      "summary": "자카르타, 12월 11일: 인도네시아 의회가 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하는 한편 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데 이뤄진 광범위한 권력 재편의 일환이다....",
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "2026년 급락의 마지막 날, 자카르타 주가 상승",
+      "summary": "",
       "type": "news",
       "sources": [
         {
-          "name": "Daily Excelsior",
-          "url": "https://www.dailyexcelsior.com/indonesias-parliament-elects-new-vice-president-as-authorities-probe-alleged-plot/"
+          "name": "Tempo.co English",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVF6bmlhcHhGT0xqVGVVcXFsdGxPUzJ2WW9LQ1g2Q21iV25RU0R3cHlLQUZOYW1hRmFTUUlhT2wtTmZtYllTUVduaG1heHdoTEdabXEyRUNIVVpoeGE2dUR2LVU4dkwtTUJReU1CTGdoWmFXUG53NGZRQldBcjNjRHJVQmQyYnNLckZoUQ?oc=5"
         },
         {
-          "name": "Los Angeles Times",
-          "url": "https://www.latimes.com/world-nation/story/2026-12-11/indonesias-parliament-elects-new-vice-president-as-authorities-probe-alleged-plot"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
+          "name": "Jakarta Globe",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc25hOGlLcHdla3Q0RUpCOEFmVWVETlFPc0VCZ2syTHZTbFlLSFo0SktZbVlWV25ub0ktQ01GQVU5aVU1QjJVV05WYzV5RERCd2Q3VDNTTkFLUDlRUWVlaGZsc3o5dXhtbVRxTjMxZnFtRWtJSnM2NkdGdW96UEFsRG5KZjdmQzBhTEpWWm9NOXNUSE5FOTBxZE1zaG9ta3pkRl9Z?oc=5"
         }
       ],
-      "published_at": "2026-12-11 22:54",
-      "sort_key": 1797029686.0,
-      "id": "8124357272003662671"
-    },
-    {
-      "category": "pol",
-      "category_label": "정치·사회",
-      "title": "인도네시아, 암란 술라이만 농림부 장관을 신임 부통령으로 지명",
-      "summary": "당국이 프라보워 대통령 정부를 약화시키려는 음모 혐의를 수사하는 가운데, 농림부 장관이 기브란 부통령을 대신하게 되었다.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president"
-        },
-        {
-          "name": "CNA",
-          "url": "https://www.channelnewsasia.com/watch/indonesia-politics-parliament-selects-agriculture-minister-amran-sulaiman-vice-president-6710641"
-        }
-      ],
-      "published_at": "2026-12-11 15:29",
-      "sort_key": 1797002954.0,
-      "id": "7951441252123098023"
+      "published_at": "2026-12-30 15:44",
+      "sort_key": 1798645484.0,
+      "id": "4336037472001125833"
     },
     {
       "category": "liv",
       "category_label": "생활·환경",
-      "title": "에니, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
-      "summary": "이탈리아 에너지 대기업 에니(Eni, NYSE: E)가 인도네시아 연안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아에서 확대되고 있는 가스 및 LNG 포트폴리오를 강화했다.",
+      "title": "BMKG: 기후 이상 현상으로 인도네시아 우기 절정기 시기 변경",
+      "summary": "",
       "type": "news",
       "sources": [
         {
-          "name": "OilPrice",
-          "url": "https://oilprice.com/Company-News/Eni-Finds-More-Gas-Near-Indonesias-Existing-LNG-Infrastructure.html"
+          "name": "Tempo.co English",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOWhEVVVnU3pnbFJyRXBzT0Uzc283NWtueTNfZUw5NUlZUWQyMUtwYnA1WHB1X2xPcy05ZklNbzFWUjV4V2ZBN1lJaWZCdlhWNHp6WWMwTlpNZlF6QlVlMjBlR1M5clNOalozUEpzeURkRUNZSHkzc0NYVzRBb2NjM1JLeGVRNFYwM2g2Vlo4Ry1FN09y?oc=5"
         }
       ],
-      "published_at": "2026-12-02 14:59",
-      "sort_key": 1796223540.0,
-      "id": "8554833161804611513"
+      "published_at": "2026-12-30 13:56",
+      "sort_key": 1798639006.0,
+      "id": "2607995554556439214"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "루피아 가치가 사상 최저치를 기록하자 인도네시아가 경제 조치를 강화하다",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Tempo.co English",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM0VOc3hwNVhUV0kyZ2tTYXl0d29NUk14ZEZtQ0VkQjQ0bkU1eUdZQTNWTEhwQlhUdFFhbXhtQXQtYnN4aU42WXRhQUQ0VWNWRWpsVXhjdFJCTm1EcVphTXRLMzI0RW8xQzc5TlZlcHBzNHlTNXNhaVRvbmR3VjBUeWc1N1I2RDRjbklCaUJodGY0alA3ejBj?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 13:44",
+      "sort_key": 1798638281.0,
+      "id": "3123702228124054477"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "OJK, 인도네시아 자본시장 감독 강화 조치",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Tempo.co English",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkhZeml6YlBMMkI0YlRybmZEWExJUHNsZF90Vi1MU2FoLUMzYU5Qa09yOFlrQ18yWUhWdDZxWVEyeUpWTFBUUFdJT0FhYm00SzN0UkZsY1BZSTlFVFdXRWdnSHp2TmNxRWx5dG1WVnhEQUh5X1J1UTFnQkVydkpFZEU3YmtDamxWakpFblJVQW1vWUp1MVE?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 13:25",
+      "sort_key": 1798637143.0,
+      "id": "7388002518637950248"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "정부, 루피아 안정화 및 구매력 보호를 위한 노력 강화",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "IDNFinancials",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM3B3X19TQldmZE5SeGk1bHF0VHBBdUNPZWtjRUtQaEhMQ1NQZ2UzTC1JdU1ieHRDSy0xVzVVTGVfaWpHWjc4NXAwM3E4Z0l1LU14Wmdhc2dYcXRzRU9IU0FOdGZZRGNlTWlwdkV4OEIzTm1kNGthd0hxenpQUUhjTS1OVDdPRmlyekRSY09EQVlMT1djb2NlUE1scGZ5SFFQZGk4Vm1lUXpBZ1ItT0E?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 13:20",
+      "sort_key": 1798636800.0,
+      "id": "1301684278121185917"
+    },
+    {
+      "category": "pol",
+      "category_label": "정치·사회",
+      "title": "정부, 인도네시아 여권이 해외에 있는 인도네시아 국민의 행동으로 인해 신뢰도가 낮다고 밝혀",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY21Gb0toeDZRMlhRWW91U21nNHEyTFJWRnRxRlRBV3VxYklEMXVoMWtoQXdzYVpIemxXNm0wV0lDY0llZzk1UGhWbVE3VGVweEY3cHpUSjZNY1NmTGZESEVwNGppWE9HR0pvR29kMDFwbVpIMVRkSVRlYXF2RWluY2RCVzVtTDRrME1mWFplb0xJQk1UdTJxdDNEdlRLZ3JiLU1ZVGstaUJ6SkFOcGczRXE2b3VMNjJHdU5LTlRUOXE?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 12:22",
+      "sort_key": 1798633363.0,
+      "id": "2774348778774106664"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "OJK의 단속 조치로 투자자 신뢰가 높아지면서 자카르타 증시가 2026년 말 상승 마감",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Jakarta Globe",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTE5DaFpsVlIzLTMwOEl6VzNSZ1FPa0ZlNEdBUW1VZDFhSE8ya2hrZnRrR3BIR0RKbFIxa2FJVFFBaVZFN0N1VnJDd2VndXQyWVFjVndJYnhBbGxKWmJRQjV1MDBnT1ZkbUM3WS10UHl3VnVzRTU5dUZ0RTRwX2RJYVVKcDV0dmQwRC1KclBBLUR6ckNYUUlJU0NQcV9TZw?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 09:02",
+      "sort_key": 1798621320.0,
+      "id": "6684602533641595547"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "축구 승리, 루피아 변동, 화산재: 2026년 인도네시아에서 가장 많이 검색한 것들",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Indonesia Expat",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOHA0TmpLU2Zla0JZNjlHcm1BdDdIYkhJTDBKdGJ1R2FKSHM2MkEtT1RJYnNoQzE1WXBNSzVTendEcVVMZldraHA2aHRzd2JWWHpLOXdIWm1ZSXpFOS1RSUdwaWd4SXlSZHg4WFdIczJPLVhQUUh6d19zOTlKbzFaVFZ0M3BmOU85Uk5zVEFSR0hFMU8zRGFPTkNNQjNEQ0VidmFublZzZWlkQXg2NnNYdVNjcmJQZ3kzRUd6ZkdB?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 08:55",
+      "sort_key": 1798620931.0,
+      "id": "5934197083484900780"
+    },
+    {
+      "category": "pol",
+      "category_label": "정치·사회",
+      "title": "프라보워 대통령, 투알의 '레드 앤 화이트' 어촌 방문. 현재 100개의 어촌이 운영 중이라고 밝혀",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Sekretariat Kabinet Republik Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ3gtOE9LVjFzT3JyTUxYMDczeWREZS10N0cwZlFMRHlNVTZNb2tocnU2WmlydWQxQUtYN0pieGoyWlpIQ2tYSEtucG9BMDNPNHU2M19DenJmME5ONGxNQmVLVUIya2NVcllOUjdkZV9pa3pkM1F3Zm5GcDVPNTFyM1lvYnF1UGl3bnZSd3NKa2gwNmY3b0w2ekV4a3kwNDVtZVM2M2RjQ21NNm12dDc5LWh0QzVOZHpmX2tyLTR1Z3dBMDZtY2c?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 08:11",
+      "sort_key": 1798618298.0,
+      "id": "979380943812611690"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "빈패스트, 인도네시아 전기차 가격을 1,750만 루피아부터 책정 - Vietnam Investment Review",
+      "summary": "빈패스트, 인도네시아 전기차 가격을 1,750만 루피아부터 책정 Vietnam Investment Review - VIR",
+      "type": "news",
+      "sources": [
+        {
+          "name": "VIR",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObTBzTi1yVWx1YTMwTFFac3QxTmtFRkJ1TEVQTlVBbTh1Yk9WYy1wc254MWRkTHNUN0JDYktJQTdGWFhfMGVyeG1sTGQ3eU82Y1p4RlExLWw4ZDFJTXlWcGpSUGtycEs1b3kyd1BXWVE5a2hha0xzTHZRX3ZMa3FiOVdXOElETHE2RUE?oc=5"
+        },
+        {
+          "name": "Indonesia Business Post",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN0kwMlBnQlEyaHdHNlk0MmRWbi0xY1E3aWkyZ0VsbXAyZUJZZ3ZHZ0w3b1BrNmtOZUhCcTNZLV9TZ0VsY2hvd1FQcGI3NTlyQnVhMnJBZDVjcW5sX0kwSXk3eTZMb3pYSUlqaGJNWFNvRXJKSVJ0WTlkZzdGQXBfVXpfaHhNalhraVJETFVuRUlqQzR1NWJDT0xfR2h1bzhDWlRFamZ1U2tqcHdzQU5fWjZjV2xULXFLY3EzRTlHUDc0ZVZwMGp4eElzbTg3bUFnTTRUMnQ1Uzd0bnplbDNsZkdOZmFjSk5ILXc5UA?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 08:10",
+      "sort_key": 1798618246.0,
+      "id": "7467863365671282922"
+    },
+    {
+      "category": "pol",
+      "category_label": "정치·사회",
+      "title": "프라보워 대통령, 인프라부터 식량 안보까지 파푸아의 개발 가속화 촉구",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Sekretariat Kabinet Republik Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLTF6TUJELXRFM1QtNkotTmcybWNkdUFJTmNqNm84Vm1sWGRzTFlpRUpIZVUtSGdQM2RNbUJlc2l2WHZtc0w2akRoaUJraTVpbVNTQy01UVRNbzRnZHZhNEpPaml2NHJwX1I1RnVXdG1mOEpTMzRjbnpwR3FGOEI2eDl3bzQwSUFMdU90dEd5Y3N4MjhJM0FxVGxxS3hMc0FvREdjdUY4ai04Mng3TGctZkVaYnhiUUNk?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 07:47",
+      "sort_key": 1798616841.0,
+      "id": "2905638601476623850"
+    },
+    {
+      "category": "pol",
+      "category_label": "정치·사회",
+      "title": "프라보워 대통령, 17,000조 루피아 규모의 투자 파이프라인에 대한 보다 면밀한 감독 추진",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Tempo.co English",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmk3WWFXQk5EUE1FZ3JxcmhMbDd2VXI5Q1JCV0lmWE1Ob2hxbGl3NUlfNEFQUjFLa0k3LWE3Ui01MW05QzJfMm9aNnluYXFOTlhnSkNtWC1BUTZsYWVlNFgwcS1aUnNyRGdMNHJqSTN5NXc1LS11anJNbzY4UWxSVHRaSEJ6RUZRN0l3eGpUYlhselNOcFl4YTJfMzVmUWVTWE1tcWJB?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 06:31",
+      "sort_key": 1798612278.0,
+      "id": "6266985933328950776"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "약 70년 전의 BMW R51/3을 2년 반에 걸쳐 수작업으로 두드린 알루미늄을 사용하여 복원했습니다! 인도네시아 Thrive Motorcycle의 커스텀 바이크 'T-051' [세계의 커스텀 바이크]",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Webike Japan",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPMlVrMnhyOXlidG5fMEZsenU2cTBYQUdFcTg2QjdEUWphREZQR1lkeDZiRlRoWE1fbmtfa1k0YlhOTlIzQkh3UXRLY2o2QS02NUhRWW9oM3c0WW82ekdoT2pNNm9iOXBzZlBDTFRhanRUakRvdUZzM2lUT1E2WlBkZ0tXbHVtZDN1Z3pBaGJCbXExTE8xZzkzNzBGazF1cmZKMk95bVlKZWw3dWxkdWI2eE94U0dSX19KbGoxbXNPd1E5VDVyRERxa3FRRGtncUFoMGNfLVFSYU80WGtNcC01SHJaaXlWbWtrYmplRmpEVF9aZExQV190UmU2OS1nNzRkV19RMXJ5dDNQS0JPQ0xOcUxNaFBRNVZtR0VpMFhudEMzS016MUFpVUJQX0E4aUFCZmMxd3pQU3Y?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 02:57",
+      "sort_key": 1798599478.0,
+      "id": "5141950147414606827"
+    },
+    {
+      "category": "pol",
+      "category_label": "정치·사회",
+      "title": "프라보워, 파푸아 방문 후 TNI 및 경찰서장과 회동",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmZqbVp0akNqWGVVSldMODJOTlg3VmtBZGlPR2dsUVZET2FseGp1YVZUM1g2OG94WkFWTmpUXzk4SzhBOEtxZmNwTWpBSnFrTldjdl82aWpIU1BobEtWczFWWFpfbWhQaTJmLUVoRTBnQjF1WWV4ajRkWEZHUUNDWE5HUktiTHdxdTlTQWlqSTVoUWkyMlHSAZYBQVVfeXFMUDZmam1adGpDalhlVUpXTDgyTk5YN1ZrQWRpT0dnbFFWRE9hbHhqdWFWVDNYNjhveFpBVk5qVF85OEs4QThLcWZjcE1qQUpxa05XY3ZfNmlqSFNQaGxLVnMxVlhaX21oUGkyZi1FaEUwZ0IxdVlleGo0ZFhGR1FDQ1hOR1JLYkx3cXU5U0Fpakk1aFFpMjJR?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 01:54",
+      "sort_key": 1798595682.0,
+      "id": "3067373579393779096"
+    },
+    {
+      "category": "pol",
+      "category_label": "정치·사회",
+      "title": "프라보워 대통령, 병원 400곳 신축 및 지역 보건소 10,000곳 리모델링 계획",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Sekretariat Kabinet Republik Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVpVTlFyYVpMRWtzeFVXdDdrX3NyZlNfV3N4LTlwdFhKZWp0WXF4UWJ0ZEx3cGxVMzdRZ1JIYTEtZU8zcFRGendOaHhfUFF1V2dud3NUZ1M4aDRJZmlmcFJkbUVjODlfVVVLYXdpYWlDNl9RQi1nbjJXQWc2R2xGdGlpb1dVRnJlUm1CQ1ZILU15dS1LY0g4NzlZYmdId0k2cHNEbmV1eW85NnFndzV3WGY2UWc5NnJCU1Z0bnI4eC0?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 01:18",
+      "sort_key": 1798593523.0,
+      "id": "4132744247597204050"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "외국인 투자자들이 인도네시아 주식 72억 달러를 매도, BCA가 매도 주도",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Jakarta Globe",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONkxYZnpoanJFNEN5VnNKbkljN1NFSThuLUFHWUkycFhXZlpIQ2J6T0RCaW52bHZlTDlSa0pVaXlyX0Ytc2sxUy1MZDF1dFQ2RE4wd202WVFlNXYtb0thQ3diZFo4MHBzR0NybjJsa0xpcnNXcm94bWszdE0zQjMyeW9CUzl2UWVJNVJ4ZkFLbzhhN3p2NGZpVGdBdXJUSVZHa0RXbWZ6WnVlZnM5NzN6TU5B?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30 00:02",
+      "sort_key": 1798588920.0,
+      "id": "4006714306104508827"
+    },
+    {
+      "category": "int",
+      "category_label": "국제",
+      "title": "인도네시아의 외국인 투자 유치를 가로막는 4가지 장애물",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Indonesia Business Post",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHk2R1lmdGU5Mm5XanBqN2xvU1luRHh3Tk41N2F2cW9aeThMdjdQbGhUeHVrQThNdjRTT2ZHZjlueXpWMnJmWHRlUmpzem1nTTU2NUY2UDE4LVFGaHJZNTdtQk9waEctWW1OWVhUaFI0dWkwOFllcENnUURLM21TZnlaNHhWSGtpdWk2b0pUdmVQeEliajBrZDY2dGoyYk1wVXltbHFLRUdjZTkxRExSS3R1Ry02alJrQzZBT09jZw?oc=5"
+        }
+      ],
+      "published_at": "2026-12-29 15:43",
+      "sort_key": 1798559026.0,
+      "id": "2061272053774880805"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "인도네시아, 전기차 배터리 공급을 위한 지열 리튬 추출 테스트",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEZBc2FBN2xDN05OMWlWOF9DM1ZMRHptc3QxNmt5cFhIbGV2YVB3N0phZGRLWS1vdEo3dThoOThEZUtCV09ITktTbDJaYktETGlaaU5fbVJna2JKSnBNamp3UUtsMU1VMW90UTF1aTJHdHhlYXFfN096c1BrN1lBTEZGVW5RSWRjVzYyX2lSUHdxdnl6NnV5US04QkdSeFRncWlSVmZ3Nk1heXpOS0HSAa4BQVVfeXFMUEhGQXNhQTdsQzdOTjFpVjhfQzNWTER6bXN0MTZreXBYSGxldmFQdzdKYWRkS1ktb3RKN3U4aDk4RGVLQldPSE5LU2wyWmJLRExpWmlOX21SZ2tiSkpwTWpqd1FLbDFNVTFvdFExdWkyR3R4ZWFxXzdPenNQazdZQUxGRlVuUUlkY1c2Ml9pUlB3cXZ5ejZ1eVEtOEJHUnhUZ3FpUlZmdzZNYXl6TktB?oc=5"
+        },
+        {
+          "name": "Tempo.co English",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFVscnZqaloyT2RBem9LV0tPSmVISVdaWnRPOGtoMjBzcHVsMWZudGhPSFhFZXd6Ym9LRkktekNtVDg4blhRSW1pa3h2bjRzRjh6WTNSUzcwa2doT1d0SGZqWVlTNEE0U29MeXVNbkUyMGdlVXYzZ3hsQjZnbmF1dzlmb1Mza0hKTHZTeHp0dDBvcDN4bFE?oc=5"
+        }
+      ],
+      "published_at": "2026-12-29 14:36",
+      "sort_key": 1798555010.0,
+      "id": "6008444914699483330"
+    },
+    {
+      "category": "liv",
+      "category_label": "생활·환경",
+      "title": "인도네시아, 환경 피해에 대한 법적 조치 경고",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNXzY2b0QzSV9GUWdDZzhuR0JVdGR0RkdRV1hwTkI5SFlvdVFBQkxhSEphTDl2R1lYQ1cwOTR6WVhpbjdqMS1ucjVwQXlkLWxYd1JUZTMyMEFRNTN5eXRDbWdvUmR2dUl4bjlFMEk4MkY3Ml9QOFdsUk5YalhYdkNpcU11eEF3U01ydGZkbXNtM2RobXpQSWF6VlVNS1ptNFF0SmhidVZnOW5VakUyM3hIajdB0gGyAUFVX3lxTE1fNjZvRDNJX0ZRZ0NnOG5HQlV0ZHRGR1FXWHBOQjlIWW91UUFCTGFISmFMOXZHWVhDVzA5NHpZWGluN2oxLW5yNXBBeWQtbFh3UlRlMzIwQVE1M3l5dENtZ29SZHZ1SXhuOUUwSTgyRjcyX1A4V2xSTlhqWFh2Q2lxTXV4QXdTTXJ0ZmRtc20zZGhtelBJYXpWVU1LWm00UXRKaGJ1Vmc5blVqRTIzeEhqN0E?oc=5"
+        }
+      ],
+      "published_at": "2026-12-29 13:59",
+      "sort_key": 1798552758.0,
+      "id": "3743900040601271033"
+    },
+    {
+      "category": "liv",
+      "category_label": "생활·환경",
+      "title": "건강한 바다, 더 안전한 생계: 인도네시아가 연안을 보호해야 하는 이유 - 환경",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "The Jakarta Post",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRzBkTGdmclFyMkhUS1FtdmxnMWh3eVN2OElCOUFnU2wzdU1qNW9SaFQ2ald0VklqbGllZnBxbGhJUS10R1J5VjlFbkR0X19CamdYMUtyZFZTbW41bUtWYk9FRHFubkFBMzNUa0hDTW9ScWNGcnEzUjFidWlid09Wcy1rT3NHQms0UjRYNHhxRGNrdXlBYmp1ZWpzdnMzUU4xOUY4SnZqN3BUR1JEVmZhQmNjV2RNUU1yZk8ybA?oc=5"
+        }
+      ],
+      "published_at": "2026-12-29 13:57",
+      "sort_key": 1798552665.0,
+      "id": "6301846882893307386"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "빈패스트, 인도네시아 최초 전기차 구매자를 위한 진입점 확대. 전기 오토바이 1,750만 루피아부터, VF 3 1억 5,600만 루피아부터 판매",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "News-Press NOW",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOWUJiRERia2ExOXg5dF9XTUlubVpzNHUyT3hCT3NaMXc4Vk5JVEJIcXFMSHpwZVV2ZGgyYm96NEJwN3ZmSGVjUFA0cnJBWUJpNFQ1bVpKNUFCX1BpNHRNbWU1dGFTUW1KVmdENW9XUWgyU01CRUFrSVFoSHBlZmlRMDgwU1p3OFZ1cDg2SFpZLWNsOEJaT0ltZVg3N25XUEZSOFViT1VIdU5WanB0RUVEenJXUThweEFVd01ZZUNUWE5JQUJ5WG9helpDS0V0d2I0ZGIxeVg5eVQ2UmlNX0ZlRksxY2ZPcEVBTW9RZjRpTUExQ0JtMVg4eW9sVGtob0Qtem9NMnk0cjJIb1hHTElBYXNfa1AyaUxfeDZ1UXNnMl85Zw?oc=5"
+        }
+      ],
+      "published_at": "2026-12-29 10:30",
+      "sort_key": 1798540244.0,
+      "id": "2925198136405153897"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "뉴스: Lepas Care가 맞춤형 서비스를 제공합니다. 인도네시아 및 태국",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "CarSifu",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNczlpV0NjZ2dPRklTVlNKUW1ZUGM1Y3ZaY2hlS2daa3B2bWpueERfSmZHUG9MY3M0NFBmdE5SM0pvSmliYUZHdWF0N3djM2pnbmoySkhxRm5JY0dvd25jVmpta3pIaFZ5bGpUaWZKUmljTlFOVUM4R3BvZ29Xb3UzdEVXcWdxSEQ5M1BIUVJTQQ?oc=5"
+        }
+      ],
+      "published_at": "2026-12-29 09:33",
+      "sort_key": 1798536825.0,
+      "id": "5167621994691981324"
+    },
+    {
+      "category": "tek",
+      "category_label": "테크·산업",
+      "title": "인도네시아 팜 폐기물을 석탄 대체 연료로 전환하는 한국 기술, 상용화 단계로 진입",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "BioEnergy Times",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUGhONzNVdDIwNGNiTWdWd3VnRTNkMVIzRHMtRjdyaTNDcW5OZFlrSHRBNDRBbE02a0lGdm81RGlRYXJBSUljalpyMTJNTkQzUmlBdXozTUVoa25tWlcweDd2Q0laQXc4Mk1SdENTeGdaY1ctUjh1VjVKWmZlYmMxbFJxVnkzVjVjM2lERUhWTW1ySVNybEJCM3k5c3BRblpVTF9RWnFCMmZ6ZHB2U2pnQWdWbE1femZjQU1TRmI0aTVjbEJPa2Roek81THowVzB3NzAyVjZKNjg?oc=5"
+        }
+      ],
+      "published_at": "2026-12-29 08:00",
+      "sort_key": 1798531250.0,
+      "id": "2625260720225927690"
+    },
+    {
+      "category": "pol",
+      "category_label": "정치·사회",
+      "title": "프라보워 대통령, RSUP 자야푸라 개원식 거행하며 양질의 의료 서비스에 대한 형평성 있는 접근 보장",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Sekretariat Kabinet Republik Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdTA5a2p0OGc3MTd1dUFYSHVDdXp5UTBQQTF0dXh5ZTR0SDJfTVpDRHk1Z2FsdVctaWpnZlNGcmVKRHlpa0tTZi1Md29LSTlBaS1Dc2FFYjNSRXRxVTBrNDFaenpnM1d1YUtnZ2R6SEs5VHFxMk1JbWI5bUYtVVFTQmtTbzg5TVdwTldyaE95ek43aHE0bmFsbjk1ZFFoNXZOM21ialVoVUptYmxVUU5Jd1YyQWRCOHlydGxrdlV4clZOWkE?oc=5"
+        }
+      ],
+      "published_at": "2026-12-29 07:24",
+      "sort_key": 1798529051.0,
+      "id": "8675718614817221978"
+    },
+    {
+      "category": "int",
+      "category_label": "국제",
+      "title": "연말 결산: 2026년 인도네시아 외교 정책의 목표 모색",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "The Jakarta Post",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVRReV9RS0VLSzZMUmE1YkdwQ1U5TWVfSThqV1BwUmpxM3JZZU45RkRxX3dlRS1VQ0YzSC11T1ZvdklWUlJ6Uk9fR3FyOEF3dFlpQkE2X3hRaEtZTWtsME9XbHFZY0tGSGhqQTFnOElzYl85dEhoelBFU0Fzd09yN25hUUtHUXZzeU5Eb0VKMzhDbDh5X0hnUUh1TU5vMTUzdFpYNFpnUHNZUF9uUms0X0tn?oc=5"
+        }
+      ],
+      "published_at": "2026-12-29 05:30",
+      "sort_key": 1798522245.0,
+      "id": "3689698466635174097"
+    },
+    {
+      "category": "car",
+      "category_label": "자동차",
+      "title": "2026년 인도네시아의 중국산 자동차 생산량 250% 급증 전망",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Tempo.co English",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVzV1QXlyZ0p0Qkt2blZ4ckt3eHlpRmFldGlpTWdnMVVHb3pqbU5kZWFOQ0NLS3JxRTlhdDhLOFFncTFQSHB5ZGxpdDNYSGotYmlKRjZidzZDUUdMSGM3c2dZc2o5SVhVWlNNcC16WlBxSGdQdlQ1UndfbGtGeGJrRUd1aFhaRWh2NHp5WUlnWkN6ZzBLd3o1dnJKUQ?oc=5"
+        }
+      ],
+      "published_at": "2026-12-29 00:13",
+      "sort_key": 1798503239.0,
+      "id": "6883271897992324330"
     }
   ],
   "categories": [
     {
       "id": "eco",
       "label": "경제·증시",
-      "count": 4
+      "count": 7
     },
     {
       "id": "pol",
       "label": "정치·사회",
-      "count": 3
+      "count": 8
     },
     {
       "id": "tek",
@@ -248,77 +464,77 @@
     {
       "id": "car",
       "label": "자동차",
-      "count": 1
+      "count": 6
     },
     {
       "id": "int",
       "label": "국제",
-      "count": 3
+      "count": 2
     },
     {
       "id": "liv",
       "label": "생활·환경",
-      "count": 1
+      "count": 3
     }
   ],
   "sources": [
     {
-      "name": "The Manila Times",
+      "name": "Tempo.co English",
+      "count": 7
+    },
+    {
+      "name": "Sekretariat Kabinet Republik Indonesia",
       "count": 4
     },
     {
-      "name": "The Star",
+      "name": "Indonesia Business Post",
+      "count": 3
+    },
+    {
+      "name": "Jakarta Globe",
+      "count": 3
+    },
+    {
+      "name": "ANTARA News",
+      "count": 3
+    },
+    {
+      "name": "The Jakarta Post",
       "count": 2
     },
     {
-      "name": "Middle East Monitor",
+      "name": "IDNFinancials",
       "count": 1
     },
     {
-      "name": "The Tribune",
+      "name": "Kompas.com",
       "count": 1
     },
     {
-      "name": "Lokmat Times",
+      "name": "Indonesia Expat",
       "count": 1
     },
     {
-      "name": "EUROPE SAYS",
+      "name": "VIR",
       "count": 1
     },
     {
-      "name": "The Straits Times",
+      "name": "Webike Japan",
       "count": 1
     },
     {
-      "name": "Bloomberg Tax News",
+      "name": "News-Press NOW",
       "count": 1
     },
     {
-      "name": "Daily Excelsior",
+      "name": "CarSifu",
       "count": 1
     },
     {
-      "name": "Los Angeles Times",
-      "count": 1
-    },
-    {
-      "name": "NPR",
-      "count": 1
-    },
-    {
-      "name": "Al Jazeera",
-      "count": 1
-    },
-    {
-      "name": "CNA",
-      "count": 1
-    },
-    {
-      "name": "OilPrice",
+      "name": "BioEnergy Times",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-30 08:33:27",
+  "last_updated": "2026-12-30 18:13:35",
   "errors": {}
 }
