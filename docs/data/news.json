@@ -1,9 +1,41 @@
 {
   "items": [
     {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "XTrend Royal, JFX 거래 성장률 2위 달성으로 인도네시아 선물 시장에서 브랜드 입지 강화",
+      "summary": "BAPPEBTI A+++ 등급을 받은 데 이어, PT Royal Trust Futures는 업계에서 또 한 번 뛰어난 성과를 달성했습니다.",
+      "type": "news",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/xtrend-royal-ranks-second-on-jfx-trading-growth-list-strengthening-brand-presence-in-indonesias-futures-market/2498932"
+        }
+      ],
+      "published_at": "2026-12-30 04:32",
+      "sort_key": 1798605154.0,
+      "id": "4168105728359312606"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "팔레스타인에 대한 인도네시아의 이중 잣대의 정치경제학",
+      "summary": "이 글은 팔레스타인에 대한 인도네시아의 이중 잣대의 정치 경제학을 다루는 시리즈의 첫 번째 편으로, 자본주의, 기업 이익이 어떻게 작용하는지 살펴봅니다.",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Middle East Monitor",
+          "url": "https://www.middleeastmonitor.com/20261229-the-political-economy-of-indonesias-double-standards-on-palestine/"
+        }
+      ],
+      "published_at": "2026-12-29 08:43",
+      "sort_key": 1798533830.0,
+      "id": "7112992250649059145"
+    },
+    {
       "category": "car",
       "category_label": "자동차",
-      "title": "VinFast, 인도네시아 전기차 생태계 발전에 기여한 공로로 Jawa Pos Awards 2026에서 수상",
+      "title": "빈패스트, 인도네시아 전기차 생태계 발전에 기여한 공로로 Jawa Pos Awards 2026에서 수상",
       "summary": "",
       "type": "news",
       "sources": [
@@ -14,7 +46,7 @@
       ],
       "published_at": "2026-12-21 09:24",
       "sort_key": 1797845048.0,
-      "id": "7157329727126273716"
+      "id": "4435670903834412804"
     },
     {
       "category": "eco",
@@ -38,7 +70,7 @@
       ],
       "published_at": "2026-12-21 04:37",
       "sort_key": 1797827854.0,
-      "id": "5832794825771673086"
+      "id": "7837526357418111170"
     },
     {
       "category": "tek",
@@ -54,13 +86,13 @@
       ],
       "published_at": "2026-12-20 11:18",
       "sort_key": 1797765498.0,
-      "id": "4413533060247115961"
+      "id": "1729137120043480348"
     },
     {
       "category": "int",
       "category_label": "국제",
       "title": "인도네시아의 페르시브 반둥이 아세안 클럽 챔피언십 B조 선두인 JDT와 승점을 나눠 가졌습니다.",
-      "summary": "매진된 경기에서 인도네시아 팀은 말레이시아의 선두 팀이 대회에서 첫 승점을 잃도록 만들었습니다.",
+      "summary": "매진된 경기에서 인도네시아 팀은 말레이시아의 선두 팀이 대회에서 첫 승점을 놓치도록 만들었습니다.",
       "type": "news",
       "sources": [
         {
@@ -70,7 +102,23 @@
       ],
       "published_at": "2026-12-18 11:09",
       "sort_key": 1797592140.0,
-      "id": "231353809170312745"
+      "id": "2787286835715617956"
+    },
+    {
+      "category": "eco",
+      "category_label": "경제·증시",
+      "title": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/charoen-pokphand-indonesia-cpi-famsun-140-tph-large-scale-poultry-feed-project-completed-empowering-eastern-indonesia-market/2494067"
+        }
+      ],
+      "published_at": "2026-12-18 01:26",
+      "sort_key": 1797557201.0,
+      "id": "7209794312947584771"
     },
     {
       "category": "int",
@@ -86,29 +134,13 @@
       ],
       "published_at": "2026-12-17 07:52",
       "sort_key": 1797493947.0,
-      "id": "5594919504646142902"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "인도네시아 중앙은행, 루피아 방어를 위해 금리 인상",
-      "summary": "인도네시아 중앙은행이 인플레이션이 목표치 이내로 유지되는 가운데 루피아를 방어하기 위해 다시 금리를 인상했습니다. 자세한 내용은 straitstimes.com에서 확인하세요.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Straits Times",
-          "url": "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah"
-        }
-      ],
-      "published_at": "2026-12-16 10:15",
-      "sort_key": 1797416100.0,
-      "id": "4300357032275718222"
+      "id": "2378635647351325663"
     },
     {
       "category": "int",
       "category_label": "국제",
       "title": "인도네시아, 관세 인상 방지를 위해 미국과의 무역 협정 개정",
-      "summary": "인도네시아는 별도의 미국 무역 조사에 따른 추가 관세 부과 위협으로부터 수출을 보호하기 위해 미국과의 무역 협정을 개정했다.",
+      "summary": "인도네시아는 별도의 미국 무역 조사에서 부과될 가능성이 있는 추가 관세로부터 수출을 보호하기 위해 미국과의 무역 협정을 수정했다.",
       "type": "news",
       "sources": [
         {
@@ -118,7 +150,7 @@
       ],
       "published_at": "2026-12-16 02:17",
       "sort_key": 1797387420.0,
-      "id": "3108445388703922378"
+      "id": "3765012658213445459"
     },
     {
       "category": "pol",
@@ -134,29 +166,13 @@
       ],
       "published_at": "2026-12-12 03:38",
       "sort_key": 1797046680.0,
-      "id": "767965172082740927"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "하지 이삼(Haji Isam) 관련 주식, 인도네시아 신임 부통령 지명 후 부진한 시장을 웃도는 성과를 보임",
-      "summary": "자카르타: '하지 이삼'으로 더 잘 알려진 현지 거물 안디 시암수딘 아르샤드와 관련된 주식은 지난주 대부분의 기간 동안 거래 활동이 부진했던 약세장에서 두드러지게 상승했다. 이는 그의 친척인 암란 술라이만이 지난 11일(금) 인도네시아의 새로운 부통령으로 선출된 후 나타난 현상이다.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "The Star",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/14/haji-isam-related-stocks-outperform-sluggish-market-in-indonesia-after-new-vp-pick"
-        }
-      ],
-      "published_at": "2026-12-12 00:00",
-      "sort_key": 1797033600.0,
-      "id": "7251843355338729911"
+      "id": "2375435283448210742"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
       "title": "인도네시아 의회, 당국이 음모 혐의를 수사하는 가운데 신임 부통령 선출",
-      "summary": "자카르타, 12월 11일: 인도네시아 의회가 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하는 한편 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데 이루어진 광범위한 재편의 일환이다....",
+      "summary": "자카르타, 12월 11일: 인도네시아 의회가 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하는 한편 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데 이뤄진 광범위한 재편의 일환이다....",
       "type": "news",
       "sources": [
         {
@@ -164,53 +180,37 @@
           "url": "https://www.dailyexcelsior.com/indonesias-parliament-elects-new-vice-president-as-authorities-probe-alleged-plot/"
         },
         {
+          "name": "Los Angeles Times",
+          "url": "https://www.latimes.com/world-nation/story/2026-12-11/indonesias-parliament-elects-new-vice-president-as-authorities-probe-alleged-plot"
+        },
+        {
           "name": "NPR",
           "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
-        },
-        {
-          "name": "U.S. News & World Report",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-10/indonesias-parliament-to-appoint-new-vice-president-on-friday-official-says"
-        },
-        {
-          "name": "Devdiscourse",
-          "url": "https://www.devdiscourse.com/article/international/4019759-indonesias-parliament-to-appoint-new-vice-president-on-friday-official-says"
         }
       ],
       "published_at": "2026-12-11 22:54",
       "sort_key": 1797029686.0,
-      "id": "3634922971069960924"
-    },
-    {
-      "category": "eco",
-      "category_label": "경제·증시",
-      "title": "인도네시아, 투명성, 감독 및 법 집행 강화를 통한 자본시장 개혁 강화",
-      "summary": "/PRNewswire/ -- 2026년 초, 인도네시아 금융감독원(OJK)은 자율규제기구(SRO)와 함께 행동 계획을 발표했습니다...",
-      "type": "news",
-      "sources": [
-        {
-          "name": "PR Newswire UK",
-          "url": "https://www.prnewswire.co.uk/news-releases/indonesia-strengthens-capital-market-reform-through-enhanced-transparency-supervision-and-law-enforcement-302964342.html"
-        }
-      ],
-      "published_at": "2026-12-11 07:59",
-      "sort_key": 1796975940.0,
-      "id": "8589544044985067694"
+      "id": "7281247610611324946"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "인도네시아 의회, 대통령이 자신의 권력에 대한 도전을 막으려는 가운데 새로운 부통령 선출",
-      "summary": "인도네시아 의원들이 새로운 부통령을 선출하기 위한 특별 회의를 열고 있다. 인도네시아 자카르타(AP) — 인도네시아 의원들이",
+      "title": "인도네시아, 암란 술라이만 농림부 장관을 신임 부통령으로 선출",
+      "summary": "당국이 프라보워 대통령의 정부를 약화시키려는 음모 혐의를 수사하는 가운데, 농림부 장관이 기브란을 대신하게 되었다.",
       "type": "news",
       "sources": [
         {
-          "name": "Breitbart News Network",
-          "url": "https://www.breitbart.com/news/indonesias-parliament-chooses-new-vp-as-president-seeks-to-fend-off-challenges-to-his-power/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president"
+        },
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/watch/indonesia-politics-parliament-selects-agriculture-minister-amran-sulaiman-vice-president-6710641"
         }
       ],
-      "published_at": "2026-12-11 00:46",
-      "sort_key": 1796949977.0,
-      "id": "4052314405338310614"
+      "published_at": "2026-12-11 15:29",
+      "sort_key": 1797002954.0,
+      "id": "8773826102191253386"
     },
     {
       "category": "liv",
@@ -226,7 +226,7 @@
       ],
       "published_at": "2026-12-02 14:59",
       "sort_key": 1796223540.0,
-      "id": "8933605799064953211"
+      "id": "2669383997329576232"
     }
   ],
   "categories": [
@@ -264,11 +264,15 @@
   "sources": [
     {
       "name": "The Manila Times",
-      "count": 3
+      "count": 5
     },
     {
       "name": "The Star",
-      "count": 3
+      "count": 2
+    },
+    {
+      "name": "Middle East Monitor",
+      "count": 1
     },
     {
       "name": "The Tribune",
@@ -283,10 +287,6 @@
       "count": 1
     },
     {
-      "name": "The Straits Times",
-      "count": 1
-    },
-    {
       "name": "Bloomberg Tax News",
       "count": 1
     },
@@ -295,23 +295,19 @@
       "count": 1
     },
     {
+      "name": "Los Angeles Times",
+      "count": 1
+    },
+    {
       "name": "NPR",
       "count": 1
     },
     {
-      "name": "U.S. News & World Report",
+      "name": "Al Jazeera",
       "count": 1
     },
     {
-      "name": "Devdiscourse",
-      "count": 1
-    },
-    {
-      "name": "PR Newswire UK",
-      "count": 1
-    },
-    {
-      "name": "Breitbart News Network",
+      "name": "CNA",
       "count": 1
     },
     {
@@ -319,6 +315,6 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-31 03:00:48",
+  "last_updated": "2026-12-31 10:26:10",
   "errors": {}
 }
