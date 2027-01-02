@@ -1,6 +1,126 @@
 {
   "items": [
     {
+      "category": "liv",
+      "category_label": "생활·환경",
+      "title": "중부 술라웨시주에 발생한 급류 홍수 사태에 인도네시아가 인력 188명을 투입하다",
+      "summary": "인도네시아 중부 술라웨시에서 발생한 급류 홍수로 4명 사망, 14명 실종 | GMA 뉴스 동영상: 인도네시아 중부 술라웨시주 마을들을 휩쓸고 지나간 급류 홍수로 4명이 사망하고 14명이 실종되었다고 당국이...",
+      "type": "news",
+      "sources": [
+        {
+          "name": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU2t0UWphWVNpUWJJSXJHckVhVlZpaFowd2JRSnVMTG9UbUx2MlppTThvYXdLZDJjdG1Pd2NxaUlJZkF1b3hYOVhocHhqWEJMZHlmS0RFaER6T2xjWXlkamg2d0RLV3lIamFCd0Eyd2Nuel9ablQ0STRNaVJUNlZfWndSdjlpbmNNRDQ5VHBIQnRlR0w2a2VYQk41VzZHSDVpNzFHblFOc9IBrAFBVV95cUxOZFk1SE4wdDdrM2dwZlJWU0dUald3QWVkeGhKMTExZU9QbVV0SGtSUlQzTVg5c3QzUlZyMUFiRVRVR2loR1BUVG9qNS1oWVp1aUx0UEJvN0xkamtQVWtfNVQ0bnpVWmNkSzQtVm5hMGtMZERMS2VyOEFXVmtocHpQWS1PVV9DREowam9KcVZlemFXNnlTMmhHeWFQU2wtN1dETWl3ZWFMa0VZNGxi?oc=5"
+        },
+        {
+          "name": "Tempo.co English",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ2RLNnJIdm5fVmxBeXBvbzRPYmhSZ1VrakZKYVRmQkdJTkxMVjFUbmRwN01CZjhYZDQtNll5bDkzc2xsUW5aUjNyMFZsT1Vqdmd6QWVZN1B0ckFIVUJIWU01a1J4cy1wRjV3blV6UlM4R1ZXMDhNWVdoQl9yNzJfWUVwWHFqRGl4dlBLQTR2Q00td09SVHc?oc=5"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeE5FVmhtVlNicS1vT3RNVUh5N1o2dzVrd3Z5R2lSb0s1QTdyUDFMdzNDNUMwQy1KMFNtVWNlUUt0S05zOVNscjJjdnNzYk0wMkEyLXQ0TnlreXpSWDNjNlZWUVJ4UUN1V2NSSkFUelRkWU1uUzJQRHA3WVNydGZ1M0NPTUdyVGpMWFlNQWcyS0xpWTZjSzdlNUlHU0lLTjjSAaQBQVVfeXFMUG1XM3NPVGUwbDRTSVZIc2NFRFdRSE1JTHVMOVF1WlFhSmdnbzkzbFp3aDFnLXdoM2cta2FjUk5fOGxvTnk5eHlUZmx6M2tob2NfTHRoTnR0T3pNclE1QXg5VllVRmxUTzdvYkNuV19PNy03WHI2ZTNVVDd2Uk9tbTJTZF9GRGxXY1BRN1g0R2QwclRQQU5ud0tydU1EUjhDNi12SFM?oc=5"
+        },
+        {
+          "name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONkNVX1Y3VlE3Wk05R1JfU0h3YkVHbFZkc0hZOEJiSHpVWGYwNUs3amVNMTNUc1FzRHFUMk1IWm5HZXBRS19SeVgzYXd2TENnUkNjQ0NpZE9zMmV4aEFsV1hQeVJfdFNabG1KbVhSR3E1aEtkNmZodDhLdXlHRlUtcGNCaHlKZDZnM3U1RU0xdENkbUVCWGhlT1MyQWRqczA2TWljeU9veWJQTVRFdWUxMmp5ZDFiMjgzR3N6MW1MVlJUbTdQWUZtblNCbmdaYURTT01V?oc=5"
+        },
+        {
+          "name": "Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcjdNT3plaHVLQ0Z0cEM5WkRaQjZlWHdSbGZZVWtxdUw2UG5aeWlZU2E5SkFZeTc0MlV0MjlMUXVvQlg5ZTdhRmNJcm9RTGNoOFZCbVZxLWpHN25lUU1ld2t3c0dvY0lXeDZ6S19rZXJCQUhYLWI1U1I1RjhsQmVHcnBuVm5yakpMNEdVV0FBSElQNzZkMjNMNXJtSWowQUFsaWdkOHF3UHQxbW_SAbABQVVfeXFMTndacnFYX3RfSGpOZjdRaEVBdkl3U2tJTHpILVRqY1lER3g5cmVnXzRtZGw4VEh6TGdhM2E5dWNyUkRXaTh3SkZMOHAwU1lEXzFTRXZKTWxCMnZtN2VmZTN5RnlKNnVCb0ZfX083dDljYjBJME4yRGdXdVpPLTVqSzhUNGNwY0U1X19LQURoNy1oYVoxYnJMQW5VSm5DTUVVT1drcmFLNGFIX3FDVTdkX0o?oc=5"
+        },
+        {
+          "name": "Latest news from Azerbaijan",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQkZOQTNISW9FSFYzUDZqcnowT3FxWThsVDZhOWRraThGamxmbUtJbUNnR0M3NFp4dWJKWWo0UFMyQ2JkRi03VkxYM2liR3RpeU84aFg1YWpGTjRkUlNvSkd0b3JfeUlDZEIwdWVvaXlzeVlyTWlVZXh5Nk9xTHdEQ2lhZmNTUnhrX0NVTmQ5WHZxQ28?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5"
+        }
+      ],
+      "published_at": "2027-01-01 19:38",
+      "sort_key": 1798832316.0,
+      "id": "3548575394903807137"
+    },
+    {
+      "category": "liv",
+      "category_label": "생활·환경",
+      "title": "환경산림부: 인도네시아, 지난 24시간 동안 92곳의 화재 발생 지점 기록(2027년 1월 1일 금요일)",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Databoks",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORTBtUWloQzUxNjI2NDU0Z2U3eXdHWmVMYmMtMTFzYkdSVTlSWkVCTFJQY0RGVWozZF9aOWxfc1FuTVRIUXQ1d2g0U2x3TFgwTExYUGxXdnNOWnpKMWg0TUdfaVk5R01uUkREVmdzOVFPanVtdnZSUHBNUzNuMl9vZG5uQ0x1Z0FjRWh3cmNoQUtpbnhvanZDNHdNSjE3T2R4bS1rNXp6ZUZjcHhCLUZNU2RETXZ1UElzVjUxSDNHS1hpcFE4Q25RUXlveV9mdGo0VWM3ZnZoZVZVX1JUZnpVTW5XR05OYS1OWk9kRHJ3akd1UFNwMFBMRWVMVTdKV3Y5bHhmd3lJcHcwQVZtQTlZ?oc=5"
+        }
+      ],
+      "published_at": "2027-01-01 04:21",
+      "sort_key": 1798777297.0,
+      "id": "6554689593638170423"
+    },
+    {
+      "category": "liv",
+      "category_label": "생활·환경",
+      "title": "인도네시아 건강 검진 프로그램, 2026년 1억 3,240만 명에게 혜택 제공 예정",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSmktaHVfQ1lEeFRvVXFFNHdxUVBGTGRIUmpPcGktNDhoN0hBTWtaS1c0TUttNFRmOENIZ2ZvX2FyOHpLMi1haWdtWEUwRGxMVHFRUzlOSTlSQUROak1PNGYza2RfSUFGSk81RmRRcktzT2NfaG9FWVB0akVZODZKRThleHRCNUNENzhkWGt1ZTcxYjBraGtvekh3TFlXV1pmUUl5UDdFcy3SAa4BQVVfeXFMTWdQZFNUZFUwWGJjc09fNVNHOTNlY0taWjVGcThIVFY0bWF4dkVuVG5hRGh0LVpadkYzMkczNDhhY25YbjhsXzZ3V2RkNGk2RTBkQ0xGLUlvaEF2SXRRRG1IWHRhMjQ0a2Riajg3QTU0NFVqWVNZSGJubm5KRHpheGYtWXZnUXFrdU1LR3B1eW0zTGQyVXFzcHA3Tm5Cc2c0WHI5SUlySGwwTXNZZXZR?oc=5"
+        }
+      ],
+      "published_at": "2027-01-01 03:08",
+      "sort_key": 1798772926.0,
+      "id": "8811579477634159232"
+    },
+    {
+      "category": "liv",
+      "category_label": "생활·환경",
+      "title": "인도네시아, 디지털 인프라 개발 가속화 및 보안 강화 추진",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "Vietnam+ (VietnamPlus)",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYVFvT3BSdW4yT0dKcVFUQjNfVEhUcUNqWGlCTE1ZWWZlbkV1dllqa0psamlzY3dEWXd0VHJGZHV0VEVLbmZ0YldXcHRka1J5dnR2ZXByVWowRUpGbTRDc2FvbU9rcFN5Sjc3aUhhWWdDOXdsOVo1aXpiZHB1eXFZaHVUZ292aktIUW85cXFVZDd4TVNBVFktdVFWVldQVWZIczVKTmtfZXVCQnlhaFhSLUthUGQ0Qzc4Tm1tRU9n?oc=5"
+        }
+      ],
+      "published_at": "2026-12-31 21:08",
+      "sort_key": 1798751328.0,
+      "id": "4742557424381632077"
+    },
+    {
+      "category": "liv",
+      "category_label": "생활·환경",
+      "title": "인도네시아의 AI 확장: 데이터 센터 인프라를 넘어선 기회",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "HKTDC Research",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pQ1prNm1mY1I2azltNC1BZU4yU05EQVNGX0J3c192eVdFVXlfRm9MNEE5dWo1aHNXLUNQeW1NZFJhaThoLTl1cU1wQm11TjNXdjhmZ0MzTWdTa1UtQ1RZbDVR?oc=5"
+        }
+      ],
+      "published_at": "2026-12-31 09:43",
+      "sort_key": 1798710231.0,
+      "id": "1287580971209473819"
+    },
+    {
+      "category": "liv",
+      "category_label": "생활·환경",
+      "title": "인도네시아의 2027년 에너지 회복력 및 기후 행동 어젠다",
+      "summary": "",
+      "type": "news",
+      "sources": [
+        {
+          "name": "The Jakarta Post",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN05FUk4zMGRPVUl1NnZPNVMwX3pUY0RvRG8zbGVWWV9Qdi1CY1RmeWs2OFJmQnNGT1hreVNpRFdobmMzWUVPMWhpV21vYnd2LWVtV0ZkaEI0VGRrVFc4Y19TMXVrSk04LXVUQmNjQVN1RXpLbUdPcWZrUnA0UXZoSExWZFp1VW5JSWdMaVItUWdESVV5SG1RTnFSeVIzdm1hd3FweVdNeFc3YlFzcnc?oc=5"
+        }
+      ],
+      "published_at": "2026-12-31 07:29",
+      "sort_key": 1798702159.0,
+      "id": "4287938936210005304"
+    },
+    {
       "category": "eco",
       "category_label": "경제·증시",
       "title": "인도네시아, 사상 최저치를 기록한 루피아 안정화를 위한 노력 강화",
@@ -14,13 +134,13 @@
       ],
       "published_at": "2026-12-30 23:41",
       "sort_key": 1798674060.0,
-      "id": "5106125416655106624"
+      "id": "7969750939124115750"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "XTrend Royal, JFX 거래 성장률 순위 2위 달성으로 인도네시아 선물 시장에서 브랜드 입지 강화",
-      "summary": "BAPPEBTI A+++ 등급을 받은 데 이어, PT Royal Trust Futures는 업계에서 또 한 번 뛰어난 성과를 달성했습니다.",
+      "title": "XTrend Royal, JFX 거래 성장률 2위 달성으로 인도네시아 선물 시장에서 브랜드 입지 강화",
+      "summary": "BAPPEBTI A+++ 등급을 받은 데 이어, PT Royal Trust Futures가 업계에서 또 한 번 뛰어난 성과를 달성했습니다.",
       "type": "news",
       "sources": [
         {
@@ -30,12 +150,12 @@
       ],
       "published_at": "2026-12-30 04:32",
       "sort_key": 1798605154.0,
-      "id": "2245049101904006123"
+      "id": "1784034170408981763"
     },
     {
       "category": "eco",
       "category_label": "경제·증시",
-      "title": "팔레스타인에 대한 인도네시아의 이중 잣대의 정치경제학",
+      "title": "팔레스타인에 대한 인도네시아의 이중 잣대 정치경제학",
       "summary": "이 글은 팔레스타인 문제에 대한 인도네시아의 이중 잣대의 정치 경제학을 다루는 시리즈의 첫 번째 편으로, 자본주의, 기업 이익 등이 어떻게 작용하는지 살펴봅니다.",
       "type": "news",
       "sources": [
@@ -46,7 +166,7 @@
       ],
       "published_at": "2026-12-29 08:43",
       "sort_key": 1798533830.0,
-      "id": "7018830412111732306"
+      "id": "5707500563956808657"
     },
     {
       "category": "car",
@@ -62,7 +182,7 @@
       ],
       "published_at": "2026-12-21 09:24",
       "sort_key": 1797845048.0,
-      "id": "53820847485663093"
+      "id": "4428148633471445919"
     },
     {
       "category": "eco",
@@ -86,13 +206,13 @@
       ],
       "published_at": "2026-12-21 04:37",
       "sort_key": 1797827854.0,
-      "id": "1696782072345387600"
+      "id": "6251835492325801095"
     },
     {
       "category": "tek",
       "category_label": "테크·산업",
       "title": "친환경 기술을 위한 니켈: 유럽과 인도네시아가 제공하는 것",
-      "summary": "EU는 새로운 무역 파트너십을 통해 중국에 대한 의존도를 낮추고자 합니다. 하지만 인도네시아가 여전히 중국에 크게 의존하고 있는 상황에서 도움을 줄 수 있을까요?",
+      "summary": "EU는 새로운 무역 파트너십을 통해 중국에 대한 의존도를 줄이고자 합니다. 하지만 인도네시아가 여전히 중국에 크게 의존하고 있는 상황에서 도움을 줄 수 있을까요?",
       "type": "news",
       "sources": [
         {
@@ -102,12 +222,12 @@
       ],
       "published_at": "2026-12-20 11:18",
       "sort_key": 1797765498.0,
-      "id": "8338241034483870239"
+      "id": "8765833271809542937"
     },
     {
       "category": "int",
       "category_label": "국제",
-      "title": "인도네시아의 페르시브 반둥이 아세안 클럽 챔피언십 B조 선두인 JDT와 승점을 나눠 가졌다.",
+      "title": "인도네시아의 페르시브 반둥이 아세안 클럽 챔피언십 B조 선두인 JDT와 승점을 나눠 가졌습니다.",
       "summary": "매진된 경기에서 인도네시아 팀은 말레이시아의 선두 팀이 대회에서 첫 승점을 놓치도록 만들었습니다.",
       "type": "news",
       "sources": [
@@ -118,7 +238,7 @@
       ],
       "published_at": "2026-12-18 11:09",
       "sort_key": 1797592140.0,
-      "id": "3850503243006829496"
+      "id": "4888125221416036538"
     },
     {
       "category": "int",
@@ -134,7 +254,7 @@
       ],
       "published_at": "2026-12-17 07:52",
       "sort_key": 1797493947.0,
-      "id": "5259550040921039813"
+      "id": "4128468039045835710"
     },
     {
       "category": "int",
@@ -150,7 +270,7 @@
       ],
       "published_at": "2026-12-16 02:17",
       "sort_key": 1797387420.0,
-      "id": "4247432086791667205"
+      "id": "9118379735636044637"
     },
     {
       "category": "pol",
@@ -166,13 +286,13 @@
       ],
       "published_at": "2026-12-12 03:38",
       "sort_key": 1797046680.0,
-      "id": "951846469745850075"
+      "id": "4619750129902712239"
     },
     {
       "category": "pol",
       "category_label": "정치·사회",
-      "title": "인도네시아 의회, 당국이 음모 혐의를 수사하는 가운데 신임 부통령 선출",
-      "summary": "자카르타, 12월 11일: 인도네시아 의회가 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하는 한편 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데 이뤄진 광범위한 권력 재편의 일환이다....",
+      "title": "인도네시아 의회, 당국이 음모 혐의를 수사하는 가운데 새 부통령 선출",
+      "summary": "자카르타, 12월 11일: 인도네시아 의회는 11일 농림부 장관을 프라보워 수비안토 대통령의 부통령으로 선출했다. 이는 프라보워 대통령이 권력을 공고히 하는 한편 당국이 그의 행정부를 약화시키려는 음모 혐의를 수사하는 가운데 이루어진 광범위한 재편의 일환이다....",
       "type": "news",
       "sources": [
         {
@@ -190,7 +310,7 @@
       ],
       "published_at": "2026-12-11 22:54",
       "sort_key": 1797029686.0,
-      "id": "8574378665125267442"
+      "id": "3908783821616111116"
     },
     {
       "category": "pol",
@@ -210,23 +330,7 @@
       ],
       "published_at": "2026-12-11 15:29",
       "sort_key": 1797002954.0,
-      "id": "8080490273988566016"
-    },
-    {
-      "category": "liv",
-      "category_label": "생활·환경",
-      "title": "에니, 인도네시아의 기존 LNG 인프라 인근에서 추가 가스 매장지 발견",
-      "summary": "이탈리아 에너지 대기업 에니(Eni, NYSE: E)가 인도네시아 연안에서 대규모 천연가스 매장지를 발견했다고 발표하며, 동남아시아 천연가스 및 LNG 포트폴리오를 더욱 강화했다.",
-      "type": "news",
-      "sources": [
-        {
-          "name": "OilPrice",
-          "url": "https://oilprice.com/Company-News/Eni-Finds-More-Gas-Near-Indonesias-Existing-LNG-Infrastructure.html"
-        }
-      ],
-      "published_at": "2026-12-02 14:59",
-      "sort_key": 1796223540.0,
-      "id": "7850551586939760949"
+      "id": "6004508653991622488"
     }
   ],
   "categories": [
@@ -258,7 +362,7 @@
     {
       "id": "liv",
       "label": "생활·환경",
-      "count": 1
+      "count": 6
     }
   ],
   "sources": [
@@ -269,6 +373,50 @@
     {
       "name": "The Star",
       "count": 3
+    },
+    {
+      "name": "ANTARA News",
+      "count": 2
+    },
+    {
+      "name": "Al Jazeera",
+      "count": 2
+    },
+    {
+      "name": "Tempo.co English",
+      "count": 1
+    },
+    {
+      "name": "Facebook",
+      "count": 1
+    },
+    {
+      "name": "Breaking News, Latest News and Videos",
+      "count": 1
+    },
+    {
+      "name": "Latest news from Azerbaijan",
+      "count": 1
+    },
+    {
+      "name": "Reuters",
+      "count": 1
+    },
+    {
+      "name": "Databoks",
+      "count": 1
+    },
+    {
+      "name": "Vietnam+ (VietnamPlus)",
+      "count": 1
+    },
+    {
+      "name": "HKTDC Research",
+      "count": 1
+    },
+    {
+      "name": "The Jakarta Post",
+      "count": 1
     },
     {
       "name": "Middle East Monitor",
@@ -303,18 +451,10 @@
       "count": 1
     },
     {
-      "name": "Al Jazeera",
-      "count": 1
-    },
-    {
       "name": "CNA",
-      "count": 1
-    },
-    {
-      "name": "OilPrice",
       "count": 1
     }
   ],
-  "last_updated": "2027-01-01 20:37:59",
+  "last_updated": "2027-01-02 01:37:34",
   "errors": {}
 }
